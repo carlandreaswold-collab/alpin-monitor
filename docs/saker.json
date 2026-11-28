@@ -1,7 +1,45 @@
 {
- "oppdatert": "2026-11-28T16:00:47.650Z",
- "antall": 787,
+ "oppdatert": "2026-11-28T16:15:28.069Z",
+ "antall": 789,
  "saker": [
+  {
+   "id": 253921,
+   "publisert": "2026-11-28 17:12",
+   "publisert_iso": "2026-11-28T16:12:49.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Shiffrin tok ledelsen etter første omgang i Killington storslalåm",
+   "ingress": "Mikaela Shiffrin gikk til topps i første omgang av storslalåmrennet i Killington og leder foran finaleomgangen.",
+   "spik": "Mikaela Shiffrin gikk til topps i første omgang av storslalåmrennet i Killington og leder foran finaleomgangen med 0,39 sekunder ned til nyzealandske Alice Robinson, mens svenske Sara Hector er på tredjeplass. Shiffrin hadde ikke konkurrert siden Verdenscup-åpningen i Sölden i oktober, der hun også ledet etter første omgang. Amerikaneren startet som nummer fem og satte beste tid i tre av fire sektorer på løypa «Superstar» foran hjemmepublikummet i Vermont, der hun alltid har vært en stor publikumsfavoritt.",
+   "utovere": [
+    "Alice Robinson",
+    "Mikaela Shiffrin",
+    "Sara Hector"
+   ],
+   "land": [
+    "NZL",
+    "SWE",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/mikaela-shiffrin-takes-first-run-lead-in-killington-giant-slalom/"
+  },
+  {
+   "id": 253941,
+   "publisert": "2026-11-28 17:00",
+   "publisert_iso": "2026-11-28T16:00:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Italia sikrer 5 plasser til andre Killington-renn – Della Mea fortsatt med",
+   "ingress": "Det italienske storslalåmlaget kapret fem plasser til det andre rennet i Killington. Della Mea er fortsatt med, og Mathiou gjør sin første opptreden.",
+   "spik": "Det italienske kvinnelandslaget i storslalåm sikret fem av elleve tilgjengelige startplasser til det andre Killington-rennet, og Lucia Della Mea er fortsatt med i troppen. Asja Zenere var beste italiener etter første omgang og lå på sjetteplass, mens Marta Bassino med startnummer 29 befant seg innenfor topp 15. Sofia Goggia markerte et godt comeback, mens det er positivt at Trocker er ute uten fysiske skader. For Mathiou er dette første gang hun stiller til start i et Verdenscup-renn.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/l-italgigante-strappa-5-pass-per-la-2-di-killington-e-della-mea-e-sempre-li-prima-volta-per-mathiou"
+  },
   {
    "id": 253453,
    "publisert": "2026-11-28 16:22",
