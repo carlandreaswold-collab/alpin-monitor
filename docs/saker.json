@@ -1,7 +1,53 @@
 {
- "oppdatert": "2026-11-28T18:16:14.396Z",
- "antall": 799,
+ "oppdatert": "2026-11-28T18:31:02.670Z",
+ "antall": 801,
  "saker": [
+  {
+   "id": 255476,
+   "publisert": "2026-11-28 19:29",
+   "publisert_iso": "2026-11-28T18:29:23.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Robinson vinner storslalåm i Killington",
+   "ingress": "Alice Robinson tok seieren i storslalåm i Killington.",
+   "spik": "Alice Robinson fra New Zealand vant storslalåmen i Killington med 11 hundredelers margin foran Mikaela Shiffrin, som ledet etter første omgang. Paula Moltzan fra USA tok tredjeplassen, 54 hundredeler bak Robinson. Det er Robinsons andre Verdenscupseier i karrieren – den første kom allerede i 2019 da hun som tenåring vant storslalåmen i Söelden. Neste dag venter slalåm i Killington.",
+   "utovere": [
+    "Alice Robinson",
+    "Franziska Gritsch",
+    "Julia Scheib",
+    "Mikaela Shiffrin",
+    "Paula Moltzan"
+   ],
+   "land": [
+    "AUT",
+    "NZL",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165578/"
+  },
+  {
+   "id": 255420,
+   "publisert": "2026-11-28 19:20",
+   "publisert_iso": "2026-11-28T18:20:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Killington-storslalåm forblir tabu for Shiffrin – Robinson slo henne med 11 hundredeler",
+   "ingress": "Alice Robinson slo Mikaela Shiffrin med kun 11 hundredeler i storslalåm i Killington, der hjemmefavoritten igjen gikk glipp av seieren.",
+   "spik": "Alice Robinson slo Mikaela Shiffrin med kun 11 hundredeler i storslalåmen i Killington, og USA-stjernen er fortsatt uten seier i storslalåm på hjemmebane. Shiffrin ledet etter første omgang, men Robinson snudde det i vanskelige forhold i andreomgangen. Det er snart tre år siden Shiffrin sist vant en storslalåm i Verdenscupen, og Killington-storslalåmen har aldri latt seg erobre av den amerikanske alpindronningen tross mange forsøk.",
+   "utovere": [
+    "Alice Robinson",
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "NZL",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/il-gigante-di-killington-resta-tabu-per-shiffrin-alice-robinson-la-beffa-per-11-centesimi"
+  },
   {
    "id": 255314,
    "publisert": "2026-11-28 19:06",
