@@ -1,7 +1,45 @@
 {
- "oppdatert": "2026-11-28T16:45:10.782Z",
- "antall": 789,
+ "oppdatert": "2026-11-28T17:00:45.610Z",
+ "antall": 792,
  "saker": [
+  {
+   "id": 254540,
+   "publisert": "2026-11-28 17:51",
+   "publisert_iso": "2026-11-28T16:51:22.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Hrobat leder herres super-G i Copper Mountain",
+   "ingress": "Miha Hrobat er i tet under herres super-G i Copper Mountain.",
+   "spik": "Miha Hrobat leder herres super-G i Copper Mountain etter første kjøring. Sloveneren Hrobat er en fartsspesialist på World Cup-nivå og har hevdet seg i super-G og utfor de siste sesongene. Copper Mountain er en relativt ny destinasjon på alpinsirkuset og arrangerer sesongåpningsrenn i USA. Hrobat har aldri vunnet et World Cup-renn, og en ledelse her vil vekke stor oppsikt.",
+   "utovere": [
+    "Miha Hrobat"
+   ],
+   "land": [
+    "SLO"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/moski-superveleslalom-v-copper-mountainu-z-miho-hrobatom/801606"
+  },
+  {
+   "id": 254428,
+   "publisert": "2026-11-28 17:50",
+   "publisert_iso": "2026-11-28T16:50:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Shiffrin jager første hjemmeseier i storslalåm – 2. omgang starter 18.30",
+   "ingress": "Mikaela Shiffrin ønsker sin første storslalåmseier på hjemmebane. Mathiou åpner 2. omgang på «Superstar»-løypa, med fire italienere også i finaleomgangen.",
+   "spik": "Mikaela Shiffrin leder etter første omgang i storslalåm i Killington og jakter sin første seier i denne disiplinen på hjemmebane – et renn hun aldri har vunnet tross seks slalåmseirer på «Superstar»-løypa. Dramaet er ekstra ladet ettersom det er nær to år siden hun pådro seg en alvorlig kneskade nettopp her i Killington i november 2023. Alice Robinson fra New Zealand er nærmeste utfordrer, kun 39 hundredeler bak, mens Sara Hector er på tredjeplass. Fire italienere er også klar for 2. omgang, og Mathiou åpner finaleomgangen.",
+   "utovere": [
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/alle-1830-via-alla-2-sulla-superstar-shiffrin-vuole-il-suo-primo-gigante-di-casa-mathiou-inaugurera-la-manche-poi-le-altre-4-az"
+  },
   {
    "id": 253921,
    "publisert": "2026-11-28 17:12",
@@ -184,6 +222,27 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/veleslalom-v-killingtonu-mikaela-shiffrin-z-odlicno-voznjo-na-prvo-mesto/801592"
+  },
+  {
+   "id": 254541,
+   "publisert": "2026-11-28 14:36",
+   "publisert_iso": "2026-11-28T13:36:53.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Shiffrin tar ledelsen – Dvornik i finalen",
+   "ingress": "Mikaela Shiffrin leverte en fremragende kjøring og tok ledelsen. Sloveneren Neja Dvornik er også klar for finalen.",
+   "spik": "Mikaela Shiffrin tok ledelsen i første omgang av et slalåmrenn, mens slovenska Neja Dvornik kvalifiserte seg til finalen. Shiffrin er den mestvinnende alpinisten gjennom tidene med over 90 World Cup-seirer og er alltid blant favorittene uansett disiplin. Dvornik er en lovende slovensk utøver som har markert seg i tekniske disipliner de siste sesongene. En finaleplass er solid prestasjon for henne mot et felt dominert av etablerte stjerner.",
+   "utovere": [
+    "Mikaela Shiffrin",
+    "Neja Dvornik"
+   ],
+   "land": [
+    "SLO",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/mikaela-shiffrin-z-odlicno-voznjo-do-vodstva-v-finalu-tudi-neja-dvornik/801592"
   },
   {
    "id": 252735,
