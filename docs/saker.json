@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-11-28T17:00:45.610Z",
- "antall": 792,
+ "oppdatert": "2026-11-28T17:15:32.472Z",
+ "antall": 793,
  "saker": [
+  {
+   "id": 254591,
+   "publisert": "2026-11-28 18:14",
+   "publisert_iso": "2026-11-28T17:14:16.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Justin Bigatels verdenscupdrøm ble virkelighet i Copper",
+   "ingress": "Justin Bigatel fikk drømmen sin oppfylt da han deltok i verdenscupen på Copper Mountain for første gang.",
+   "spik": "Den unge amerikanske alpinisten Justin Bigatel fikk oppleve verdenscupdebuten sin på hjemmebane da han stilte til start på Copper Mountain i Colorado. Copper Mountain er et av de få stedene i USA som arrangerer tekniske verdenscuprenn, og det å konkurrere foran hjemmepublikum gir en ekstra dimensjon for unge utøvere som bryter igjennom. Bigatel tilhører en ny generasjon amerikanske alpinister som jobber seg opp gjennom det nasjonale utviklingssystemet, og en verdenscupstart er et viktig steg i karriereutviklingen.",
+   "utovere": [
+    "Justin Bigatel"
+   ],
+   "land": [
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/justin-bigatels-world-cup-dream-comes-true-at-copper/"
+  },
   {
    "id": 254540,
    "publisert": "2026-11-28 17:51",
