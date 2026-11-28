@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-11-28T19:04:06.215Z",
- "antall": 809,
+ "oppdatert": "2026-11-28T19:15:29.266Z",
+ "antall": 810,
  "saker": [
+  {
+   "id": 256130,
+   "publisert": "2026-11-28 20:12",
+   "publisert_iso": "2026-11-28T19:12:54.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Uvær tvinger frem avlysning av sesongåpningens super-G på Copper Mountain",
+   "ingress": "Dårlige værforhold førte til at sesongåpningens super-G på Copper Mountain måtte avlyses.",
+   "spik": "Super-G-rennet som skulle åpne alpinsesongen på Copper Mountain i Colorado ble lørdag avlyst på grunn av kraftig snøfall og sterkt redusert sikt som gjorde løypa uforsvarlig å kjøre. Frivillige og løypepersonell hadde jobbet siden tidlig morgen for å forberede traseen, men værforholdene ble for krevende. Oppmerksomheten rettes nå mot søndagens storslalåm på samme bakke, der brasiliansk-norske Lucas Pinheiro Braathen jakter seier nummer to på rad, men møter hard motstand fra et sterkt sveitsisk lag og amerikanske River Radamus foran hjemmepublikum.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/winter-weather-forces-cancellation-of-season-opening-super-g-at-copper-mountain/"
+  },
   {
    "id": 255915,
    "publisert": "2026-11-28 19:50",
