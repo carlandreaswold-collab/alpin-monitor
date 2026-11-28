@@ -1,7 +1,53 @@
 {
- "oppdatert": "2026-11-28T15:15:20.505Z",
- "antall": 783,
+ "oppdatert": "2026-11-28T15:30:31.364Z",
+ "antall": 785,
  "saker": [
+  {
+   "id": 253453,
+   "publisert": "2026-11-28 16:22",
+   "publisert_iso": "2026-11-28T15:22:40.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Shiffrin leder på hjemmebane",
+   "ingress": "Mikaela Shiffrin er i tet under det som regnes som hennes hjemmearrangement i alpint.",
+   "spik": "Mikaela Shiffrin leder etter første omgang i storslalåmen i Killington, Vermont, foran Alice Robinson fra New Zealand og fjorårets vinner Sara Hector fra Sverige. Killington regnes som Shiffrins hjemmearrangement ettersom hun vokste opp i Colorado og har en enorm tilhengerskare i USA. Forholdene beskrives som krevende, med kunstsnø behandlet med salt etter regn, noe tåke og varierende snøforhold fra topp til bunn av løypa.",
+   "utovere": [
+    "Alice Robinson",
+    "Camille Rast",
+    "Mikaela Shiffrin",
+    "Sara Hector"
+   ],
+   "land": [
+    "NZL",
+    "SUI",
+    "SWE",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/mikaela-shiffrin-heimspiel/"
+  },
+  {
+   "id": 253494,
+   "publisert": "2026-11-28 16:18",
+   "publisert_iso": "2026-11-28T15:18:55.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Shiffrin jager seier i comeback",
+   "ingress": "Mikaela Shiffrin er tilbake i konkurranseform og sikter mot seier i sitt comeback.",
+   "spik": "Mikaela Shiffrin satte suverent beste tid i første omgang av storslalåmen i Killington med 1:01,23 og leder med 0,39 sekunder foran Alice Robinson, med Sara Hector på tredjeplass. Det er Shiffrins comeback etter at hun hoppet over rennene i Levi og Gurgl – hun gikk i mål som nummer syv i Sölden. En seier ville gi Shiffrin sin 111. verdenscupseier, noe som vil øke hennes allerede rekordstore ledelse på statistikken. Østerrikske Julia Scheib, som forsvarer storslalåmtittelen, var fjerde raskest og er innen rekkevidde av pallen.",
+   "utovere": [
+    "Julia Scheib",
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "AUT",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165555/"
+  },
   {
    "id": 253276,
    "publisert": "2026-11-28 16:05",
