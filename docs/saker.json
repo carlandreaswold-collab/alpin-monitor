@@ -1,7 +1,45 @@
 {
- "oppdatert": "2026-11-28T17:15:32.472Z",
- "antall": 793,
+ "oppdatert": "2026-11-28T17:31:16.505Z",
+ "antall": 796,
  "saker": [
+  {
+   "id": 254773,
+   "publisert": "2026-11-28 18:25",
+   "publisert_iso": "2026-11-28T17:25:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Super-G i Copper Mountain i gang til tross for ustabilt vær",
+   "ingress": "Det første super-G-rennet i verdenscupen i Copper Mountain startet klokken 19.45 under varierende værforhold, med de italienske utøverne i fokus.",
+   "spik": "Det første super-G-rennet i verdenscupen for menn denne sesongen gikk av stabelen i Copper Mountain, Colorado, klokken 19.45 lokal tid, til tross for ustabile værforhold med overskyet himmel og mulig nedbør. Italia stilte med åtte utøvere, anført av Mattia Casse på startnummer 3, mens store navn som Dominik Paris, Marco Odermatt og olympisk mester Franjo von Allmen alle var regnet blant favorittene. Paris innrømmet selv at han ikke er i toppform, men har historisk sett prestert sterkt i Copper Mountain.",
+   "utovere": [
+    "Dominik Paris"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/a-copper-mountain-situazione-meteo-in-evoluzione-alle-1945-scatta-il-primo-super-g-di-cdm-azzurri-provateci"
+  },
+  {
+   "id": 254789,
+   "publisert": "2026-11-28 18:19",
+   "publisert_iso": "2026-11-28T17:19:26.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Fortsatt fotproblemer – Anuk Brändli må ta ny pause",
+   "ingress": "Sveitsiske Anuk Brändli tvinges til å legge alpinski på hylla igjen på grunn av vedvarende fotproblemer.",
+   "spik": "Den sveitsiske slalomspesialisten Anuk Brändli må ta ny pause fra alpinsporten på grunn av vedvarende fotproblemer. 23-åringen fra Arosa i Graubünden rakk å delta i tre renn i Levi i Finland, men gikk glipp av andrerunden i verdenscupslalomen med drøye ett sekund, og fullførte på henholdsvis 10.- og 18.-plass i to europacuprenn. Brändli tilhører Swiss Ski B-landslaget og kunngjorde pausen via Instagram.",
+   "utovere": [
+    "Anuk Brändli"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/wieder-braendli-einlegen/"
+  },
   {
    "id": 254591,
    "publisert": "2026-11-28 18:14",
@@ -39,6 +77,25 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/moski-superveleslalom-v-copper-mountainu-z-miho-hrobatom/801606"
+  },
+  {
+   "id": 254885,
+   "publisert": "2026-11-28 17:51",
+   "publisert_iso": "2026-11-28T16:51:22.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Miha Hrobat klar for super-G i Copper Mountain",
+   "ingress": "Slovenske Miha Hrobat er blant utøverne som stiller til start i super-G-rennene i Copper Mountain.",
+   "spik": "Slovenske Miha Hrobat er klar for super-G-rennene i Copper Mountain i Colorado, som åpner den tekniske fartsdelen av verdenscupsesongen for menn. Hrobat er en erfaren fartsutøver på det slovenske landslaget og har tidligere vist seg konkurransedyktig i både utfor og super-G på verdenscupnivå. Slovenia har en sterk tradisjon i alpint, med profiler som Ilka Štuhec og Boštjan Kline som har hevdet seg i internasjonale fartsdisipliner.",
+   "utovere": [
+    "Miha Hrobat"
+   ],
+   "land": [
+    "SLO"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/superveleslalom-v-copper-mountainu-tudi-z-miho-hrobatom/801606"
   },
   {
    "id": 254428,
