@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-11-28T18:00:50.614Z",
- "antall": 796,
+ "oppdatert": "2026-11-28T18:16:14.396Z",
+ "antall": 799,
  "saker": [
+  {
+   "id": 255314,
+   "publisert": "2026-11-28 19:06",
+   "publisert_iso": "2026-11-28T18:06:55.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Super-G i Copper Mountain utsatt",
+   "ingress": "Starten på super-G-rennet i Copper Mountain er blitt utsatt.",
+   "spik": "Super-G-rennet i Copper Mountain, som er sesongens første fartsrenn for herrer, ble utsatt til tidligst klokken 20.30 norsk tid på grunn av pågående pisterarbeid etter kraftig snøfall i Colorado. FIS meldte om forsinkelsen etter at et vintervær traff området og krevde ekstra preparering av løypa. Copper Mountain brukes som tidlig sesongåpner i alpinkalenderen, men været i de Rocky Mountain-området kan by på uforutsigbare forhold selv midt i sesongen.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165576/"
+  },
   {
    "id": 254773,
    "publisert": "2026-11-28 18:25",
@@ -96,6 +111,21 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/superveleslalom-v-copper-mountainu-tudi-z-miho-hrobatom/801606"
+  },
+  {
+   "id": 255371,
+   "publisert": "2026-11-28 17:51",
+   "publisert_iso": "2026-11-28T16:51:22.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Super-G i Copper Mountain med tre slovenere",
+   "ingress": "Tre slovenske utøvere stiller til start i super-G-rennet i Copper Mountain.",
+   "spik": "Tre slovenere stiller til start i super-G-rennet i Copper Mountain, som er det første fartsrennet for herrer i denne sesongen. Slovenia har tradisjonelt hatt solide utøvere i de tekniske disiplinene, men har også markert seg i fartsgrener de senere årene. Copper Mountain i Colorado brukes av FIS som tidlig sesongåpning når snøforholdene tillater det, og er et alternativ til de tradisjonelle europeiske åpningsrennene.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/superveleslalom-v-copper-mountainu-s-tremi-slovenci/801606"
   },
   {
    "id": 254428,
@@ -319,6 +349,25 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/mikaela-shiffrin-z-odlicno-voznjo-do-vodstva-v-finalu-tudi-neja-dvornik/801592"
+  },
+  {
+   "id": 255372,
+   "publisert": "2026-11-28 14:36",
+   "publisert_iso": "2026-11-28T13:36:53.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Andre omgang storslalåm: Neja Dvornik tok poeng",
+   "ingress": "Neja Dvornik sikret poeng i finalekjøringen av storslalåm under konkurransen.",
+   "spik": "Neja Dvornik tok poeng i finalekjøringen av storslalåm, noe som er en positiv prestasjon for den unge slovenske alpinisten. Dvornik er en av Slovenias lovende utøvere i de tekniske disiplinene og har gradvis befestet sin plass i verdenstoppen. Å kvalifisere seg til andreomdømmet og hente verdifulle verdenscuppoeng tidlig i sesongen gir et godt utgangspunkt for resten av vinteren.",
+   "utovere": [
+    "Neja Dvornik"
+   ],
+   "land": [
+    "SLO"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/finalna-voznja-veleslaloma-neja-dvornik-do-tock/801592"
   },
   {
    "id": 252735,
