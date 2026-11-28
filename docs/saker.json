@@ -1,6 +1,6 @@
 {
- "oppdatert": "2026-11-28T19:15:29.266Z",
- "antall": 810,
+ "oppdatert": "2026-11-28T19:30:42.074Z",
+ "antall": 812,
  "saker": [
   {
    "id": 256130,
@@ -354,6 +354,21 @@
    "url": "https://www.rtvslo.si/sport/superveleslalom-v-copper-mountainu-s-tremi-slovenci/801606"
   },
   {
+   "id": 256448,
+   "publisert": "2026-11-28 17:51",
+   "publisert_iso": "2026-11-28T16:51:22.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Første super-G for menn i sesongen avlyst",
+   "ingress": "Det første super-G-rennet for menn denne sesongen ble avlyst.",
+   "spik": "Det første super-G-rennet for menn denne sesongen ble avlyst, noe som skaper hull i verdenscupkalenderen tidlig i vinter. Super-G er en fartsdisiplin som krever spesifikke snø- og siktforhold, og avlysninger er ikke uvanlige særlig tidlig i sesongen. For utøvere som satser på fartsdisiplinene er enhver avlysning et tap av viktige verdenscuppoeng og konkurransetrening i et allerede tett program.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/prvi-moski-superveleslalom-sezone-odpovedan/801606"
+  },
+  {
    "id": 254428,
    "publisert": "2026-11-28 17:50",
    "publisert_iso": "2026-11-28T16:50:00.000Z",
@@ -594,6 +609,29 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/finalna-voznja-veleslaloma-neja-dvornik-do-tock/801592"
+  },
+  {
+   "id": 256449,
+   "publisert": "2026-11-28 14:36",
+   "publisert_iso": "2026-11-28T13:36:53.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Robinson hindret Shiffrins triumferende retur – Dvornik på 20. plass",
+   "ingress": "Alice Robinson stoppet Mikaela Shiffrins comeback-seier, mens slovenske Neja Dvornik endte på 20. plass.",
+   "spik": "New Zealands Alice Robinson stoppet Mikaela Shiffrin i det som var amerikanerens etterlengtede comeback etter en alvorlig skade – en bukveggskade hun pådro seg etter et stygt fall i Killington i november 2023 holdt henne ute i over et år. Robinson, som tok sin første verdenscupseier allerede som 17-åring i 2019, bekreftet seg nok en gang som en av de mest slagkraftige slalomkjørerne utenfor Europa. Shiffrin, som har rekordmange verdenscupseire, måtte altså nøye seg med en andreplass i sin retur, mens slovenske Neja Dvornik endte på 20. plass.",
+   "utovere": [
+    "Alice Robinson",
+    "Mikaela Shiffrin",
+    "Neja Dvornik"
+   ],
+   "land": [
+    "NZL",
+    "SLO",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/alice-robinson-preprecila-zmagoslavno-vrnitev-mikaele-shiffrin-neja-dvornik-20/801592"
   },
   {
    "id": 252735,
