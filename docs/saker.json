@@ -1,7 +1,50 @@
 {
- "oppdatert": "2026-11-28T18:45:59.716Z",
- "antall": 807,
+ "oppdatert": "2026-11-28T19:00:46.225Z",
+ "antall": 809,
  "saker": [
+  {
+   "id": 255915,
+   "publisert": "2026-11-28 19:50",
+   "publisert_iso": "2026-11-28T18:50:10.000Z",
+   "kilde": "franceinfo",
+   "kilde_land": "FRA",
+   "tittel": "Sarrazins comeback utsatt etter at super-G i Copper Mountain ble avlyst",
+   "ingress": "Cyprien Sarrazins retur til verdenscupen er utsatt etter at super-G-rennet i Copper Mountain ble avlyst.",
+   "spik": "Cyprien Sarrazins lengtet comeback til verdenscupen må vente etter at super-G-rennet i Copper Mountain ble avlyst på grunn av kraftig snøfall. Den franske fartsspesialisten har ikke konkurrert på toppnivå siden desember 2024, da han pådro seg alvorlige skader i et stygt fall under utforrennet i Bormio. Sarrazin var i 2024 en av verdens beste i utfor og super-G, og hans retur har vært høyt ventet i det franske alpinmiljøet.",
+   "utovere": [
+    "Cyprien Sarrazin"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/coupe-du-monde/retour-repousse-pour-cyprien-sarrazin-en-coupe-du-monde-apres-l-annulation-du-super-g-de-copper-mountain_8304801.html#xtor=RSS-3-%5Bsports%2Fsports-d-hiver%2Fski-alpin%5D"
+  },
+  {
+   "id": 255841,
+   "publisert": "2026-11-28 19:45",
+   "publisert_iso": "2026-11-28T18:45:53.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Scheib uheldig ved Robinsons RTL-seier",
+   "ingress": "Scheib hadde uflaks da Robinson vant storslalåmrennet og gikk glipp av en god plassering.",
+   "spik": "Julia Scheib hadde nok en gang uflaks i storslalåm da nyzealandske Alice Robinson vant rennet i Killington, Vermont – og slo Mikaela Shiffrin med kun 0,11 sekunder. Scheib, som forsøker å forsvare storslalåmtittelen sin fra forrige sesong, falt ut for andre gang på rad etter at hun hektet seg på en port og mistet staven. Robinson, som var toer i Killington i 2023, snudde halvtidsledelse for Shiffrin til seier, mens Paula Moltzan tok tredjeplassen og sikret en amerikansk dobbel.",
+   "utovere": [
+    "Alice Robinson",
+    "Franziska Gritsch",
+    "Julia Scheib",
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "AUT",
+    "NZL",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165567/"
+  },
   {
    "id": 255658,
    "publisert": "2026-11-28 19:43",
