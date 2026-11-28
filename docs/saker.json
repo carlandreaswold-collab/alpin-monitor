@@ -1,6 +1,6 @@
 {
- "oppdatert": "2026-11-28T15:45:19.877Z",
- "antall": 785,
+ "oppdatert": "2026-11-28T16:00:47.650Z",
+ "antall": 787,
  "saker": [
   {
    "id": 253453,
@@ -47,6 +47,27 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://sport.orf.at/stories/3165555/"
+  },
+  {
+   "id": 253855,
+   "publisert": "2026-11-28 16:13",
+   "publisert_iso": "2026-11-28T15:13:13.000Z",
+   "kilde": "Expressen",
+   "kilde_land": "SWE",
+   "tittel": "Sara Hector i slagposisjon før andre omgang",
+   "ingress": "Sara Hector ligger godt an og har gode muligheter for topplassering etter første omgang.",
+   "spik": "Sara Hector ligger på tredjeplass etter første omgang av storslalåmen i Killington, 86 hundredeler bak ledende Mikaela Shiffrin. Mellom dem finner vi Alice Robinson fra New Zealand, bare 39 hundredeler bak Shiffrin. Hector er en av verdens beste i storslalåm og tok OL-gull i Beijing 2022 samt sølv i Milano-Cortina 2026 — hun er et kjent navn i toppen av denne grenen, og en sterk andreomdel kan gi henne seier.",
+   "utovere": [
+    "Mikaela Shiffrin",
+    "Sara Hector"
+   ],
+   "land": [
+    "SWE",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.expressen.se/sport/alpint/sara-hector-har-slaglage-infor-andra-aket-khz7t/"
   },
   {
    "id": 253276,
@@ -104,6 +125,27 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/veleslalom-v-killingtonu-z-mikaelo-shiffrin-nejo-dvornik/801592"
+  },
+  {
+   "id": 253870,
+   "publisert": "2026-11-28 14:36",
+   "publisert_iso": "2026-11-28T13:36:53.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Storslalåm i Killington: Mikaela Shiffrin tar ledelsen",
+   "ingress": "Mikaela Shiffrin leverte en fremragende første omgang i storslalåmen i Killington og leder foran finaleomgangen.",
+   "spik": "Mikaela Shiffrin leder storslalåmen i Killington etter første omgang i det hun beskriver som en bevisst satsing på storslalåm denne sesongen. Amerikaneren er tidenes mestvinnende utøver i alpint med over 90 verdenscupseirer, men har hatt en tøff periode etter en alvorlig kneskade i januar 2024. Killington er tradisjonelt et hjemmebaneløp for Shiffrin, som har vunnet der en rekke ganger tidligere, og tilhengerskaren er alltid enorm på det populære østkystanlegget i Vermont.",
+   "utovere": [
+    "Mikaela Shiffrin",
+    "Neja Dvornik"
+   ],
+   "land": [
+    "SLO",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/veleslalom-v-killingtonu-mikaela-shiffrin-z-odlicno-voznjo-na-prvo-mesto/801592"
   },
   {
    "id": 252735,
