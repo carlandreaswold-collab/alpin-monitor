@@ -1,7 +1,48 @@
 {
- "oppdatert": "2026-11-28T19:30:42.074Z",
- "antall": 812,
+ "oppdatert": "2026-11-28T19:45:30.675Z",
+ "antall": 814,
  "saker": [
+  {
+   "id": 256517,
+   "publisert": "2026-11-28 20:40",
+   "publisert_iso": "2026-11-28T19:40:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Mathiou levde ut drømmen: «Jeg er stolt». Bassino fornøyd med mer enn bare rennet",
+   "ingress": "Mathiou beskrev seieren som en drøm som gikk i oppfyllelse og roste sin egen utnyttelse av situasjonen. Bassino uttrykte tilfredshet med både rennet og noe utover selve konkurransen.",
+   "spik": "Sophie Mathiou leverte en stor overraskelse i Killington-storslalåmen med en imponerende opptur fra 30.-plass etter første omgang til en endelig 8.-plass, noe hun selv beskrev som en drøm som gikk i oppfyllelse. For Italia var det et relativt godt lagsresultat med fem utøvere i poengene, til tross for fraværet av Federica Brignone, som ikke vil returnere til konkurranse. Marta Bassino er fortsatt langt fra sitt beste nivå, mens Sofia Goggia, som var på vei tilbake etter skade, erkjente at hun bommet i første omgang og at løypen var i dårlig stand til andre.",
+   "utovere": [
+    "Marta Bassino"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/mathiou-il-sogno-che-diventa-realta-ho-sfruttato-la-situazione-sono-orgogliosa-bassino-contenta-della-gara-e-non-solo"
+  },
+  {
+   "id": 256533,
+   "publisert": "2026-11-28 20:33",
+   "publisert_iso": "2026-11-28T19:33:31.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Robinson slo Shiffrin på målstreken",
+   "ingress": "Alice Robinson sikret seg seieren foran Mikaela Shiffrin i et dramatisk alpinrenn. New zealenderen tok førsteplassen i siste liten.",
+   "spik": "Alice Robinson vant storslalåmrennet i Killington med kun 0,11 sekunder foran Mikaela Shiffrin, mens Paula Moltzan tok tredjeplassen 0,54 sekunder bak. Robinson fra New Zealand er en av de mest spennende utøverne i kvinnenes verdenscup og ble verdenstoer i storslalåm allerede i 2019, bare 17 år gammel. Shiffrin, som er den mestvinnende alpinisten i verdenscuphistorien med over 90 seire, måtte denne gang se seg slått på målstreken i sitt hjemland.",
+   "utovere": [
+    "Alice Robinson",
+    "Mikaela Shiffrin",
+    "Paula Moltzan"
+   ],
+   "land": [
+    "NZL",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/video/2026/robinson-schnappt-shiffrin/"
+  },
   {
    "id": 256130,
    "publisert": "2026-11-28 20:12",
