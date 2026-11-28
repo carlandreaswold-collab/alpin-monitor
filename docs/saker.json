@@ -1,7 +1,180 @@
 {
- "oppdatert": "2026-11-28T00:45:08.546Z",
- "antall": 773,
+ "oppdatert": "2026-11-28T14:42:32.735Z",
+ "antall": 782,
  "saker": [
+  {
+   "id": 252733,
+   "publisert": "2026-11-28 15:20",
+   "publisert_iso": "2026-11-28T14:20:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Damekonkurranser på «Birds of Prey» bekreftet (11.–13. desember): Tilbake til Beaver Creek etter to år",
+   "ingress": "Det er bekreftet at kvinnene konkurrerer på den legendariske «Birds of Prey»-løypen i Beaver Creek i desember, to år etter siste besøk.",
+   "spik": "Det er bekreftet at kvinner skal konkurrere på den legendariske «Birds of Prey»-løypen i Beaver Creek 11.–13. desember, to år etter forrige besøk. «Birds of Prey» er opprinnelig kjent som en av de mest krevende og prestisjefylte herreløypene i verdenscupen, men damekonkurranser der har vært sjeldne. Tilbakekomsten er en del av en trend der FIS åpner flere ikoniske arenaer for begge kjønn, noe som vekker stor interesse i alpinmiljøet.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/confermate-anche-le-gare-femminili-sulla-birds-of-prey-11-13-dicembre-si-torna-a-beaver-creek-dopo-due-anni"
+  },
+  {
+   "id": 252843,
+   "publisert": "2026-11-28 14:36",
+   "publisert_iso": "2026-11-28T13:36:53.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Storslalåm i Killington med Mikaela Shiffrin og Neja Dvornik",
+   "ingress": "Storslalåm i Killington samler store navn som Mikaela Shiffrin og sloveniske Neja Dvornik til kamp om verdenscuppoeng.",
+   "spik": "Storslalåmrennet i Killington samler toppnavn som Mikaela Shiffrin og sloveniske Neja Dvornik til kamp om verdenscuppoeng. Shiffrin er rekordholderen i verdenscupen med over 90 seirer og har vunnet i Killington en rekke ganger – løypa på «Superstar» er blant hennes aller beste. Dvornik har etablert seg som en av Slovenias fremste håp i de tekniske disiplinene og representerer en ny generasjon som utfordrer de etablerte stjernene.",
+   "utovere": [
+    "Mikaela Shiffrin",
+    "Neja Dvornik"
+   ],
+   "land": [
+    "SLO",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/veleslalom-v-killingtonu-z-mikaelo-shiffrin-nejo-dvornik/801592"
+  },
+  {
+   "id": 252735,
+   "publisert": "2026-11-28 14:25",
+   "publisert_iso": "2026-11-28T13:25:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Godforhold i Killington – storslalåm på «Superstar» kl. 15.30, Goggia gjør sesongdebut",
+   "ingress": "Det er greie forhold i Killington, der storslalåmrennet på den kjente «Superstar»-løypa starter klokken 15.30. Sofia Goggia gjør sitt sesongdebut.",
+   "spik": "Forholdene i Killington beskrives som gode foran storslalåmrennet på «Superstar»-løypa, som starter klokken 15.30. Et av de store samtaletemaene er at italienske Sofia Goggia gjør sitt sesongdebut – Goggia er en av verdens beste fartskjørere og har vunnet olympisk gull og flere verdenscupkuler i utfor. At hun stiller i storslalåm viser bredden i feltets ambisjoner ved sesongstart.",
+   "utovere": [
+    "Sofia Goggia"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/condizioni-discrete-a-killington-alle-1530-si-parte-per-un-gigante-da-superstar-debutto-stagionale-di-goggia"
+  },
+  {
+   "id": 252863,
+   "publisert": "2026-11-28 13:53",
+   "publisert_iso": "2026-11-28T12:53:55.000Z",
+   "kilde": "franceinfo",
+   "kilde_land": "FRA",
+   "tittel": "Cyprien Sarrazin tilbake i konkurranse to år etter alvorlig ulykke",
+   "ingress": "To år etter en ulykke som nesten kostet ham livet er franske Cyprien Sarrazin tilbake i konkurranse – en lege kalte en eventuell bedring et mirakel.",
+   "spik": "To år etter en alvorlig ulykke som nesten kostet ham livet er franske Cyprien Sarrazin tatt ut til det franske landslaget for super-G-åpningen i Copper Mountain. En lege skal ha sagt at det ville være et mirakel om han noen gang kunne leve et selvstendig liv igjen. Sarrazin markerte seg sterkt i sesongen 2023/24 med flere utforsseire og var i ferd med å etablere seg blant verdens beste fartskjørere da ulykken inntraff, og comebacket hans er derfor en av de mest oppsiktsvekkende historiene i alpinsporten på mange år.",
+   "utovere": [
+    "Cyprien Sarrazin"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/si-un-jour-tu-retrouves-une-vie-autonome-ca-sera-un-miracle-deux-ans-apres-son-grave-accident-qui-a-failli-lui-coute-la-vie-le-phenix-cyprien-sarrazin-retrouve-la-competition_8297808.html#xtor=RSS-3-%5Bsports%2Fsports-d-hiver%2Fski-alpin%5D"
+  },
+  {
+   "id": 252796,
+   "publisert": "2026-11-28 12:03",
+   "publisert_iso": "2026-11-28T11:03:22.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Østerrikes fartsspesialister jakter Odermatt i super-G",
+   "ingress": "ØSVs fartsspesialister er klare til å utfordre Marco Odermatt i super-G og jakter på topplasseringer.",
+   "spik": "Østerrikes fartsspesialister, med Vincent Kriechmayr i spissen, er klare til å utfordre Marco Odermatt i super-G-åpningen i Copper Mountain lørdag. Kriechmayr, 35 år, vant super-G-kulen i 2021 og har stått på pallen i denne disiplinens verdenscuprangering hvert år siden 2018 – i fjor ble han nummer to bak Odermatt, som vant rennet foran nettopp ham og Raphael Haaser. Også Marco Schwarz regnes blant Østerrikes kort i de raske grenene denne sesongen.",
+   "utovere": [
+    "Marco Odermatt",
+    "Vincent Kriechmayr"
+   ],
+   "land": [
+    "AUT",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165495/"
+  },
+  {
+   "id": 252741,
+   "publisert": "2026-11-28 11:20",
+   "publisert_iso": "2026-11-28T10:20:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Brignone tre dager etter gullet: «Jeg nøt snøen med venner – etter nesten to år måtte jeg bare si stopp»",
+   "ingress": "Federica Brignone gjestet RAI 2 tre dager etter sin historiske seier og fortalte at hun koste seg i snøen med venner etter en svært krevende periode.",
+   "spik": "Tre dager etter sin historiske seier gjestet Federica Brignone RAI 2 og fortalte at hun hadde koset seg i snøen med venner etter det hun beskriver som nesten to svært krevende år. Brignone er en av de mest allsidige alpinistene i historien og har tatt verdenscupseire i alle de fem klassiske disiplinene. Den 34-årige italieneren vant også den samlede verdenscupkula i 2020 og har lenge vært en av sportens store profiler.",
+   "utovere": [
+    "Federica Brignone"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/fede-tre-giorni-dopo-brignone-su-rai-2-ora-mi-godo-la-neve-con-gli-amici-dopo-quasi-2-anni-cosi-ho-solo-detto-basta"
+  },
+  {
+   "id": 252800,
+   "publisert": "2026-11-28 09:46",
+   "publisert_iso": "2026-11-28T08:46:19.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Karl og Prommegger på pallen i åpningsrennet",
+   "ingress": "Karl og Prommegger sikret begge pallplasser i sesongåpningen innen alpint.",
+   "spik": "Olympiamester Benjamin Karl og rutinerte Andreas Prommegger sikret begge pallplasseringer da alpint snowboard innledet verdenscupsesongen med parallellstorslalåm i Snow Ruyi i Kina. Karl, 41 år, tapte finalen mot sveitsiske Dario Caviezel med kun 0,20 sekunder etter å ha kommet tilbake fra et midlertidig karrierestopp. Prommegger, 46 år, kom på tredjeplass og satte dermed punktum for en podiumtørke på over seks måneder – begge leverte imponerende under det som er en Hjem-VM-vinter for det østerrikske snowboardmiljøet.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165538/"
+  },
+  {
+   "id": 252744,
+   "publisert": "2026-11-28 08:55",
+   "publisert_iso": "2026-11-28T07:55:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Startliste for super-G i Copper: Von Allmen åpner, Odermatt med startnummer 11",
+   "ingress": "Von Allmen åpner første gruppe i super-G i Copper Mountain, etterfulgt av Paris. Odermatt starter med nummer 11, foran Sarrazin og Franzoni.",
+   "spik": "Frantz von Allmen åpner konkurransen i super-G i Copper Mountain, mens regjerende storfavoritt Marco Odermatt starter med startnummer 11, foran franskmennene Cyprien Sarrazin og Alexis Franzoni. Von Allmen er en av de mest spennende unge fartskjørerne i sveitsisk alpint og har allerede vist seg kapabel til å utfordre de beste. Sarrazins deltakelse er spesielt ladet, ettersom han gjør comeback etter den alvorlige ulykken for to år siden.",
+   "utovere": [
+    "Cyprien Sarrazin",
+    "Dominik Paris",
+    "Franjo von Allmen",
+    "Giovanni Franzoni",
+    "Marco Odermatt"
+   ],
+   "land": [
+    "FRA",
+    "ITA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/la-startlist-del-super-g-di-copper-von-allmen-apre-il-primo-gruppo-poi-paris-n-11-per-odermatt-seguito-da-sarrazin-e-franzoni"
+  },
+  {
+   "id": 252713,
+   "publisert": "2026-11-28 02:21",
+   "publisert_iso": "2026-11-28T01:21:23.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Super-G i Copper Mountain: Odermatt leder startlisten",
+   "ingress": "Marco Odermatt topper startlisten til herrenes Super-G i Copper Mountain, som åpner fartsprogrammet i verdenscupen.",
+   "spik": "Marco Odermatt topper startlisten til herrenes super-G i Copper Mountain, som åpner fartsprogrammet i verdenscupen. Sveitseren er den dominerende krafta i alpinsporten de siste sesongene og har vunnet super-G-kulen flere ganger på rad. Copper Mountain vendte tilbake til verdenscupkalenderen forrige sesong etter et opphold siden 1976, og Odermatt vant da rennet foran Kriechmayr og Haaser.",
+   "utovere": [
+    "Marco Odermatt"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/copper-mountain-mens-super-g-start-list-odermatt-leads-speed-opener/"
+  },
   {
    "id": 252345,
    "publisert": "2026-11-28 01:15",
