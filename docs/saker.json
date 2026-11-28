@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-11-28T15:00:13.074Z",
- "antall": 782,
+ "oppdatert": "2026-11-28T15:15:20.505Z",
+ "antall": 783,
  "saker": [
+  {
+   "id": 253276,
+   "publisert": "2026-11-28 16:05",
+   "publisert_iso": "2026-11-28T15:05:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Strålende Shiffrin leder etter første omgang i Killington",
+   "ingress": "Mikaela Shiffrin leverte en imponerende første omgang i Killington og leder foran Robinson med fire tideler.",
+   "spik": "Mikaela Shiffrin leder etter første omgang i Killington med fire tideler ned til Alice Robinson fra New Zealand. Det bemerkelsesverdige er at Shiffrin aldri har vunnet en storslalåm på hjemmebanen «Superstar» i Killington – noe som er ett av de få hullene i karrieren hennes. Det var nettopp her hun skadet seg da hun nærmet seg sin 100. verdenscupseier. Med over 90 verdenscupseirer er Shiffrin historiens mestervinnende alpinist, og et Killington-gjennombrudd i storslalåm ville bety mye.",
+   "utovere": [
+    "Alice Robinson",
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "NZL",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/shiffrin-che-bellezza-1-manche-magnifica-a-killington-4-decimi-su-robinson-poi-i-distacchi-sono-importanti"
+  },
   {
    "id": 252733,
    "publisert": "2026-11-28 15:20",
