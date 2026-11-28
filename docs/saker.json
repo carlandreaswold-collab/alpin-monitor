@@ -1,7 +1,44 @@
 {
- "oppdatert": "2026-11-28T19:45:30.675Z",
- "antall": 814,
+ "oppdatert": "2026-11-28T20:00:36.335Z",
+ "antall": 816,
  "saker": [
+  {
+   "id": 256791,
+   "publisert": "2026-11-28 20:53",
+   "publisert_iso": "2026-11-28T19:53:48.000Z",
+   "kilde": "Expressen",
+   "kilde_land": "SWE",
+   "tittel": "Snø og sterk vind avlyser super-G-premieren",
+   "ingress": "Snø og kraftig vind førte til at åpningsrennet i super-G ble avlyst.",
+   "spik": "Åpningsrennet i super-G for herrer i verdenscupen ble avlyst på grunn av snøfall og kraftig vind i Copper Mountain, USA. Starten ble først utsatt nesten en time, men FIS måtte til slutt avlyse hele rennet. Den svenske fartsspesialisten Felix Monsén var den eneste svenske startende i løpet. Det er foreløpig uklart om rennet vil bli kjørt på et annet tidspunkt, mens storslalåmen for herrer fortsatt står på programmet søndag.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.expressen.se/sport/alpint/sno-och-hard-vind-staller-in-premiaren-i-super-g/"
+  },
+  {
+   "id": 256680,
+   "publisert": "2026-11-28 20:45",
+   "publisert_iso": "2026-11-28T19:45:44.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Robinson slo Shiffrin med 0,11 sekunder i storslalåm i Killington",
+   "ingress": "Alice Robinson vant storslalåmen i Killington og slo Mikaela Shiffrin med kun 0,11 sekunder.",
+   "spik": "Nyzealandske Alice Robinson vant storslalåmen i Killington og slo Mikaela Shiffrin med kun 0,11 sekunder i det som var Shiffrins første renn på Superstar-løypen siden hun krasjet i storslalåmen der i 2024. Robinson snudde løpet i tredje sektor på andreomlopen, der hun hentet inn hele 0,38 sekunder på amerikaneren. Paula Moltzan kompletterte pallen som nummer tre, noe som sørget for to amerikanske utøvere på pallen foran hjemmepublikumet i Vermont.",
+   "utovere": [
+    "Alice Robinson",
+    "Mikaela Shiffrin",
+    "Paula Moltzan"
+   ],
+   "land": [
+    "NZL",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/alice-robinson-edges-shiffrin-by-0-11-in-killington-giant-slalom/"
+  },
   {
    "id": 256517,
    "publisert": "2026-11-28 20:40",
