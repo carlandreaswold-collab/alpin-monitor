@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-11-29T22:30:18.927Z",
- "antall": 861,
+ "oppdatert": "2026-11-29T22:39:58.080Z",
+ "antall": 862,
  "saker": [
+  {
+   "id": 265045,
+   "publisert": "2026-11-29 23:37",
+   "publisert_iso": "2026-11-29T22:37:30.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Lucas Pinheiro Braathen lykkes også i Copper Mountain",
+   "ingress": "Lucas Pinheiro Braathen fortsatte sin sterke form med suksess i Copper Mountain.",
+   "spik": "Lucas Pinheiro Braathen vant storslalåmrennet i Copper Mountain og tok sin tredje seiersseiret i inneværende sesong. Det var også fjerde strake verdenscupseier i storslalåm på tvers av sesonger for brasilianeren, som befester sin posisjon som en av de mest dominerende utøverne i disiplinen. Braathen, som kjørte for Norge frem til 2022 før han valgte å representere Brasil, har siden byttet land markert seg som en toppkandidat i tekniske disipliner. Stefan Brennsteiner fra Østerrike og tyske Anton Grammel fulgte på de neste plassene på pallen.",
+   "utovere": [
+    "Lucas Braathen",
+    "Stefan Brennsteiner"
+   ],
+   "land": [
+    "AUT",
+    "BRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/video/2026/pinheiro-braathen-erfolgreich/"
+  },
   {
    "id": 264846,
    "publisert": "2026-11-29 23:25",
