@@ -1,7 +1,94 @@
 {
- "oppdatert": "2026-11-29T20:00:40.413Z",
- "antall": 842,
+ "oppdatert": "2026-11-29T20:15:41.289Z",
+ "antall": 846,
  "saker": [
+  {
+   "id": 262934,
+   "publisert": "2026-11-29 21:09",
+   "publisert_iso": "2026-11-29T20:09:58.000Z",
+   "kilde": "Expressen",
+   "kilde_land": "SWE",
+   "tittel": "Svenskene delte femteplassen i USA",
+   "ingress": "De svenske alpinistene delte femteplassen under rennet i USA i et jevnt oppgjør.",
+   "spik": "Sara Hector og Hanna Aronsson Elfman endte delt 5.-plass i verdenscupslalåmen i Killington med identisk tid – noe som skjer svært sjelden i alpint. Aronsson Elfman hadde tatt ledelsen etter sitt andreomdrag fra 8.-plass, og Hector matchet henne nøyaktig fra 6.-plass. Totalt tre svenske løpere endte i topp åtte, med Anna Swenn-Larsson på 8.-plass. Rennet ble vunnet av Camille Rast foran Lara Colturi, mens Mikaela Shiffrin tok 3.-plassen i sin sesongpremiere i slalåm.",
+   "utovere": [
+    "Hanna Aronsson Elfman",
+    "Sara Hector"
+   ],
+   "land": [
+    "SWE"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.expressen.se/sport/alpint/svenskorna-delade-pa-femteplatsen-i-usa/"
+  },
+  {
+   "id": 262986,
+   "publisert": "2026-11-29 21:09",
+   "publisert_iso": "2026-11-29T20:09:02.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Aicher imponerte – Shiffrin skuffet igjen",
+   "ingress": "Aicher leverte en strålende prestasjon, mens Shiffrin igjen endte med skuffelse i alpinrennet.",
+   "spik": "Emma Aicher leverte et strålende andreomdrag i slalomrennet i Killington og klatret fra 15.-plass til en sterk 7.-plass. Den 23 år gamle tyske løperen har etablert seg som en av Tysklands fremste teknikkspesialister de siste sesongene. Mikaela Shiffrin, som dagen før tok en 2.-plass i storslalåm, skuffet igjen i sin paradedisiplin og måtte nøye seg med 3.-plass bak Camille Rast og Lara Colturi. Lena Dürr hadde en dag å glemme og endte nest sist på 26.-plass.",
+   "utovere": [
+    "Emma Aicher",
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "GER",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/regional/br/br-slalom-killington-aicher-furios-shiffrin-enttaeuscht-erneut-104.html"
+  },
+  {
+   "id": 262900,
+   "publisert": "2026-11-29 21:08",
+   "publisert_iso": "2026-11-29T20:08:00.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Truppe så vidt utenfor pallen i thriller",
+   "ingress": "Det var hårfint da Truppe gikk glipp av pallplass i et dramatisk og spennende alpinrenn.",
+   "spik": "Katharina Truppe gikk glipp av pallplass i Killington-slalåmen med kun 0,11 sekunder – altså 11 hundredeler – bak Mikaela Shiffrin på 3.-plass. Kärntner-løperen hadde ledet etter første omdrag sammen med Shiffrin, men en grov feil i finalen kostet henne podiet. Truppe var likevel nær: Hun tok sin første pallplass denne sesongen i Levi, og 4.-plassen i Killington bekrefter at formen peker riktig vei. Rennet ble avgjort under vanskelige forhold med regn og myk snø.",
+   "utovere": [
+    "Camille Rast",
+    "Katharina Truppe",
+    "Lara Colturi",
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "ALB",
+    "GER",
+    "SUI",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165638/"
+  },
+  {
+   "id": 262914,
+   "publisert": "2026-11-29 21:05",
+   "publisert_iso": "2026-11-29T20:05:30.000Z",
+   "kilde": "SVT Sport",
+   "kilde_land": "SWE",
+   "tittel": "Camille Rast tok ledelsen fra Shiffrin – svenskene i tet",
+   "ingress": "Camille Rast slo til og snappet ledelsen fra Shiffrin, mens de svenske utøverne inntok toppposisjonene i rennet.",
+   "spik": "Sveitsiske Camille Rast vant slalåmen i Killington og slo dermed Mikaela Shiffrin, som ledet etter første omdrag. Det var Rasts andre strake seier på samme sted, og hun var selv overrasket over resultatet. Lara Colturi, datter av den italienske OL-mesteren Daniela Ceccarelli, tok andreplassen for Albania. Shiffrin, som denne sesongen bevisst prioriterer storslalåm og super-G på bekostning av slalåm, startet i grenen for første gang denne sesongen og endte på 3.-plass. De svenske løperne Hanna Aronsson Elfman og Sara Hector delte 5.-plassen.",
+   "utovere": [
+    "Camille Rast",
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "SUI",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.svt.se/sport/alpint/camille-rast-snuvade-ledande-shiffrin-svenskorna-i-ledarstol"
+  },
   {
    "id": 262679,
    "publisert": "2026-11-29 20:56",
