@@ -1,6 +1,6 @@
 {
- "oppdatert": "2026-11-29T19:15:23.854Z",
- "antall": 837,
+ "oppdatert": "2026-11-29T19:30:28.512Z",
+ "antall": 838,
  "saker": [
   {
    "id": 262117,
@@ -322,6 +322,21 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/slalom-vodi-shiffrin-a-razlike-na-vrhu-so-zelo-majhne/801663"
+  },
+  {
+   "id": 262416,
+   "publisert": "2026-11-29 15:53",
+   "publisert_iso": "2026-11-29T14:53:50.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Finalekjøring i kvinnenes slalåm i Killington",
+   "ingress": "Kvinnene kjørte finalerunden i slalåmrennet i Killington.",
+   "spik": "Kvinnene gjennomførte finalekjøringen i slalåmrennet i Killington, Vermont – et av de mest tradisjonsrike stoppene på Verdenscupen i alpint. Killington har siden 2016 vært fast vertskap for verdenscupåpningen på tekniske disipliner for kvinner i USA, og rennet samler alltid stort publikum og mye oppmerksomhet. Artikkelteksten gir ingen detaljer om resultater eller vinnere, så konkrete navn og tider er foreløpig ikke tilgjengelig.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/finalna-voznja-zenskega-slaloma-v-killingtonu/801663"
   },
   {
    "id": 258713,
