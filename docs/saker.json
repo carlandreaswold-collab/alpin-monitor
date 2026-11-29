@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-11-29T15:00:28.196Z",
- "antall": 823,
+ "oppdatert": "2026-11-29T15:15:29.131Z",
+ "antall": 824,
  "saker": [
+  {
+   "id": 259353,
+   "publisert": "2026-11-29 16:07",
+   "publisert_iso": "2026-11-29T15:07:14.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Storslalomkjørerne samles i Copper Mountain – Kranjec er Slovenias håp",
+   "ingress": "Storslalomutøverne er samlet i Copper Mountain, der Slovenia stiller med Kranjec som sitt fremste kort.",
+   "spik": "Storslalomutøverne er samlet i Copper Mountain i Colorado for tidlig sesongtrening, og Slovenia stiller med Zan Kranjec som sitt fremste kort. Kranjec er en av verdens mest erfarne storslalomspesialister og har flere pallplasseringer i verdenscupen på CV-en. Han vant storslalomkulen i 2022/23-sesongen og er jevnlig med i toppen av storslalomklassementet. Slovenia har en sterk tradisjon i denne grenen, og mye av forventningene til nasjonen hviler på Kranjecs skuldre.",
+   "utovere": [
+    "Zan Kranjec"
+   ],
+   "land": [
+    "SLO"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/veleslalomisti-zbrani-v-copper-mountainu-slovensko-orozje-bo-kranjec/801665"
+  },
   {
    "id": 259185,
    "publisert": "2026-11-29 15:53",
