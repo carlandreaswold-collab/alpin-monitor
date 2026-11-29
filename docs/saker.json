@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-11-29T17:45:27.300Z",
- "antall": 830,
+ "oppdatert": "2026-11-29T18:00:39.390Z",
+ "antall": 832,
  "saker": [
+  {
+   "id": 261219,
+   "publisert": "2026-11-29 18:57",
+   "publisert_iso": "2026-11-29T17:57:19.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Fjorårets vinner Brennsteiner igjen i tet etter 1. omgang",
+   "ingress": "Stefan Brennsteiner, som vant samme renn i fjor, leder etter første omgang.",
+   "spik": "Stefan Brennsteiner leder etter første omgang i storslalåmrennet i Copper Mountain, og forsøker å forsvare seieren fra samme renn i fjor. Like bak ham ligger Lucas Pinheiro Braathen, mens Sam Maes fra Belgia, tysken Anton Grammel og østerrikeren Joshua Sturm har overrasket ved å kare seg langt opp i mellomklassementet – ingen av dem har tidligere stått på et verdenscuppall. Copper Mountain er tradisjonelt den første storslalåmkonkurransen i verdenscupsesongen og markerer åpningen av den tekniske disiplinen.",
+   "utovere": [
+    "Lucas Braathen",
+    "Stefan Brennsteiner"
+   ],
+   "land": [
+    "AUT",
+    "BRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/vorjahressieger-stefan-brennsteiner/"
+  },
   {
    "id": 261019,
    "publisert": "2026-11-29 18:40",
@@ -133,6 +154,27 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/veleslalomisti-zbrani-v-copper-mountainu-slovensko-orozje-bo-kranjec/801665"
+  },
+  {
+   "id": 261319,
+   "publisert": "2026-11-29 16:07",
+   "publisert_iso": "2026-11-29T15:07:14.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Brennsteiner raskest i første omgang – Kranjec slet på hele løypa",
+   "ingress": "Stefan Brennsteiner var raskest i første omgang, mens Kranjec tapte tid gjennom hele løypen.",
+   "spik": "Stefan Brennsteiner var raskest i første omgang i storslalåmrennet i Copper Mountain, mens sloveneren Zan Kranjec slet gjennom hele løypen. Brennsteiner er en østerriksk allroundkjører som har markert seg stadig sterkere i storslalåm de siste sesongene. Kranjec er normalt en av de fremste storslalåmkjørerne i verdenscupen og har tidligere vunnet disiplinens sammenlagtkule, noe som gjør en slik skuffende omgang ekstra overraskende.",
+   "utovere": [
+    "Stefan Brennsteiner",
+    "Zan Kranjec"
+   ],
+   "land": [
+    "AUT",
+    "SLO"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/najhitrejsi-v-prvi-voznji-brennsteiner-kranjec-izgubljal-po-celi-progi/801665"
   },
   {
    "id": 259185,
