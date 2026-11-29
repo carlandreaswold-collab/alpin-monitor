@@ -1,7 +1,77 @@
 {
- "oppdatert": "2026-11-29T21:00:34.381Z",
- "antall": 849,
+ "oppdatert": "2026-11-29T21:15:54.706Z",
+ "antall": 854,
  "saker": [
+  {
+   "id": 263710,
+   "publisert": "2026-11-29 22:13",
+   "publisert_iso": "2026-11-29T21:13:41.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Anton Grammel på pallen for første gang",
+   "ingress": "Anton Grammel tok sin første pallplass i karrieren i alpint.",
+   "spik": "Anton Grammel tok sitt første pallplassering i verdenscupen da han ble nummer tre i riesenslalåmen i Copper Mountain i Colorado. Den 28-åringen fra Kressbronn forbedret sitt personlige rekordresultat kraftig – tidligere var en sjuendeplass i Lillehammer i mars hans beste. Grammel lå som nummer fire etter første omgang og klatret ett hakk i finalen, 0,54 sekunder bak vinneren Lucas Pinheiro Braathen. Det var også det første pallresultatet for det tyske herrelandslaget denne sesongen.",
+   "utovere": [
+    "Lucas Braathen",
+    "Oscar Heine",
+    "Stefan Brennsteiner"
+   ],
+   "land": [
+    "AUT",
+    "BRA",
+    "GER"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/regional/br/br-riesenslalom-sensation-grammel-rast-erstmals-aufs-podest-102.html"
+  },
+  {
+   "id": 263584,
+   "publisert": "2026-11-29 22:02",
+   "publisert_iso": "2026-11-29T21:02:32.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Lucas Pinheiro Braathen tok sin tredje seier denne sesongen",
+   "ingress": "Braathen befester sin dominans denne sesongen med sin tredje strake seier i alpint.",
+   "spik": "Lucas Pinheiro Braathen vant riesenslalåmen i Copper Mountain og tok sin tredje seier av fire mulige denne sesongen, i tillegg til at det er hans fjerde riesenslalåmseier på rad over sesonggrenser. Den brasiliansk-norske utøveren passerte ledende Stefan Brennsteiner i annenomgangen og viste nok en gang sin overlegne finalekjøring. Braathen byttet nasjonalitet fra Norge til Brasil i 2023 og har siden etablert seg som en av verdens beste storslalåmkjørere. Anton Grammel tok karrierens første pallplass som nummer tre.",
+   "utovere": [
+    "Lucas Braathen",
+    "Stefan Brennsteiner"
+   ],
+   "land": [
+    "AUT",
+    "BRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/saisonsieg-pinheiro-braathen/"
+  },
+  {
+   "id": 263624,
+   "publisert": "2026-11-29 22:02",
+   "publisert_iso": "2026-11-29T21:02:18.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Brennsteiner på andreplass i Copper Mountain-RTL",
+   "ingress": "Østerrikske Brennsteiner sikret en sterk andreplass i riesentorlauf i Copper Mountain.",
+   "spik": "Stefan Brennsteiner tok andreplass i verdenscupriesenslalåmen i Copper Mountain, 0,14 sekunder bak vinneren Lucas Pinheiro Braathen. Salzburg-utøveren ledet etter første omgang, men ble slått av Braathen i finalen – noe som gjenspeiler et kjent mønster denne sesongen der brasilianeren har vært umulig å slå. Østerrikerens lagkamerat Joshua Sturm ble nummer fire, mens Marco Schwarz endte på sjuendeplass. Verdenscupkaravanen reiser nå til Beaver Creek, der det venter to utforkjøringer, en super-G og en avsluttende riesenslalåm.",
+   "utovere": [
+    "Joshua Sturm",
+    "Lucas Braathen",
+    "Marco Odermatt",
+    "Marco Schwarz",
+    "Stefan Brennsteiner"
+   ],
+   "land": [
+    "AUT",
+    "BRA",
+    "FRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165650/"
+  },
   {
    "id": 263423,
    "publisert": "2026-11-29 21:58",
@@ -542,6 +612,27 @@
    "url": "https://www.rtvslo.si/sport/najhitrejsi-v-prvi-voznji-brennsteiner-kranjec-izgubljal-po-celi-progi/801665"
   },
   {
+   "id": 263683,
+   "publisert": "2026-11-29 16:07",
+   "publisert_iso": "2026-11-29T15:07:14.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Pinheiro Braathen fortsetter seiersrekken i Copper Mountain",
+   "ingress": "Lucas Pinheiro Braathen holdt seiersrekken sin i live med en ny sterk prestasjon i Copper Mountain.",
+   "spik": "Lucas Pinheiro Braathen vant riesenslalåmen i Copper Mountain og tok dermed sin tredje seier i de fire rennene som er arrangert så langt denne sesongen. Den Brasil-representerende, norskfødte utøveren har nå vunnet fire riesenslalåmer på rad over sesonggrenser, noe som befester ham som den klart dominerende kreftene i disiplinen. Braathen, som byttet nasjonalitet fra Norge til Brasil i 2023, har raskt markert seg som en av de mest formidable slalåm- og gigantslalåmkjørerne i verdenscupen. Sloveneren Zan Kranjec endte innenfor topp ti.",
+   "utovere": [
+    "Lucas Braathen",
+    "Zan Kranjec"
+   ],
+   "land": [
+    "BRA",
+    "SLO"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/pinheiro-braathen-v-copper-mountainu-nadaljeval-zmagoviti-niz/801665"
+  },
+  {
    "id": 259185,
    "publisert": "2026-11-29 15:53",
    "publisert_iso": "2026-11-29T14:53:50.000Z",
@@ -593,6 +684,31 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/finalna-voznja-zenskega-slaloma-v-killingtonu/801663"
+  },
+  {
+   "id": 263684,
+   "publisert": "2026-11-29 15:53",
+   "publisert_iso": "2026-11-29T14:53:50.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Rast og Colturi stoppet Shiffrin-seier – Dvornik tok andrebeste tid i finalen",
+   "ingress": "Shiffrin ble nektet seier av Rast og Colturi i den andre omgangen, mens Neja Dvornik imponerte med andrebeste tid i finalen.",
+   "spik": "Mikaela Shiffrin ble nektet seier i Copper Mountain da Rast og Colturi kjørte raskere i den andre omgangen og tok plassen foran henne. Shiffrin, som er verdens mestdekorerte alpinistinner med over 90 verdenscupseirer, startet sesongen som storfavoritt, men møtte hard motstand i finalen. Den slovenske utøveren Neja Dvornik imponerte med andrebeste tid i annenomgangen og befestet sin posisjon som et av de sterkeste nye navnene i damesiden av alpinsporten.",
+   "utovere": [
+    "Camille Rast",
+    "Lara Colturi",
+    "Mikaela Shiffrin",
+    "Neja Dvornik"
+   ],
+   "land": [
+    "ALB",
+    "SLO",
+    "SUI",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/rast-in-colturi-na-drugi-progi-preprecili-slavje-shiffrin-drugi-cas-finala-neje-dvornik/801663"
   },
   {
    "id": 258713,
