@@ -1,6 +1,6 @@
 {
- "oppdatert": "2026-11-29T23:00:20.028Z",
- "antall": 863,
+ "oppdatert": "2026-11-29T23:15:23.015Z",
+ "antall": 864,
  "saker": [
   {
    "id": 265395,
@@ -810,6 +810,27 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/pinheiro-braathen-v-copper-mountainu-nadaljeval-zmagoviti-niz/801665"
+  },
+  {
+   "id": 265695,
+   "publisert": "2026-11-29 16:07",
+   "publisert_iso": "2026-11-29T15:07:14.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Pinheiro Braathen fortsetter seiersrekken – Kranjec blant topp ti",
+   "ingress": "Pinheiro Braathen holdt seiersrekken i gang, mens Kranjec sikret seg en plass blant de ti beste i alpinkonkurransen.",
+   "spik": "Lucas Pinheiro Braathen fortsetter seiersrekken sin i verdenscupen, mens sloveneren Zan Kranjec tok seg inn blant de ti beste. Braathen, som representerer Brasil etter å ha skiftet nasjonalitet fra Norge, har vært i strålende form og vunnet flere renn denne sesongen. Kranjec er Slovenias fremste alpinist i tekniske disipliner og har tidligere vunnet verdenscuprennet i kjempeslalåm på hjemmebane i Kranjska Gora. En topp ti-plassering bekrefter at han fortsatt er en solid kraft i det internasjonale alpinmiljøet.",
+   "utovere": [
+    "Lucas Braathen",
+    "Zan Kranjec"
+   ],
+   "land": [
+    "BRA",
+    "SLO"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/pinheiro-braathen-nadaljeval-zmagoviti-niz-kranjec-v-deseterici/801665"
   },
   {
    "id": 259185,
