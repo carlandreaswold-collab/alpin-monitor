@@ -1,7 +1,30 @@
 {
- "oppdatert": "2026-11-29T15:30:08.785Z",
- "antall": 824,
+ "oppdatert": "2026-11-29T15:45:26.972Z",
+ "antall": 825,
  "saker": [
+  {
+   "id": 259593,
+   "publisert": "2026-11-29 16:40",
+   "publisert_iso": "2026-11-29T15:40:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Grønt lys for Copper Mountain: Odermatt starter som nr. 2 i herreslalåmen",
+   "ingress": "Første omgang i herrenes storslalåm på Copper Mountain er klokken 18.00. Odermatt starter med startnummer 2, mens Vinatzer leder det italienske laget.",
+   "spik": "Herrenes storslalåm på Copper Mountain starter klokken 18.00 norsk tid, med Marco Schwarz som åpner løypen og regjerende verdenscupvinner Marco Odermatt på startnummer 2. Odermatt, som dominerte fjorårssesongen med en historisk total på over 2000 verdenscuppoeng, jakter sitt første renn på Copper Mountain og vil raskt ta innpå serieleder Lucas Pinheiro Braathen, som vant åpningsrennet i Sölden og starter som nummer fire. Stefan Brennsteiner, som vant på denne banen for ett år siden, er blant favorittene, mens Henrik Kristoffersen og Atle Lie McGrath representerer norske interesser i feltet.",
+   "utovere": [
+    "Alex Vinatzer",
+    "Lucas Braathen",
+    "Marco Odermatt"
+   ],
+   "land": [
+    "BRA",
+    "ITA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/via-libera-per-copper-mountain-alle-1800-la-1-manche-del-gigante-maschile-odermatt-con-il-2-vinatzer-guida-l-italia"
+  },
   {
    "id": 259353,
    "publisert": "2026-11-29 16:07",
