@@ -1,7 +1,76 @@
 {
- "oppdatert": "2026-11-29T20:45:11.409Z",
- "antall": 846,
+ "oppdatert": "2026-11-29T21:00:34.381Z",
+ "antall": 849,
  "saker": [
+  {
+   "id": 263423,
+   "publisert": "2026-11-29 21:58",
+   "publisert_iso": "2026-11-29T20:58:38.000Z",
+   "kilde": "VG",
+   "kilde_land": "NOR",
+   "tittel": "Lucas Braathen vant i USA",
+   "ingress": "",
+   "spik": "Lucas Braathen vant storslalåmen i Copper Mountain i USA, og slo østerrikske Stefan Brennsteiner med 0,14 sekunder i sammenlagt tid. Braathen lå som nummer to etter første omgang, men leverte en forrykende andre omgang som ingen klarte å matche. Braathen konkurrerer for Brasil etter å ha byttet nasjon fra Norge i 2023, og har etablert seg som en av verdens beste storslalåmkjørere med blant annet OL-gull i slalåm under Vinter-OL i Milano-Cortina 2026.",
+   "utovere": [
+    "Lucas Braathen",
+    "Stefan Brennsteiner"
+   ],
+   "land": [
+    "AUT",
+    "BRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.vg.no/sport/i/OyQ3o1/lucas-braathen-vant-i-usa?utm_medium=rss"
+  },
+  {
+   "id": 263387,
+   "publisert": "2026-11-29 21:55",
+   "publisert_iso": "2026-11-29T20:55:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Pinheiro Braathen tok også storslalåmen i Copper – slo Brennsteiner",
+   "ingress": "Lucas Pinheiro Braathen gjentok Søldenbragden og vant storslalåmen i Copper Mountain, mens Brennsteiner måtte se seg slått.",
+   "spik": "Lucas Pinheiro Braathen vant storslalåmen i Copper Mountain og gjentok dermed seieren fra Sölden tidligere i sesongen – to storslalåmseire på rad i verdenscupen. Stefan Brennsteiner fra Østerrike, som vant i Copper Mountain året før, måtte denne gangen se seg slått av den brasilianske OL-mesteren. Marcel Odermatt, som normalt dominerer storslalåmklassen, måtte slite og nøye seg med en lavere plassering, noe som befester Braathens sterke posisjon i cupen allerede tidlig i sesongen.",
+   "utovere": [
+    "Lucas Braathen",
+    "Marco Odermatt",
+    "Sam Maes",
+    "Stefan Brennsteiner"
+   ],
+   "land": [
+    "AUT",
+    "BEL",
+    "BRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/bis-di-soelden-e-volo-in-coppa-pinheiro-braathen-si-prende-anche-il-gigante-di-copper-beffato-brennsteiner"
+  },
+  {
+   "id": 263367,
+   "publisert": "2026-11-29 21:45",
+   "publisert_iso": "2026-11-29T20:45:24.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Rast vant slalåm i Killington – Shiffrin tok sin 100. slalåmpall",
+   "ingress": "Rast sikret seg seieren i slalåmen i Killington, mens Mikaela Shiffrin markerte sin 100. pallplass i slalåm.",
+   "spik": "Sveitsiske Camille Rast vant dameslaråmen i Killington med 0,09 sekunder foran Lara Colturi fra Albania, mens Mikaela Shiffrin tok tredjeplassen og dermed sin 100. pallplass i slalåm i verdensucupen – som den første alpinisten noensinne til å nå 100 paller i én enkelt verdenscupgren. Shiffrin slo an tonen hjemme i Vermont foran jubilende hjemmepublikum, til tross for at hun gikk inn i sesongen med økt fokus på storslalåm og super-G. Colturi, som vant i Gurgl, og Rast kjempet helt til siste sektor, men det var sveitseren som holdt unna.",
+   "utovere": [
+    "Camille Rast",
+    "Lara Colturi",
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "ALB",
+    "SUI",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/camille-rast-wins-killington-womens-slalom/"
+  },
   {
    "id": 262934,
    "publisert": "2026-11-29 21:09",
