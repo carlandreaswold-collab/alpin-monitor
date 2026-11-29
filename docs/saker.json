@@ -1,7 +1,30 @@
 {
- "oppdatert": "2026-11-29T17:30:07.996Z",
- "antall": 829,
+ "oppdatert": "2026-11-29T17:45:27.300Z",
+ "antall": 830,
  "saker": [
+  {
+   "id": 261019,
+   "publisert": "2026-11-29 18:40",
+   "publisert_iso": "2026-11-29T17:40:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Brennsteiner imponerer i Copper-åpningen, men Braathen og Maes henger med",
+   "ingress": "Den erfarne østerrikeren Brennsteiner viste styrke i første omgang i Copper, men Lucas Pinheiro Braathen og Maes holdt seg i rute.",
+   "spik": "Stefan Brennsteiner leder etter første omgang i storslalåmåpningen i Copper Mountain, og viser igjen at den amerikanske bakken er hans hjemmebane. Østerrikeren fra Salzburg vant her i 2025 – det eneste verdenscopseieren i karrieren hans – og fremstår nå som klar favoritt foran annen omgang. Lucas Pinheiro Braathen, som representerer Brasil og leder verdenscupen sammenlagt, ligger godt an på andreplass, mens belgieren Maes er tett på på tredjeplass. Odermatt er i en ugunstig posisjon etter å ha truffet en port hardt øverst i løypa, med over ett sekund opp til ledelsen.",
+   "utovere": [
+    "Lucas Braathen",
+    "Sam Maes",
+    "Stefan Brennsteiner"
+   ],
+   "land": [
+    "AUT",
+    "BEL",
+    "BRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/chiamatela-casa-brennsteiner-il-veterano-austriaco-fa-paura-nella-1-di-copper-ma-pinheiro-braathen-tiene-e-maes"
+  },
   {
    "id": 260707,
    "publisert": "2026-11-29 18:00",
