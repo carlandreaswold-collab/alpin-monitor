@@ -1,6 +1,6 @@
 {
- "oppdatert": "2026-11-29T16:30:19.239Z",
- "antall": 826,
+ "oppdatert": "2026-11-29T16:45:28.747Z",
+ "antall": 827,
  "saker": [
   {
    "id": 260134,
@@ -87,6 +87,25 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/slalom-v-killingtonu-bo-odprla-mikaela-shiffrin/801663"
+  },
+  {
+   "id": 260397,
+   "publisert": "2026-11-29 15:53",
+   "publisert_iso": "2026-11-29T14:53:50.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Slalåm: Shiffrin leder – svært jevnt i toppen",
+   "ingress": "Mikaela Shiffrin leder slalåmrennet, men forskjellene i toppen er minimale.",
+   "spik": "Mikaela Shiffrin leder slalåmrennet etter første omgang, men forskjellene i toppen er minimale. Shiffrin er historiens mestervinnende utøver i alpint med over 97 verdenscupseire, og slalåm er hennes sterkeste øvelse med flest individuelle seire. Hun har vunnet slalåmcupen sammenlagt en rekke ganger og er alltid en favoritt i tekniske øvelser. Et tett toppoppgjør betyr at alt avgjøres i den avsluttende omgangen.",
+   "utovere": [
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/slalom-vodi-shiffrin-a-razlike-na-vrhu-so-zelo-majhne/801663"
   },
   {
    "id": 258713,
