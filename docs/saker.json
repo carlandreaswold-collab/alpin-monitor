@@ -1,7 +1,83 @@
 {
- "oppdatert": "2026-11-28T22:30:12.851Z",
- "antall": 818,
+ "oppdatert": "2026-11-29T14:38:45.103Z",
+ "antall": 822,
  "saker": [
+  {
+   "id": 258713,
+   "publisert": "2026-11-29 15:15",
+   "publisert_iso": "2026-11-29T14:15:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Forsinkelse i Killington: Slalåm med Shiffrin som nr. 1 utsatt til 17.00",
+   "ingress": "Slalåmrennet i Killington er forsinket med 30 minutter og starter nå klokken 17.00, med Mikaela Shiffrin som første ut.",
+   "spik": "Slalåmrennet i Killington er forsinket med 30 minutter og starter nå klokken 17.00 norsk tid, med Mikaela Shiffrin som første ut. Forsinkelser i alpint skyldes ofte vær- eller føreforhold, og Killington i Vermont er kjent for variabelt klima tidlig i desember. Shiffrin har historisk dominert dette rennet, og hjemmepublikummet forventer alltid mye av den lokale stjernen på østkysten av USA.",
+   "utovere": [
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/situazione-di-nuovo-complicata-a-killington-30-minuti-di-ritardo-lo-slalom-con-shiffrin-n-1-partira-alle-1700"
+  },
+  {
+   "id": 258723,
+   "publisert": "2026-11-29 08:10",
+   "publisert_iso": "2026-11-29T07:10:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Schwarz foran Odermatt i Copper Mountain-åpningen – Vinatzer trakk startnummer 16",
+   "ingress": "Marco Schwarz gikk raskest i trekningen foran Marcel Odermatt i åpningsomgangen av storslalåmen i Copper Mountain, mens Vinatzer var uheldig og trakk startnummer 16.",
+   "spik": "Marco Schwarz fra Østerrike gikk raskest i treningsomgangen foran Marcel Odermatt i Copper Mountain-åpningen av storslalåmsesongen. Odermatt er den dominerende storslalåmkjøreren de siste sesongene med blant annet sammenlagtseier i verdenscupen flere år på rad, men Schwarz er en allsidig utøver som også hevder seg i de tekniske disiplinene. Italieneren Alex Vinatzer, som er kjent for å være en av de raskeste slalåmkjørerne i verden, havnet på startnummer 16 – noe som historisk sett gir dårligere sporkvalitet i storslalåm.",
+   "utovere": [
+    "Alex Vinatzer",
+    "Marco Odermatt",
+    "Marco Schwarz"
+   ],
+   "land": [
+    "AUT",
+    "ITA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/schwarz-prima-di-odermatt-nell-apertura-del-gigante-di-copper-sorteggio-a-nove-e-vinatzer-becca-il-16"
+  },
+  {
+   "id": 258693,
+   "publisert": "2026-11-29 03:21",
+   "publisert_iso": "2026-11-29T02:21:38.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Copper Mountain storslalåm menn: startliste, tider og TV-info",
+   "ingress": "Her er startliste, starttider og informasjon om hvordan du kan følge herrenes storslalåm på Copper Mountain.",
+   "spik": "Herrenes storslalåm på Copper Mountain i Colorado innleder den tekniske delen av alpinsesongen 2024/25 i verdenscupen. Copper Mountain har vært et fast innslag på kalenderen de siste årene som tidlig sesongåpning i Nord-Amerika. Rennet samler verdens beste storslalåmkjørere, med forsvarende verdenscupmester Marcel Odermatt fra Sveits som en av de store favorittene.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/copper-mountain-mens-gs-2026-start-list/"
+  },
+  {
+   "id": 258694,
+   "publisert": "2026-11-29 00:04",
+   "publisert_iso": "2026-11-28T23:04:08.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Killington slalåm: Mikaela Shiffrin trekker startnummer 1",
+   "ingress": "Mikaela Shiffrin har trukket startnummer 1 til slalåmrennet i Killington.",
+   "spik": "Mikaela Shiffrin har trukket startnummer 1 til slalåmrennet i Killington, noe som betyr at hun åpner rennet på hjemmebane i Vermont. Shiffrin er rekordholderen i antall verdenscupseire gjennom tidene med over 90 individuelle triumfer, og Killington er en bane hun kjenner svært godt – hun har vunnet der ved flere anledninger. Å kjøre ut først gir både fordeler med uprepbert føre og presset av å sette en tid de andre må slå.",
+   "utovere": [
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/killington-womens-slalom-start-list-a/"
+  },
   {
    "id": 258345,
    "publisert": "2026-11-28 23:05",
