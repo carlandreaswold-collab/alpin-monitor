@@ -1,7 +1,45 @@
 {
- "oppdatert": "2026-11-29T22:00:20.291Z",
- "antall": 858,
+ "oppdatert": "2026-11-29T22:15:25.300Z",
+ "antall": 860,
  "saker": [
+  {
+   "id": 264536,
+   "publisert": "2026-11-29 23:11",
+   "publisert_iso": "2026-11-29T22:11:30.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Italia seirer for fjerde gang på rad",
+   "ingress": "Italia tok sin fjerde strake seier i alpint og viste imponerende dominans i konkurransen.",
+   "spik": "Denne saken handler faktisk ikke om alpint, men om tennis: Italia vant Davis Cup for fjerde år på rad etter å ha slått Spania 2–1 i finalen i Bologna. Dette skjedde uten den skadede stjerna Jannik Sinner, og Lorenzo Musetti og Andrea Vavassori avgjorde i dobbel mot Carlos Alcaraz. Italia har nå vunnet 17 Davis Cup-dueller på rad og sikret seg sin fjerde tittel totalt i denne perioden.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165653/"
+  },
+  {
+   "id": 264480,
+   "publisert": "2026-11-29 23:00",
+   "publisert_iso": "2026-11-29T22:00:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Rast løsner, Colturi umarkérbar og Shiffrin når 100 pallplasser i slalåm",
+   "ingress": "Rast brøt den tørre perioden, Colturi var ustoppelig, mens Mikaela Shiffrin nådde den historiske milepælen med 100 pallplasseringer i slalåm.",
+   "spik": "Camille Rast vant slalåmen i Killington og brøt dermed en resultattørke – sveitseren hadde ikke stått på pallen denne sesongen, men kjenner løypa godt etter sin første verdenscupseier der i desember 2024. Lara Colturi befestet sin ledelse i sammenlagtcupen med nok en sterk prestasjon, mens Mikaela Shiffrin nådde den historiske milepælen med sin 100. pallplassering i slalåm – en disiplin der hun er den suverent mest dekorerte utøveren noensinne. Totalt har amerikaneren nå 170 pallplasseringer i verdenscupen på 307 starter.",
+   "utovere": [
+    "Camille Rast",
+    "Lara Colturi",
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "ALB",
+    "SUI",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/che-trio-signore-e-signori-rast-si-sblocca-colturi-e-immarcabile-shiffrin-fa-100-podi-in-slalom-e-si-sorprende"
+  },
   {
    "id": 264277,
    "publisert": "2026-11-29 22:57",
