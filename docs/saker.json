@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-11-29T18:45:30.094Z",
- "antall": 835,
+ "oppdatert": "2026-11-29T19:00:36.513Z",
+ "antall": 836,
  "saker": [
+  {
+   "id": 261915,
+   "publisert": "2026-11-29 19:48",
+   "publisert_iso": "2026-11-29T18:48:58.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Forsvarende vinner Brennsteiner leder etter første omgang i Copper – Radamus videre for USA",
+   "ingress": "Stefan Brennsteiner, som forsvarer tittelen, tok ledelsen etter første omgang i Copper Mountain, mens amerikaneren Radamus avanserte videre i konkurransen.",
+   "spik": "Stefan Brennsteiner leder etter første omgang i storslalåmen på Copper Mountain, der han forsvarer sin tittel fra fjoråret. Østerrikeren vant det første rennet her i fjor med ni tidels sekunder til resten av feltet – det var hans første verdenscupseier noensinne. I mellomtiden er Lucas Pinheiro Braathen, som konkurrerer for Brasil, nærmeste utfordrer med 0,33 sekunder opp. Belgieren Sam Maes, som trener med det amerikanske landslaget, ligger på tredjeplass og er med i kampen om pallplass foran den avgjørende omgangen.",
+   "utovere": [
+    "River Radamus",
+    "Stefan Brennsteiner"
+   ],
+   "land": [
+    "AUT",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/defending-champ-brennsteiner-takes-run-1-lead-at-copper-as-radamus-advances-for-u-s/"
+  },
   {
    "id": 261444,
    "publisert": "2026-11-29 19:05",
