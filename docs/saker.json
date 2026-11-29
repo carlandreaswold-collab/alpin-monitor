@@ -1,7 +1,68 @@
 {
- "oppdatert": "2026-11-29T21:15:54.706Z",
- "antall": 854,
+ "oppdatert": "2026-11-29T21:30:36.555Z",
+ "antall": 857,
  "saker": [
+  {
+   "id": 263806,
+   "publisert": "2026-11-29 22:24",
+   "publisert_iso": "2026-11-29T21:24:01.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Brennsteiner endte på andreplass i dramatisk storslalåm",
+   "ingress": "Det ble en spent og dramatisk storslalåmkonkurranse, der Brennsteiner kapret en sterk andreplass.",
+   "spik": "Østerrikske Stefan Brennsteiner gikk glipp av sin andre verdenscupseier med kun 0,14 sekunder i storslalåmen i Copper Mountain, der brasilianeren Lucas Pinheiro Braathen slo ham i en nervepirrende finale. Brennsteiner, 35 år gammel fra Salzburg, hadde ledet etter første omgang med 0,33 sekunder, men klarte ikke å holde unna i den avgjørende omgangen etter en feil øverst. Braathen, som kjørte for Brasil etter å ha representert Norge, tok sin fjerde storslalåmseier på rad i verdenscupen — en imponerende rekke som viser at han dominerer disiplinen for øyeblikket.",
+   "utovere": [
+    "Joshua Sturm",
+    "Lucas Braathen",
+    "Stefan Brennsteiner"
+   ],
+   "land": [
+    "AUT",
+    "BRA",
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165642/"
+  },
+  {
+   "id": 263765,
+   "publisert": "2026-11-29 22:17",
+   "publisert_iso": "2026-11-29T21:17:44.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Som i 2024 – Camille Rast vinner slalåmen i Killington",
+   "ingress": "Camille Rast gjentok bragden fra 2024 og vant slalåmrennet i Killington.",
+   "spik": "Sveitsiske Camille Rast vant slalåmrennet i Killington for andre gang på rad, og sikret dermed Sveits' første verdenscupseier i 2026/27-sesongen. Lara Colturi (Albania) ble nummer to foran Mikaela Shiffrin (USA). Rast, som er fra Wallis-kantonen, har utviklet seg til en av de mest stabile slalåmkjørerne på touren og er nå en klar kandidat til å kjempe om slalåmkula. Seieren bekrefter at hun trives spesielt godt på Superstar-løypen i Vermont.",
+   "utovere": [
+    "Camille Rast",
+    "Lara Colturi",
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "ALB",
+    "SUI",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/video/2026/camille-gewinnt-killington/"
+  },
+  {
+   "id": 263749,
+   "publisert": "2026-11-29 22:15",
+   "publisert_iso": "2026-11-29T21:15:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Tøff dag for de italienske jentene – Della Mea best, Pazzaglia henter sine første slalåmpoeng",
+   "ingress": "Det var en krevende dag for de italienske alpinistene på \"Superstar\"-løypen, men Della Mea var beste italiener. Pazzaglia scoret sine første slalåmpoeng.",
+   "spik": "Det var en krevende dag for det italienske alpinlandslaget i slalåmrennet i Killington, der Lara Della Mea var beste italiener med en 13.-plass på Superstar-løypen. Alice Pazzaglia hentet sine første verdenscuppoeng i slalåm med en 27.-plass, selv om hun selv var skuffet over den andre omgangen. Italia mistet samtidig poeng de håpet på: Marta Rossetti scoret men med en viss beklagelse, mens Franziska Trocker fremdeles venter på sitt første gode resultat etter fem renn denne sesongen.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/giornata-non-semplice-per-le-azzurre-sulla-superstar-la-migliore-e-sempre-della-mea-pazzaglia-primi-punti-in-slalom"
+  },
   {
    "id": 263710,
    "publisert": "2026-11-29 22:13",
