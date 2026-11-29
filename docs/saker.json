@@ -1,7 +1,30 @@
 {
- "oppdatert": "2026-11-29T17:00:34.863Z",
- "antall": 828,
+ "oppdatert": "2026-11-29T17:15:22.691Z",
+ "antall": 829,
  "saker": [
+  {
+   "id": 260707,
+   "publisert": "2026-11-29 18:00",
+   "publisert_iso": "2026-11-29T17:00:27.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Truppe jager Shiffrin i slalåm",
+   "ingress": "Truppe ligger tett på Shiffrin i slalåmkonkurransen og utfordrer amerikaneren om toppen.",
+   "spik": "Mikaela Shiffrin leder etter første omgang i slalåmen i Killington, med østerrikske Katharina Truppe bare 0,17 sekunder bak. Shiffrin kjørte med startnummer én og satte en tid ingen klarte å slå, til tross for at rennet ble forsinket en halvtime på grunn av regn og krevende føreforhold. Det er Shiffrins første slalåmrenn denne sesongen, og hun returnerer til den samme bakken der hun pådro seg en alvorlig kneskade for to år siden. Sveitsiske Camille Rast er tett bak Truppe på tredjeplass, bare ett hundredels sekund unna.",
+   "utovere": [
+    "Camille Rast",
+    "Katharina Truppe",
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "GER",
+    "SUI",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165632/"
+  },
   {
    "id": 260482,
    "publisert": "2026-11-29 17:49",
