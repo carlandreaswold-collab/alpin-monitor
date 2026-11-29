@@ -1,6 +1,6 @@
 {
- "oppdatert": "2026-11-29T18:30:14.689Z",
- "antall": 834,
+ "oppdatert": "2026-11-29T18:45:30.094Z",
+ "antall": 835,
  "saker": [
   {
    "id": 261444,
@@ -133,6 +133,25 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.skinews.ch/news/2026/shiffrin-schnelles-rangliste/"
+  },
+  {
+   "id": 261770,
+   "publisert": "2026-11-29 17:49",
+   "publisert_iso": "2026-11-29T16:49:36.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Mikaela Shiffrin leder et «raskt kvartett» og topper rangeringen",
+   "ingress": "Mikaela Shiffrin leder an i et sterkt kvartett og topper den samlede rangeringen i alpint denne sesongen.",
+   "spik": "Mikaela Shiffrin leder den samlede verdensrangeringen etter å ha toppet første omgang i slalåmen i Killington, Vermont – bare dager etter at hun også ledet storslalåmen på samme sted. Den amerikanske superstjernen er tilbake i konkurransemodus etter å ha hoppet over rennene i Levi og Gurgl, og planen for sesongen 2026/27 er å prioritere storslalåm og super-G fremfor slalåm. I Killington kan Shiffrin ta sin 100. pallplass i slalåm i verdensklasse – nok et historisk milepæl for utøveren som allerede holder rekorden for flest verdenscupseire totalt med over 90 individuelle triumfer.",
+   "utovere": [
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/weltcup/2026/shiffrin-schnelles-rangliste/"
   },
   {
    "id": 260134,
