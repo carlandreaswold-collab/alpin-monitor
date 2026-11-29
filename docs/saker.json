@@ -1,7 +1,53 @@
 {
- "oppdatert": "2026-11-29T18:00:39.390Z",
- "antall": 832,
+ "oppdatert": "2026-11-29T18:15:30.017Z",
+ "antall": 834,
  "saker": [
+  {
+   "id": 261444,
+   "publisert": "2026-11-29 19:05",
+   "publisert_iso": "2026-11-29T18:05:27.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Brennsteiner jakter seier i storslalåm",
+   "ingress": "Østerrikske Brennsteiner sikter mot seier i storslalåm.",
+   "spik": "Stefan Brennsteiner leder etter første omgang i storslalåmen i Copper Mountain med 0,33 sekunder ned til Lucas Pinheiro Braathen, og jakter sin andre verdenscupseier. 35-åringen fra Salzburg vant sin foreløpig eneste verdenscupseier på nøyaktig samme bakke for ett år siden, og viste igjen at Copper Mountain passer ham godt. I første omgang var han hele 1,14 sekunder raskere enn Marco Odermatt, som går ut til finaleomgangen som nummer seks.",
+   "utovere": [
+    "Joshua Sturm",
+    "Lucas Braathen",
+    "Sam Maes",
+    "Stefan Brennsteiner"
+   ],
+   "land": [
+    "AUT",
+    "BEL",
+    "BRA",
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165635/"
+  },
+  {
+   "id": 261387,
+   "publisert": "2026-11-29 19:05",
+   "publisert_iso": "2026-11-29T18:05:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Ny start i Killington klokken 20: Alt kan skje – Pazzaglia, Rossetti og Della Mea representerer Italia",
+   "ingress": "Fire utøvere har reelle sjanser foran restartenklokken 20 i Killington, der italienske Pazzaglia, Rossetti og Della Mea er med i kampen.",
+   "spik": "Natt til søndag norsk tid går andre omgang av slalåmrennet i Killington, Vermont i gang klokken 20, og fire utøvere har reelle sjanser på seier. Mikaela Shiffrin leder med minimale marginer ned til Katharina Truppe (0,17), Camille Rast (0,18) og Lara Colturi, mens italienske Pazzaglia, Rossetti og Della Mea håper på en stor innhenting. Shiffrin jakter sin syvende seier på Killington-bakken Superstar, men snøforholdene er krevende og kan skape store overraskelser i andre omgang.",
+   "utovere": [
+    "Marta Rossetti",
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "ITA",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/alle-2000-la-ripartenza-a-killington-puo-succedere-di-tutto-anche-se-in-4-hanno-margine-pazzaglia-rossetti-e-della-mea-le-azzur"
+  },
   {
    "id": 261219,
    "publisert": "2026-11-29 18:57",
