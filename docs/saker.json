@@ -1,7 +1,32 @@
 {
- "oppdatert": "2026-11-30T08:31:08.990Z",
- "antall": 864,
+ "oppdatert": "2026-11-30T08:45:26.175Z",
+ "antall": 865,
  "saker": [
+  {
+   "id": 266289,
+   "publisert": "2026-11-30 09:40",
+   "publisert_iso": "2026-11-30T08:40:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "VM-stillingen etter Killington: Colturi over 100 poeng foran Rast og Aicher – Shiffrin klatrer",
+   "ingress": "Etter Killington leder Colturi verdenscupen med over 100 poeng foran Rast og Aicher, mens Shiffrin jobber seg oppover i sammendraget.",
+   "spik": "Lara Colturi leder verdenscupen i alpint med 366 poeng etter fem tekniske renn i sesongen 2026/27, over 100 poeng foran Camille Rast og Emma Aicher. Den Albania-fødte, italiensktrente 20-åringen har tatt fire pallplasser denne sesongen, inkludert én seier. Mikaela Shiffrin, som er på sjetteplass med 176 poeng etter å ha vært ute med skade, jobber seg sakte oppover i sammendraget – forrige sesong kjempet hun helt til siste renn om krystallkulen mot nettopp Aicher.",
+   "utovere": [
+    "Camille Rast",
+    "Emma Aicher",
+    "Lara Colturi",
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "ALB",
+    "GER",
+    "SUI",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/le-classifiche-di-cdm-dopo-killington-colturi-con-piu-di-100-pt-su-rast-e-aicher-shiffrin-risale-la-corrente"
+  },
   {
    "id": 265395,
    "publisert": "2026-11-29 23:50",
