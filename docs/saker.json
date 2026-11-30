@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-11-30T11:30:14.123Z",
- "antall": 870,
+ "oppdatert": "2026-11-30T11:45:21.328Z",
+ "antall": 871,
  "saker": [
+  {
+   "id": 268673,
+   "publisert": "2026-11-30 12:30",
+   "publisert_iso": "2026-11-30T11:30:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Lingg vinner sesongåpningens storslalåm i Europacupen – Agnelli faller til 6. plass",
+   "ingress": "Lingg tok seieren i den første storslalåmrennet i Europacupen denne sesongen, mens Agnelli endte på en skuffende 6. plass.",
+   "spik": "Charlotte Lingg fra Liechtenstein vant sesongåpningens storslalåm i Europacupen i Zinal – hennes tredje seier totalt i det kontinentale kretsløpet. 27-åringen, født i 1997, har slitt tungt med alvorlige skader over flere år, men ser nå ut til å finne tilbake til toppnivå. Hun ledet første omgang komfortabelt med 57 hundredeler, men vant til slutt knapt med bare 4 hundredeler foran svenske Sophie Nyberg. Italienske Agnelli, som var ventet å gjøre det bedre, falt ned til en skuffende 6. plass.",
+   "utovere": [
+    "Charlotte Lingg"
+   ],
+   "land": [
+    "LIE"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/il-primo-gigante-della-stagione-di-coppa-europa-porta-la-firma-di-lingg-agnelli-retrocede-al-6-posto"
+  },
   {
    "id": 268125,
    "publisert": "2026-11-30 11:50",
