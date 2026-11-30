@@ -1,7 +1,47 @@
 {
- "oppdatert": "2026-11-30T14:15:23.898Z",
- "antall": 875,
+ "oppdatert": "2026-11-30T14:30:29.704Z",
+ "antall": 877,
  "saker": [
+  {
+   "id": 270684,
+   "publisert": "2026-11-30 15:25",
+   "publisert_iso": "2026-11-30T14:25:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Colturi i tet, Aicher med høyest potensial – hvilken rolle spiller Shiffrin og Rast? Cupen går inn i en avgjørende fase",
+   "ingress": "Verdenscupen i alpint går inn i en spennende fase, med Colturi i front og Aicher utpekt som en av de største talentene. Shiffrin og Rasts roller er også under lupen.",
+   "spik": "Verdenscupen i alpint for kvinner er inne i en spennende fase, der Lara Colturi leder sammenlagt etter en sterk sesongstart. Sveitsiske Camille Rast markerte seg med slalomseieren i Killington og regnes som en potensiell utfordrer til krystallkulen, mens tyske Franziska Aicher pekes ut som den største talenten med størst utviklingspotensial. Mikaela Shiffrin har lagt ned mye arbeid på storslalåm, men de avlyste rennene i Mont-Tremblant setter henne i en krevende situasjon fremfor sesongensvidere avgjørende fase – der neste helg er uten renn, og fartsrennene i Beaver Creek tar over fra 11. desember.",
+   "utovere": [
+    "Camille Rast",
+    "Emma Aicher",
+    "Lara Colturi",
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "ALB",
+    "GER",
+    "SUI",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/mikaela-colturi-aicher-coppa-focus"
+  },
+  {
+   "id": 270740,
+   "publisert": "2026-11-30 15:15",
+   "publisert_iso": "2026-11-30T14:15:37.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Sturm skiller lag med trener Ingolitsch",
+   "ingress": "Alpinisten Sturm og trener Ingolitsch har gått hver til sitt. Årsaken til bruddet er foreløpig ikke kjent.",
+   "spik": "Dette handler ikke om alpinsporten, men om østerriksk fotball: Sturm Graz har sparket sin sjefstrener Fabio Ingolitsch etter kun elleve måneder i jobben. Årsaken er en krise med åtte strake kamper uten seier og fem tap på rad, noe som har falt laget ned til sjetteplass i den østerrikske Bundesliga – 20 poeng bak serielederen Rapid Wien. Assistenttrener Christoph Witamwas tar over interimistisk frem til vinterferien.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165671/"
+  },
   {
    "id": 270645,
    "publisert": "2026-11-30 15:03",
