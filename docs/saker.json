@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-11-30T15:15:17.435Z",
- "antall": 877,
+ "oppdatert": "2026-11-30T15:30:22.011Z",
+ "antall": 878,
  "saker": [
+  {
+   "id": 271400,
+   "publisert": "2026-11-30 16:15",
+   "publisert_iso": "2026-11-30T15:15:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Frankrikes alpinlag klar for Beaver Creek: Sarrazin nær retur",
+   "ingress": "Det franske alpinlandslaget er tatt ut til Beaver Creek. Sarrazin er på vei tilbake, mens Elezi Cannaferina er aktuell i super-G og storslalåm.",
+   "spik": "Frankrike har tatt ut troppen til Beaver Creek, der Cyprien Sarrazin er ventet tilbake i aksjon etter over 700 dager ute. Sarrazin vant utforrennet på Streif i Kitzbühel i januar 2024 og regnes som en av verdens beste utforkjørere, men har vært ute med skade. I Beaver Creek arrangeres to utforrenn på den klassiske Birds of Prey-løypen 3. og 4. desember, og det gjenstår fortsatt å avgjøre fire av ni plasser på det franske laget gjennom uttakstrening.",
+   "utovere": [
+    "Cyprien Sarrazin"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/l-equipe-de-france-schierata-per-beaver-creek-sarrazin-verso-il-nuovo-rientro-elezi-cannaferina-tra-super-g-e-gigante"
+  },
   {
    "id": 270684,
    "publisert": "2026-11-30 15:25",
