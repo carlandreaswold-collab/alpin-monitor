@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-11-30T15:45:18.493Z",
- "antall": 878,
+ "oppdatert": "2026-11-30T16:00:22.448Z",
+ "antall": 879,
  "saker": [
+  {
+   "id": 271824,
+   "publisert": "2026-11-30 16:50",
+   "publisert_iso": "2026-11-30T15:50:32.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Rusty-Jake Rodriguez hopper på VM-toget",
+   "ingress": "Rusty-Jake Rodriguez har sikret seg en plass i VM-troppen og er klar for å representere sitt land i alpint.",
+   "spik": "Dette er ikke en alpinsak – artikkelen handler om darts. Rusty-Jake Rodriguez er en 25 år gammel østerriksk dartsspiller fra Wien som kvalifiserte seg til PDC-VM i London gjennom et kvalifiseringsturné i Leicester, der han vant finalen 7:5 mot nederlandske Sietse Lap. Rodriguez er rangert som nummer 118 på PDC-rankingen og sikret seg dermed én av de siste fire ledige VM-plassene etter et skuffende år på touren.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165675/"
+  },
   {
    "id": 271400,
    "publisert": "2026-11-30 16:15",
