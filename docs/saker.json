@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-11-30T09:51:51.844Z",
- "antall": 866,
+ "oppdatert": "2026-11-30T10:00:25.610Z",
+ "antall": 868,
  "saker": [
+  {
+   "id": 267505,
+   "publisert": "2026-11-30 10:58",
+   "publisert_iso": "2026-11-30T09:58:45.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Hellas uten VM-plass for første gang på 25 år",
+   "ingress": "Hellas klarte ikke å kvalifisere seg til alpint-VM, og er dermed uten VM-deltakelse for første gang på 25 år.",
+   "spik": "Hellas har ikke klart å kvalifisere seg til alpint-VM, og er dermed uten VM-deltakelse for første gang på 25 år. Hellas har aldri vært en alpinnasjon i verdensklasse, men har hatt enkeltutøvere som har holdt landet representert i de store mesterskapene. I nyere tid har det greske alpinlandslaget i stor grad vært avhengig av én eller to nøkkelutøvere for å nå kvalifiseringskravene til VM.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/grcija-po-25-letih-ostala-brez-uvrstitve-na-svetovno-prvensto/801715"
+  },
   {
    "id": 266840,
    "publisert": "2026-11-30 10:15",
@@ -20,6 +35,21 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/carole-agnelli-c-e-3-crono-nella-prima-manche-del-gigante-di-zinal-lingg-in-super-forma-comanda-la-classifica"
+  },
+  {
+   "id": 267506,
+   "publisert": "2026-11-30 10:05",
+   "publisert_iso": "2026-11-30T09:05:17.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Armin Auchentaller om den slovenske utfordringen og Pogačar som forbilde",
+   "ingress": "Armin Auchentaller snakker om utfordringene med å trene det slovenske alpinlandslaget, og trekker frem Tadej Pogačar som en inspirasjonskilde.",
+   "spik": "Armin Auchentaller er den østerrikske treneren som leder det slovenske alpinlandslaget, og i et intervju trekker han frem sykkelstjernen Tadej Pogačar som et forbilde og inspirasjonskilde for sine utøvere. Slovenia har en sterk alpintradisjon med utøvere som Ilka Štuhec og Žan Kranjec, men mangler for øyeblikket en klar frontfigur i verdenstoppen. Pogačar, som to ganger har vunnet Tour de France og blitt en internasjonal superstjerne, brukes av Auchentaller som eksempel på hva slovensk idrettskultur kan produsere når alt klaffer.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/armin-auchentaller-o-slovenskem-izzivu-zacimbah-in-zgledu-tadeja-pogacarja/801705"
   },
   {
    "id": 266289,
