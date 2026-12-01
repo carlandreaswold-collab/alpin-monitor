@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-01T18:00:12.344Z",
- "antall": 896,
+ "oppdatert": "2026-12-01T18:15:22.503Z",
+ "antall": 897,
  "saker": [
+  {
+   "id": 280279,
+   "publisert": "2026-12-01 19:07",
+   "publisert_iso": "2026-12-01T18:07:15.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "EC: Charlotte Lingg dobler opp – Sina Fausch på pallen for første gang",
+   "ingress": "Charlotte Lingg tok nok en seier i europacupen, mens Sina Fausch for første gang sto på pallen.",
+   "spik": "Charlotte Lingg fra Liechtenstein vant det andre europacup-storslalåmrennet i Zinal på rad, og slo østerrikske Victoria Olivier med kun 0,07 sekunder. For sveitsiske Sina Fausch ble tredjeplassen hennes første pallplass i europacupen, bare 0,14 bak Lingg. Liechtenstein er et av verdens minste land, men har en stolt alpin tradisjon — med blant andre Hanni Wenzel og Marco Büchel som nasjonale ikoner. Lingg befester med denne dobbelten sin posisjon som en av de sterkeste storslalåmkjørerne i europacupen denne sesongen.",
+   "utovere": [
+    "Charlotte Lingg"
+   ],
+   "land": [
+    "LIE"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/charlotte-doppelt-erstmals/"
+  },
   {
    "id": 279318,
    "publisert": "2026-12-01 18:26",
