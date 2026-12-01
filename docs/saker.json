@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-01T18:15:22.503Z",
- "antall": 897,
+ "oppdatert": "2026-12-01T18:19:57.633Z",
+ "antall": 898,
  "saker": [
+  {
+   "id": 280448,
+   "publisert": "2026-12-01 19:15",
+   "publisert_iso": "2026-12-01T18:15:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Den gylne tigerens brøl: Brignones største øyeblikk i Saalbach",
+   "ingress": "Federica Brignone opplever sitt beste øyeblikk noensinne i storslalåm-VM i Saalbach, 28 år etter Debby.",
+   "spik": "Federica Brignone vant VM-gull i storslalåm i Saalbach 13. februar 2025 – sitt andre VM-gull totalt og det mest prestisjefylte i karrieren. Italieneren dominerte fullstendig med beste tid i begge omganger og slo nest beste løper med nesten tre sekunder. Det var første gang Italia tok VM-gull i storslalåm for kvinner siden Deborah Compagnoni vant i Saalbach for 28 år siden. Brignone, som også tok sin andre store kule sammenlagt den sesongen, har selv omtalt 2024/25-sesongen som karrierens høydepunkt.",
+   "utovere": [
+    "Federica Brignone"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/l-urlo-della-tigre-d-oro-per-la-piu-grande-brignone-di-sempre-torniamo-a-saalbach-quel-gigante-mondiale-28-anni-dopo-debby"
+  },
   {
    "id": 280279,
    "publisert": "2026-12-01 19:07",
