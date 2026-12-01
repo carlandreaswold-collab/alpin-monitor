@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-01T10:30:14.758Z",
- "antall": 888,
+ "oppdatert": "2026-12-01T10:45:19.929Z",
+ "antall": 889,
  "saker": [
+  {
+   "id": 273385,
+   "publisert": "2026-12-01 11:40",
+   "publisert_iso": "2026-12-01T10:40:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Første utfor-startliste denne sesongen: Paris med startnummer 6",
+   "ingress": "Den første startlisten for utforsesongen er klar for «Birds of Prey»-rennet, med 11 italienske utøvere. Dominik Paris starter med nummer 6.",
+   "spik": "Den første startlisten for utforsesongen er klar, og Dominik Paris inntar startnummer 6 i «Birds of Prey»-rennet i Beaver Creek. 11 italienske utøvere er med i feltet, blant dem Franzoni (9) og Schieder (14), mens Marco Odermatt er satt til startnummer 15. Rennet er planlagt til torsdag 3. og fredag 4. desember, men dårlig vær kan begrense treningsmulighetene til én enkelt økt. Aleksander Aamodt Kilde er ikke med i startlisten, og fraværet hans var ventet.",
+   "utovere": [
+    "Dominik Paris"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/la-prima-startlist-di-discesa-della-stagione-prova-sulla-birds-of-prey-con-11-azzurri-paris-con-il-n-6"
+  },
   {
    "id": 273161,
    "publisert": "2026-12-01 11:00",
