@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-01T19:00:13.953Z",
- "antall": 899,
+ "oppdatert": "2026-12-01T19:15:20.546Z",
+ "antall": 900,
  "saker": [
+  {
+   "id": 281168,
+   "publisert": "2026-12-01 20:12",
+   "publisert_iso": "2026-12-01T19:12:47.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Skisliping: Bruker du riktig sidevinkel?",
+   "ingress": "Riktig sidevinkel er avgjørende for god skisliping og kantgrep på ski.",
+   "spik": "Riktig sidevinkel på skikanten er avgjørende for kantgrep og sving, og er et tema alpinrytter Annika Hunt tar opp i TOKO Wax Room. Sidevinkelen angir vinkelen mellom sideeggen og skibunnen, og feil bruk av fileholder eller svak klemme kan gradvis endre denne vinkelen gjennom sesongen uten at utøveren merker det. Hunt anbefaler høykvalitets fileholdere og presisjon i utførelsen for å sikre konsekvent kantgrep fra renn til renn. God skisliping er et undervurdert konkurransefortrinn i alpint, der kantegenskapene kan være avgjørende på hardt og isete underlag.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/ski-tuning-are-you-maintaining-the-correct-side-bevel/"
+  },
   {
    "id": 280798,
    "publisert": "2026-12-01 19:37",
