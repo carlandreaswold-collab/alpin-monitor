@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-01T18:30:07.048Z",
- "antall": 898,
+ "oppdatert": "2026-12-01T18:45:16.976Z",
+ "antall": 899,
  "saker": [
+  {
+   "id": 280798,
+   "publisert": "2026-12-01 19:37",
+   "publisert_iso": "2026-12-01T18:37:47.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Ski Racing Media lanserer ny iPhone-app",
+   "ingress": "Ski Racing Media har lansert en ny iPhone-app for alpinentusiaster.",
+   "spik": "Ski Racing Media har lansert en ny iPhone-app rettet mot alpinentusiaster og rennfølgere. Appen samler rasekalender, nyhetsdekning og et diskusjonsforum på ett sted, og viser automatisk neste planlagte renn når du åpner den. Brukerne kan filtrere kalendervisningen på ulike cuper, blant annet verdenscupen og det nord-amerikanske NorAm-circuit. Ski Racing Media er en av de ledende engelskspråklige medieplattformene for alpint, og appen er tilgjengelig gratis i App Store.",
+   "utovere": [
+    "Sam Maes"
+   ],
+   "land": [
+    "BEL"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/ski-racing-media-launches-new-iphone-app/"
+  },
   {
    "id": 280448,
    "publisert": "2026-12-01 19:15",
