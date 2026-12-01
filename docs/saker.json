@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-01T12:45:13.399Z",
- "antall": 891,
+ "oppdatert": "2026-12-01T13:00:27.188Z",
+ "antall": 892,
  "saker": [
+  {
+   "id": 275351,
+   "publisert": "2026-12-01 13:51",
+   "publisert_iso": "2026-12-01T12:51:25.000Z",
+   "kilde": "Expressen",
+   "kilde_land": "SWE",
+   "tittel": "SVT-dekningen av Andreas Almgren blir latterlig",
+   "ingress": "SVT kritiseres for sin dekning av den svenske alpinisten Andreas Almgren, og kommentatorer mener omtalen er latterlig.",
+   "spik": "Expressen-kommentator Petter Landén kritiserer SVT og SR for å ha dekket den svenske alpinisten Andreas Almgrens maratonseier på en måte han mener er latterlig og uvitende. Almgren, som til vanlig konkurrerer på alpinsirkuset, vant New York maraton og fikk dermed bred dekning i svenske riksmedier. Landén peker på et velkjent paradoks i skandinavisk sportsjournalistikk: nisjesporter og -utøvere behandles overfladisk og klisjéfylt i de store riksdekkende sendingene når de plutselig havner i rampelyset.",
+   "utovere": [
+    "Andreas Almgren"
+   ],
+   "land": [
+    "SWE"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.expressen.se/sport/kronikorer/petter-landen-1/det-blir-lojligt-nar-svt-pratar-om-andreas-almgren/"
+  },
   {
    "id": 274694,
    "publisert": "2026-12-01 13:05",
