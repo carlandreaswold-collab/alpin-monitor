@@ -1,7 +1,119 @@
 {
- "oppdatert": "2026-11-30T16:15:35.792Z",
- "antall": 880,
+ "oppdatert": "2026-12-01T09:03:04.141Z",
+ "antall": 886,
  "saker": [
+  {
+   "id": 272136,
+   "publisert": "2026-12-01 09:15",
+   "publisert_iso": "2026-12-01T08:15:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Feller hopper over Val d'Isère, Alta Badia og Campiglio – ventes tilbake i Kranjska Gora",
+   "ingress": "Stefan Feller går glipp av flere verdenscuprenn og forventes først å returnere til konkurranse i Kranjska Gora.",
+   "spik": "Manuel Feller hopper over rennene i Val d'Isère, Alta Badia og Madonna di Campiglio, og forventes tidligst tilbake i Kranjska Gora. Den østerrikske slalåmspesialisten har slitt med et prolaps og er forsiktig med å forcere comebacket. Fravær fra disse klassiske rennene er et betydelig tilbakeslag, ettersom Campiglio og Alta Badia tradisjonelt er blant de viktigste arenaene for de tekniske disiplinene i verdenscupkalenderen.",
+   "utovere": [
+    "Manuel Feller"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/per-feller-neppure-val-d-isere-alta-badia-e-campiglio-tornera-a-kranjska-gora"
+  },
+  {
+   "id": 272195,
+   "publisert": "2026-12-01 07:47",
+   "publisert_iso": "2026-12-01T06:47:51.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Feller vender ikke tilbake til verdenscupen før i 2027",
+   "ingress": "Manuel Feller bekrefter at han ikke vil konkurrere i verdenscupen igjen før i 2027.",
+   "spik": "Østerrikske Manuel Feller bekrefter at han ikke vil returnere til verdenscupen i 2026, og at comebacket tidligst skjer i Kranjska Gora i januar 2027. Feller sliter fortsatt med ettervirkningene av et nytt prolaps i ryggen, og det østerrikske herrelandslagets trener Marko Pfeifer understreker at de ikke vil haste prosessen. Feller er en av Østerrikes fremste slalåmkjørere og har tidligere vunnet verdenscuprenn i disiplinen, noe som gjør skaden og fraværet tungt for laget.",
+   "utovere": [
+    "Manuel Feller"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165688/"
+  },
+  {
+   "id": 272201,
+   "publisert": "2026-11-30 22:00",
+   "publisert_iso": "2026-11-30T21:00:24.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Brennsteiner utfordrer Braathen",
+   "ingress": "Den østerrikske alpinisten Brennsteiner erklærer at han er klar til å utfordre Lucas Braathen om seieren.",
+   "spik": "Stefan Brennsteiner tok andreplass i storslalåmen i Copper Mountain, bare 14 hundredeler bak vinneren Lucas Pinheiro Braathen, og erklærer at brasilianeren ikke er uslåelig. Braathen har vunnet fire strake storslalåmrenn i verdenscupen og befester seg dermed som den dominerende kraften i disiplinen. Brennsteiner, som var ledende etter første omgang, erkjenner at han gjorde flere feil underveis, men ser resultatet som en viktig bekreftelse på at formen er god foran fortsettelsen av sesongen.",
+   "utovere": [
+    "Lucas Braathen",
+    "Stefan Brennsteiner"
+   ],
+   "land": [
+    "AUT",
+    "BRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165662/"
+  },
+  {
+   "id": 272137,
+   "publisert": "2026-11-30 21:10",
+   "publisert_iso": "2026-11-30T20:10:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Fjorten sveitsere til Beaver Creek-trening – Meillard vil ta revansj i storslalåm",
+   "ingress": "Sveits stiller med fjorten utøvere til treningskjøringene i Beaver Creek. Loïc Meillard er motivert for å innfri i storslalåm.",
+   "spik": "Sveits møter opp med fjorten utøvere til treningskjøringene i Beaver Creek, og Loïc Meillard er blant dem med størst forventninger i storslalåm. Meillard er en av verdens mest allsidige alpinister og behersker både tekniske og fartsdisipliner, men har til tider slitt med å realisere potensialet sitt i storslalåm på verdenscupnivå. Beaver Creek-rennene er tradisjonelt viktige for å bygge form og selvtillit før julepausen.",
+   "utovere": [
+    "Loïc Meillard"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/quattordici-svizzeri-per-le-prove-a-beaver-creek-poi-si-definiranno-le-formazioni-meillard-per-il-riscatto-in-gigante"
+  },
+  {
+   "id": 272203,
+   "publisert": "2026-11-30 20:14",
+   "publisert_iso": "2026-11-30T19:14:29.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "ØSV-suksess utløser dressdiskusjon",
+   "ingress": "Det østerrikske skiforbundets gode resultater har satt fart på debatten om drakter og utstyr i alpint.",
+   "spik": "De gode østerrikske resultatene i hoppuken har satt i gang en debatt i sosiale medier om hvorvidt utøvernes drakter er regelkonform, særlig på grunn av det som ser ut til å være svært voluminøse ermer. FIS-kontrollør Mathias Hafele slo imidlertid fast at alt er i orden med draktene. Bakgrunnen er en regelendring FIS vedtok til denne sesongen, som forenklet kontrollmetoden for ermene – det måles nå kun ved to punkter, håndleddet og øverst på armen, i stedet for på vilkårlige steder som tidligere.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165674/"
+  },
+  {
+   "id": 272152,
+   "publisert": "2026-11-30 19:53",
+   "publisert_iso": "2026-11-30T18:53:52.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "EC: Vallaisisk utøver vinner i Valais – men det er ingen hjemseier",
+   "ingress": "En utøver fra Valais vant i Valais under Europa Cup, men seieren regnes likevel ikke som en hjemmeseier.",
+   "spik": "Charlotte Lingg vant storslalåmrennet i Zinal under Europa Cup og åpnet dermed sesongen 2026/27 med sin tredje seier på dette nivået. Til tross for at Lingg er oppvokst i Zermatt i Valais-kantonen, representerer hun Liechtenstein – hun gikk over til det landet i sesongen 2021/22 etter å ha vært del av det sveitsiske landslagssystemet. Det betyr at seieren i det sveitsiske Zinal ikke teller som en hjemseier for Swiss Ski, selv om utøveren geografisk sett er lokalkjent.",
+   "utovere": [
+    "Charlotte Lingg"
+   ],
+   "land": [
+    "LIE"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/walliserin-gewinnt-heimsieg/"
+  },
   {
    "id": 271952,
    "publisert": "2026-11-30 17:05",
