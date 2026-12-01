@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-01T10:00:23.996Z",
- "antall": 887,
+ "oppdatert": "2026-12-01T10:15:22.927Z",
+ "antall": 888,
  "saker": [
+  {
+   "id": 273161,
+   "publisert": "2026-12-01 11:00",
+   "publisert_iso": "2026-12-01T10:00:44.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Direktesending: Vintersport på Das Erste",
+   "ingress": "Das Erste sender vintersport direkte.",
+   "spik": "Det tyske statskanalen Das Erste sender vintersport direkte, med alpint, skihopping og kombinert på programmet. Das Erste, gjennom sin sportssatsing Sportschau, er en av de store europeiske aktørene innen vintersportsdekning og når millioner av tyske seere hver sesong. Tyskland har en sterk tradisjon i alpint, med utøvere som Felix Neureuther og tidligere Markus Wasmeier som folkekjære profiler, og interessen for vintersport er stor i det tysktalende markedet.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/wintersport-im-ersten,livestream-wintersport-im-ersten-118.html"
+  },
   {
    "id": 272490,
    "publisert": "2026-12-01 10:15",
