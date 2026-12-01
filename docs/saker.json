@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-01T09:15:22.839Z",
- "antall": 886,
+ "oppdatert": "2026-12-01T09:30:23.957Z",
+ "antall": 887,
  "saker": [
+  {
+   "id": 272490,
+   "publisert": "2026-12-01 10:15",
+   "publisert_iso": "2026-12-01T09:15:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Agnelli fremdeles på tredjeplass etter halvveis i andreslalåmen i Zinal",
+   "ingress": "Charlotte Lingg leder fortsatt storslalåmen i Zinal, mens Agnelli holder seg på tredjeplass etter halvgått løp.",
+   "spik": "Carole Agnelli ligger på tredjeplass etter første omgang i det andre storslalåmrennet på rad i Zinal i Europacupen. Den 25 år gamle valdostaneren fulgte opp en god start fra gårsdagens renn, der hun gikk fra tredje- til sjetteplass i løpet av andre omgang. Charlotte Lingg fra Liechtenstein leder igjen, med 36 hundredeler ned til Sina Fausch på andreplass og Agnelli ytterligere 16 hundredeler bak. Andre omgang starter rundt klokken 12.30.",
+   "utovere": [
+    "Charlotte Lingg",
+    "Leonie Raich"
+   ],
+   "land": [
+    "AUT",
+    "LIE"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/agnelli-e-ancora-li-terza-al-giro-di-boa-del-gigante-bis-a-zinal-comanda-sempre-charlotte-lingg"
+  },
   {
    "id": 272136,
    "publisert": "2026-12-01 09:15",
