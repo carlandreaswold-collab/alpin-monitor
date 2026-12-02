@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-02T11:15:12.933Z",
- "antall": 909,
+ "oppdatert": "2026-12-02T11:30:25.461Z",
+ "antall": 910,
  "saker": [
+  {
+   "id": 283453,
+   "publisert": "2026-12-02 12:30",
+   "publisert_iso": "2026-12-02T11:30:01.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Stor etterspørsel etter billetter til dame-VM",
+   "ingress": "Det er stor pågang etter billetter til alpint-VM for kvinner. Interessen ser ut til å være rekordstor.",
+   "spik": "Nesten en halv million billetter ble solgt i løpet av de første tre timene da billettene til fotball-VM for kvinner i Brasil ble lagt ut for salg. Billettene til vertsnasjonens kamper var utsolgt på halvannen time. VM arrangeres fra 24. juni til 25. juli 2027 i Sør-Amerika for første gang, med 32 lag. Merk: Denne saken handler om fotball-VM for kvinner, ikke alpint.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165734/"
+  },
   {
    "id": 281899,
    "publisert": "2026-12-02 11:20",
