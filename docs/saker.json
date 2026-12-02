@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-02T19:15:11.703Z",
- "antall": 919,
+ "oppdatert": "2026-12-02T19:29:09.262Z",
+ "antall": 920,
  "saker": [
+  {
+   "id": 290164,
+   "publisert": "2026-12-02 20:26",
+   "publisert_iso": "2026-12-02T19:26:22.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Kriechmayr også sterk i avslutningstreningen",
+   "ingress": "Vincent Kriechmayr imponerte også i det siste treningen før rennet og viste god form.",
+   "spik": "Vincent Kriechmayr viste igjen sterk form i avslutningstreningen i Beaver Creek, der han ble nummer to bak amerikanske Ryan Cochran-Siegle med bare åtte hundredeler. Den østerrikske fartsspesialisten, som er 35 år og kommer fra Øvre Østerrike, er en av alpinens mest erfarne nedfartsryttere og har to VM-gull fra Cortina 2021 i utfor og super-G. Kriechmayr holdt selv igjen optimismen etter treningen og påpekte at han var blant de få som kjørte for fullt, og at de andre nasjonene trolig også er godt forberedt til torsdag.",
+   "utovere": [
+    "Ryan Cochran-Siegle",
+    "Vincent Kriechmayr"
+   ],
+   "land": [
+    "AUT",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165741/"
+  },
   {
    "id": 288633,
    "publisert": "2026-12-02 18:19",
