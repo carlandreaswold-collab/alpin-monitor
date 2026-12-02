@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-02T17:15:21.848Z",
- "antall": 918,
+ "oppdatert": "2026-12-02T17:30:16.590Z",
+ "antall": 919,
  "saker": [
+  {
+   "id": 288633,
+   "publisert": "2026-12-02 18:19",
+   "publisert_iso": "2026-12-02T17:19:56.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Wiley Maples siste dans: Farvel i Beaver Creek",
+   "ingress": "Wiley Maple avslutter sin karriere med en siste konkurranse i Beaver Creek.",
+   "spik": "Den amerikanske utforspesialisten Wiley Maple avslutter karrieren denne uken under Birds of Prey-rennet i Beaver Creek, Colorado. Maple har vært en uvanlig skikkelse i alpinverdenen som selvfinansiert uavhengig utøver store deler av karrieren, og rekker 105 verdenscupstarter og én olympisk utforkjøring. Han debuterte i verdenscupen i Wengen i januar 2011 som en av de yngste fartsutøverne til å poengfeste seg, men manglende ressurser og støtteapparat begrenset potensialet hans. Nå 36 år gammel gjør han sin andre og endelige karriereavslutning etter et comeback han startet i 2022.",
+   "utovere": [
+    "Wiley Maple"
+   ],
+   "land": [
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/wiley-maples-last-stand-farewell-at-beaver-creek/"
+  },
   {
    "id": 288472,
    "publisert": "2026-12-02 18:05",
