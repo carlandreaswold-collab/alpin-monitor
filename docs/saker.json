@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-02T21:00:17.761Z",
- "antall": 923,
+ "oppdatert": "2026-12-02T21:15:19.686Z",
+ "antall": 924,
  "saker": [
+  {
+   "id": 291560,
+   "publisert": "2026-12-02 22:12",
+   "publisert_iso": "2026-12-02T21:12:04.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Rowmark Ski Academy klar for ny æra ved Rowland Hall",
+   "ingress": "Rowmark Ski Academy gjør seg klar for en ny fase i sin utvikling i samarbeid med Rowland Hall.",
+   "spik": "Rowmark Ski Academy, et av USAs fremste alpinakademier, går inn i en ny fase med åpningen av Rowland Halls nye Richard R. Steiner Campus i Salt Lake City 2. desember 2026. Akademiet har en imponerende merittliste: tidligere elever har representert USA i alle vinter-OL siden 1988, og alumni inkluderer Olympiere som Picabo Street og Hilary Lindh. Nyere utøvere som Breezy Johnson og Mary og Elisabeth Bocock har videreført tradisjonen på internasjonalt nivå. Det nye campus skal gi utvidede fasiliteter for både akademisk og atletisk utvikling, med økt vekt på individuell tilpasning for unge alpinisttalenter.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/rowmark-ski-academy-prepares-for-a-new-era-at-rowland-hall/"
+  },
   {
    "id": 291028,
    "publisert": "2026-12-02 21:25",
