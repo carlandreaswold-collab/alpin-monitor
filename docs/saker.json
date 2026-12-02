@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-02T17:00:15.518Z",
- "antall": 917,
+ "oppdatert": "2026-12-02T17:15:21.848Z",
+ "antall": 918,
  "saker": [
+  {
+   "id": 288472,
+   "publisert": "2026-12-02 18:05",
+   "publisert_iso": "2026-12-02T17:05:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Meillard avslører hemmeligheten bak svake resultater i Gurgl og Copper",
+   "ingress": "Sveitsiske Loïc Meillard har hatt cytomegalovirus, noe som forklarer hans skuffende prestasjoner i Gurgl og Copper Mountain denne sesongen.",
+   "spik": "Loïc Meillard avslører at han har vært rammet av cytomegalovirus denne sesongen, noe som forklarer de skuffende resultatene med 20.-plass i Gurgl og 22.-plass i storslalåmen i Copper Mountain. Viruset kan ifølge legene prege ham i flere måneder. Den 30 år gamle sveitseren fra Hérémence er normalt kjent for sin påfallende konsistens i verdenscupen, og vant både slalåm-gull under OL og VM. Til tross for sykdommen sier han selv at han ikke vil bruke det som unnskyldning og at han planlegger å stille i Beaver Creek.",
+   "utovere": [
+    "Loïc Meillard"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/meillard-svelato-il-mistero-dietro-alle-prestazioni-di-gurgl-e-copper-l-asso-svizzero-ha-contratto-il-citomegalovirus"
+  },
   {
    "id": 287929,
    "publisert": "2026-12-02 17:25",
