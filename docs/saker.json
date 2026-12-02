@@ -1,7 +1,27 @@
 {
- "oppdatert": "2026-12-02T20:15:12.611Z",
- "antall": 922,
+ "oppdatert": "2026-12-02T20:30:24.700Z",
+ "antall": 923,
  "saker": [
+  {
+   "id": 291028,
+   "publisert": "2026-12-02 21:25",
+   "publisert_iso": "2026-12-02T20:25:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Casse og Schieder i vekst – hva gjør Paris?",
+   "ingress": "Mattia Casse og Stefan Schieder viser fremgang foran sesongåpningen, mens Dominik Paris' form fortsatt er usikker.",
+   "spik": "Mattia Casse og Stefan Schieder viser god fremgang foran sesongåpningen i Beaver Creek, mens Dominik Paris' form fortsatt er usikker. I treningskjøringene på Birds of Prey-løypen har Casse selv sagt han føler seg «mer solid enn i fjor», mens Schieder uttaler at han har fått tillit etter lørdagens trening. Paris er en av de mest meritterte fartskjørerne i historien med over 20 verdenscupseire, og Italia har fem mann i de to første startnummergruppene til åpningsdistansen torsdag.",
+   "utovere": [
+    "Dominik Paris",
+    "Giovanni Franzoni"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/casse-piu-solido-dello-scorso-anno-e-schieder-dopo-oggi-ho-fiducia-crescono-franzoni-garanzia-per-l-opening-e-paris-cosa-fara"
+  },
   {
    "id": 290676,
    "publisert": "2026-12-02 20:59",
