@@ -1,7 +1,30 @@
 {
- "oppdatert": "2026-12-02T16:20:46.312Z",
- "antall": 916,
+ "oppdatert": "2026-12-02T16:30:19.827Z",
+ "antall": 917,
  "saker": [
+  {
+   "id": 287929,
+   "publisert": "2026-12-02 17:25",
+   "publisert_iso": "2026-12-02T16:25:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Siste trening i Beaver Creek klokken 19.00 – Casse starter med startnummer 1",
+   "ingress": "Klokken 19.00 gjennomføres siste trening i Beaver Creek før fredagens utfor. Casse starter med nummer 1, mens Franzoni, Sarrazin og Odermatt har startnummer 8 til 10.",
+   "spik": "Siste treningsøkt på Birds of Prey-løypen i Beaver Creek går av stabelen klokken 19.00 norsk tid, dagen før den første utforrennet i verdenscupen denne sesongen. Mattia Casse kjører ut først med startnummer 1, mens Alexis Monney vant gårsdagens treningsøkt foran Kriechmayr, Cochran-Siegle, von Allmen, Odermatt og Franzoni. Beaver Creek er en av de mest prestisjefylte utforklassikerne på kalenderen, og Birds of Prey-løypen er kjent for å være teknisk krevende med høy fart. Flere av de store navnene ventes å spare kreftene i dag, ettersom det venter en lang uke med to utforrenn torsdag og fredag.",
+   "utovere": [
+    "Cyprien Sarrazin",
+    "Giovanni Franzoni",
+    "Marco Odermatt"
+   ],
+   "land": [
+    "FRA",
+    "ITA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/alle-1900-si-va-per-l-ultimo-training-a-beaver-creek-domani-la-prima-discesa-casse-con-l-1-franzoni-sarrazin-e-odermatt-dall-8-"
+  },
   {
    "id": 286622,
    "publisert": "2026-12-02 15:30",
