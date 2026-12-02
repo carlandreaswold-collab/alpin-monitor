@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-02T14:30:15.778Z",
- "antall": 915,
+ "oppdatert": "2026-12-02T14:45:31.726Z",
+ "antall": 916,
  "saker": [
+  {
+   "id": 286622,
+   "publisert": "2026-12-02 15:30",
+   "publisert_iso": "2026-12-02T14:30:46.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Alpint: Usikkert fartssesongstart for det tyske laget",
+   "ingress": "Det tyske alpinlandslaget møter spørsmålstegn foran åpningen av fartsdisiplinene denne sesongen.",
+   "spik": "Det tyske alpinlandslaget går inn i fartsåpningen i Beaver Creek uten den planlagte oppkjøringen, etter at super-G-rennet i Copper Mountain ble avlyst på grunn av kraftig snøfall forrige helg. Landslagssjef Christian Schwaiger beskriver situasjonen som «ikke optimal», og sier rennet ville vært en god mulighet for unge utøvere å finne rytmen. I fartsdisiplinene stiller Simon Jocher, Felix Rösle og Luis Vogt for DSV, mens Anton Grammel – som overrasket med tredjeplass i storslalåm i Copper Mountain – kjører rennene i tekniske disipliner. For et tysk fartslag som lenge har slitt med å hevde seg internasjonalt, er en kald sesongstart et ekstra usikkerhetsmoment.",
+   "utovere": [
+    "Anton Grammel"
+   ],
+   "land": [
+    "GER"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/kaltstart-auf-der-birds-of-prey-speed-auftakt-mit-fragezeichen,ski-alpin-beaver-creek-100.html"
+  },
   {
    "id": 286118,
    "publisert": "2026-12-02 15:10",
