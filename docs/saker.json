@@ -1,7 +1,41 @@
 {
- "oppdatert": "2026-12-02T12:15:15.282Z",
- "antall": 910,
+ "oppdatert": "2026-12-02T12:30:28.973Z",
+ "antall": 912,
  "saker": [
+  {
+   "id": 284307,
+   "publisert": "2026-12-02 13:25",
+   "publisert_iso": "2026-12-02T12:25:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Shiffrin til Colorado før Beaver Creek – usikker til Courchevel",
+   "ingress": "Mikaela Shiffrin er tilbake fra Vermont og trener slalåm i Colorado før Beaver Creek-rennet, men deltakelse i Courchevel er fortsatt usikker.",
+   "spik": "Mikaela Shiffrin er tilbake på snøen i Colorado etter å ha reist hjem fra Killington i Vermont, og trener slalåm mens hun forbereder seg til Beaver Creek-helgen. I Killington endte hun på andre- og tredjeplass i de to slalåmrennene, men er klar over at hun mangler treningsmengde i den tekniske øvelsen etter å ha holdt seg borte fra konkurranser fra sesongåpningen i Sölden. Hennes første renn på «Birds of Prey»-traseen i Beaver Creek er super-G 13. desember, og om hun stiller til start i slalåmrennet under lysene i Courchevel om tre uker, er fortsatt uavklart.",
+   "utovere": [
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/il-rientro-dal-vermont-un-giorno-senza-sci-e-poi-slalom-shiffrin-in-colorado-prima-di-beaver-creek-ma-ci-sara-a-courchevel"
+  },
+  {
+   "id": 284378,
+   "publisert": "2026-12-02 13:23",
+   "publisert_iso": "2026-12-02T12:23:29.000Z",
+   "kilde": "SVT Sport",
+   "kilde_land": "SWE",
+   "tittel": "Sara Juneviks første VM-medalje",
+   "ingress": "Sara Junevik tok sin aller første VM-medalje i en historisk bragd for den svenske alpinisten.",
+   "spik": "Dette er ikke en alpinsak – artikkelteksten handler om svømming, nærmere bestemt kortbane-VM i Peking, der Sara Junevik tok sølv på 50 meter butterfly. Junevik er en svensk svømmer, ikke alpinist. Amerikaneren Gretchen Walsh vant på 24,01 sekunder etter å ha satt verdensrekord i semifinalen dagen før. Artikkelen inneholder ingen alpinrelevant informasjon og bør ikke presenteres som en alpinsak.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.svt.se/sport/simning/forsta-vm-medaljen-for-sara-junevik"
+  },
   {
    "id": 283453,
    "publisert": "2026-12-02 12:30",
