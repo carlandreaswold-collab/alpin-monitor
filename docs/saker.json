@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-03T05:30:12.041Z",
- "antall": 925,
+ "oppdatert": "2026-12-03T05:45:21.955Z",
+ "antall": 926,
  "saker": [
+  {
+   "id": 298665,
+   "publisert": "2026-12-03 06:32",
+   "publisert_iso": "2026-12-03T05:32:15.000Z",
+   "kilde": "Expressen",
+   "kilde_land": "SWE",
+   "tittel": "Skitalentet Elin Näslund tar pause på ubestemt tid",
+   "ingress": "Den svenske skitalentet Elin Näslund har valgt å legge alpinkjøringen på is for en ubestemt periode.",
+   "spik": "Den svenske skitalentet Elin Näslund tar pause på ubestemt tid på grunn av en ryggskade som har plaget henne i flere år. 22-åringen fra Örnsköldsvik har vært regnet som et av Sveriges mest lovende langrennstalenter, med dobbelt JSM-gull i 2023 og flere juniorverdensmeisterskap på merittlisten. Så sent som forrige vinter var hun raskest i sprintkvalet under U23-VM, men ble slått ut i semifinalen. Hun vet ikke selv når hun kan konkurrere igjen.",
+   "utovere": [
+    "Elin Näslund"
+   ],
+   "land": [
+    "SWE"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.expressen.se/sport/langdskidor/skidtalangen-elin-naslund-tar-paus-pa-obestamd-tid/"
+  },
   {
    "id": 294321,
    "publisert": "2026-12-03 01:52",
