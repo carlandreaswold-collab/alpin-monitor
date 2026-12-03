@@ -1,7 +1,37 @@
 {
- "oppdatert": "2026-12-03T13:15:19.169Z",
- "antall": 940,
+ "oppdatert": "2026-12-03T13:30:22.615Z",
+ "antall": 942,
  "saker": [
+  {
+   "id": 304480,
+   "publisert": "2026-12-03 14:25",
+   "publisert_iso": "2026-12-03T13:25:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Første utfor i sesong i fare: snøfall i Beaver Creek",
+   "ingress": "Som fryktet er sesongens første utforenn i fare – det snør i Beaver Creek og start er allerede utsatt én time.",
+   "spik": "Sesongens første utfor i Beaver Creek er i fare etter kraftig snøfall gjennom natten, og start er allerede utsatt én time til kl. 20.00 italiensk tid, middag lokalt i Colorado. Situasjonen minner om det som skjedde i Copper Mountain bare fem dager tidligere, da super-G-rennet for menn måtte strykes. Birds of Prey-løypa hadde ligget snøbar i flere uker og snøkontrollen ble allerede utsatt for å redde arrangementet, men de to treningsdagene gikk uten problemer før uvær nå setter selve rennet i fare.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/la-prima-discesa-stagionale-e-a-rischio-come-si-temeva-nevica-a-beaver-creek-start-gia-rinviato-di-un-ora"
+  },
+  {
+   "id": 304536,
+   "publisert": "2026-12-03 14:22",
+   "publisert_iso": "2026-12-03T13:22:48.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Utfor i Beaver Creek utsatt én time",
+   "ingress": "Utforrennet i Beaver Creek er utsatt med én time.",
+   "spik": "Utforrennet i Beaver Creek er utsatt med én time på grunn av kraftig snøfall og pågående prepareringsarbeid på Birds of Prey-løypa. Østerrikets sjefstrener Marko Pfeifer påpekte at det er en ulempe at de i USA har færre folk tilgjengelig til prepareringsarbeid enn for eksempel i Østerrike, der militæret bistår. Dette er allerede andre gang i denne tidlige verdenscupsesongen at vær setter gjennomføringen i fare – forrige uke ble super-G for menn i Copper Mountain avlyst.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165769/"
+  },
   {
    "id": 304294,
    "publisert": "2026-12-03 14:05",
