@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-03T07:30:20.539Z",
- "antall": 929,
+ "oppdatert": "2026-12-03T07:45:21.979Z",
+ "antall": 930,
  "saker": [
+  {
+   "id": 300230,
+   "publisert": "2026-12-03 08:30",
+   "publisert_iso": "2026-12-03T07:30:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Ny alvorlig skade: Blanc misser hjemme-VM med korsbåndskade",
+   "ingress": "Malorie Blanc har pådratt seg et korsbåndsbrudd i høyre kne og må gi opp drømmen om å delta i verdensmesterskapet på hjemmebane.",
+   "spik": "Malorie Blanc (20) har pådratt seg korsbåndsbrudd i høyre kne under trening i Copper Mountain i USA, og må gi opp VM-drømmen på hjemmebane i Crans-Montana. Det er et bittert tap for sveitseren fra Valais, som vant sitt første verdenscuprenn nettopp i Crans-Montana tidligere denne sesongen – i super-G på den samme bakken der VM skal avholdes. Skaden er også spesielt tragisk fordi hun for snaut tre år siden pådro seg et lignende korsbåndsbrudd, den gangen i venstre kne. Det sveitsiske kvinnelaget er hardt rammet av skader og avgang, med Lara Gut-Behrami, Michelle Gisin og Mélanie Meillard alle ute av bildet denne sesongen.",
+   "utovere": [
+    "Malorie Blanc"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/un-altro-infortunio-terribile-malorie-blanc-dice-addio-al-sogno-mondiale-in-casa-rottura-del-crociato-del-ginocchio-destro"
+  },
   {
    "id": 300101,
    "publisert": "2026-12-03 08:25",
