@@ -1,7 +1,41 @@
 {
- "oppdatert": "2026-12-03T14:45:11.564Z",
- "antall": 943,
+ "oppdatert": "2026-12-03T15:00:30.612Z",
+ "antall": 945,
  "saker": [
+  {
+   "id": 305909,
+   "publisert": "2026-12-03 15:47",
+   "publisert_iso": "2026-12-03T14:47:01.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Utfor i Beaver Creek: Start utsatt – ny avlysning mulig?",
+   "ingress": "Utforrennet i Beaver Creek er utsatt, og det er usikkert om løpet i det hele tatt blir gjennomført.",
+   "spik": "Utforrennet i Beaver Creek er utsatt på grunn av kraftig snøfall, og en ny avlysning kan ikke utelukkes. Starten på den ikoniske «Birds of Prey»-løypa ble først utsatt til klokken 20, deretter til 21, mens arrangørene forbeholdt seg retten til ytterligere endringer. Dette er allerede en skjør sesongstart for herrenes speedkjørere – super-G-en i Copper Mountain ble avlyst tidligere i uka, og det knytter seg nå stor spenning til om løpet i det hele tatt lar seg gjennomføre.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/beaver-creek-weltcup-abfahrt-donnerstag-start-verschoben-absage-droht-,beaver-creek-abfahrt-donnerstag-100.html"
+  },
+  {
+   "id": 305782,
+   "publisert": "2026-12-03 15:45",
+   "publisert_iso": "2026-12-03T14:45:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "McGrath tilbake på ski etter smell – går glipp av super-G i Beaver Creek",
+   "ingress": "Atle Lie McGrath er tilbake på ski etter et hardt fall i Copper, men rekker ikke super-G i Beaver Creek. Han håper å være klar til søndagens renn.",
+   "spik": "Atle Lie McGrath er tilbake på ski etter det harde fallet i Copper Mountain, men velger å stå over super-G-en i Beaver Creek lørdag for å være best mulig forberedt til søndagens storslalåm. McGrath, som vant slalåmcupen sammenlagt forrige sesong, pådro seg en rekke blåmerker og støtskader i fallet – men er lettet over at det ikke gikk verre. 24-åringen fra Oslo har sterke minner fra Beaver Creek, og sier selv at super-G-en var blant løpene han så mest frem til denne sesongen.",
+   "utovere": [
+    "Atle Lie McGrath"
+   ],
+   "land": [
+    "NOR"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/mcgrath-e-tornato-sugli-sci-dopo-la-gran-botta-di-copper-ma-saltera-il-super-g-di-beaver-creek-cerco-di-recuperare-per-domenica"
+  },
   {
    "id": 305224,
    "publisert": "2026-12-03 15:21",
