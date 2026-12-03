@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-03T17:15:20.778Z",
- "antall": 951,
+ "oppdatert": "2026-12-03T17:29:04.195Z",
+ "antall": 952,
  "saker": [
+  {
+   "id": 308328,
+   "publisert": "2026-12-03 18:19",
+   "publisert_iso": "2026-12-03T17:19:18.000Z",
+   "kilde": "franceinfo",
+   "kilde_land": "FRA",
+   "tittel": "Sarrazins comeback utsatt etter kansellering av utforrenn i Beaver Creek",
+   "ingress": "Cyprien Sarrazins retur til konkurranseskiing er nok en gang utsatt etter at utforrennet i Beaver Creek ble kansellert.",
+   "spik": "Cyprien Sarrazins comeback er nok en gang utsatt etter at utforrennet i Beaver Creek ble kansellert. Den franske fartsspesialisten har ikke konkurrert siden han falt stygt i Bormio i desember 2024 — en ulykke som satte ham på sidelinjen i nesten ett år. Sarrazin var i ferd med å reise seg igjen etter en sterk sesong i 2023/24, da han vant to utforrenn i Wengen og Kitzbühel. Nå må han vente ytterligere på sin comeback-konkurranse.",
+   "utovere": [
+    "Cyprien Sarrazin"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/retour-encore-repousse-pour-cyprien-sarrazin-apres-l-annulation-de-la-descente-de-beaver-creek_8313111.html#xtor=RSS-3-%5Bsports%2Fsports-d-hiver%2Fski-alpin%5D"
+  },
   {
    "id": 308042,
    "publisert": "2026-12-03 18:14",
