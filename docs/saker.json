@@ -1,7 +1,37 @@
 {
- "oppdatert": "2026-12-03T08:15:07.667Z",
- "antall": 930,
+ "oppdatert": "2026-12-03T08:30:24.822Z",
+ "antall": 932,
  "saker": [
+  {
+   "id": 300785,
+   "publisert": "2026-12-03 09:25",
+   "publisert_iso": "2026-12-03T08:25:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Verdenscup i Beaver Creek: Fire konkurransedager på «Birds of Prey»",
+   "ingress": "Den alpine verdenscupen for menn innleder fire konkurransedager i Beaver Creek på den legendariske «Birds of Prey»-traseen, og kampen om pallen skyter fart.",
+   "spik": "Den alpine verdenscupen for menn innleder fire konkurransedager i Beaver Creek i Colorado på den legendariske «Birds of Prey»-traseen, med to utfor, et super-G og en storslalåm på programmet. Marco Odermatt, som dominerte fjorårssesongen med en rekke verdenscupseire og sammenlagtseieren, er favoritt, men søker fortsatt sin første seier denne sesongen. Beaver Creek er tradisjonelt en av de mest prestisjetunge stoppestedene på herrenes verdenscuprunde, og traseen er kjent for teknisk krevende terreng og høy fart.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/fantasy/giocodeipodi/news/tempo-di-beaver-creek-per-la-cdm-maschile-quattro-giorni-di-gare-sulla-birds-of-prey-e-il-gioco-dei-podi-entra-nel-vivo"
+  },
+  {
+   "id": 300841,
+   "publisert": "2026-12-03 09:20",
+   "publisert_iso": "2026-12-03T08:20:10.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Verdenscup i Arosa avlyst på grunn av snømangel",
+   "ingress": "Verdenscuprennet i Arosa er avlyst som følge av utilstrekkelig snø.",
+   "spik": "Verdenscuprennet i skicross i Arosa, planlagt til 15. desember, er avlyst på grunn av snømangel og mild vær som har hindret kunstsnøproduksjonen. FIS og arrangørene tok beslutningen etter den siste snøkontrollen. Arosa har vært en fast post på skicross-kalenderen, men klimatiske utfordringer har gjort det stadig vanskeligere å garantere tilstrekkelig snø tidlig i sesongen. Verdenscupen i skicross åpner i stedet neste uke med to renn for både kvinner og menn i Val Thorens i Frankrike.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165758/"
+  },
   {
    "id": 300230,
    "publisert": "2026-12-03 08:30",
