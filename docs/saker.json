@@ -1,7 +1,42 @@
 {
- "oppdatert": "2026-12-03T17:10:32.020Z",
- "antall": 949,
+ "oppdatert": "2026-12-03T17:15:20.778Z",
+ "antall": 951,
  "saker": [
+  {
+   "id": 308042,
+   "publisert": "2026-12-03 18:14",
+   "publisert_iso": "2026-12-03T17:14:09.000Z",
+   "kilde": "VG",
+   "kilde_land": "NOR",
+   "tittel": "Utforrennet i Beaver Creek er avlyst",
+   "ingress": "",
+   "spik": "Utforrennet i Beaver Creek ble torsdag avlyst av FIS på grunn av dårlige værforhold, til tross for at arrangørstaben forsøkte å redde rennet ved først å utsette starten to timer. Norske Adrian Smiseth Sejersted og Fredrik Møller var påmeldt til start. Beaver Creek er et av de mest tradisjonsrike utforbakkene i verdenscupen, kjent for den krevende Birds of Prey-traseen, og er et viktig renn i oppkjøringen mot VM. Fredag er det satt opp et nytt utforrenn på samme sted.",
+   "utovere": [
+    "Adrian Smiseth Sejersted",
+    "Fredrik Møller"
+   ],
+   "land": [
+    "NOR"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.vg.no/sport/i/3B9x2d/utforrennet-i-beaver-creek-er-avlyst?utm_medium=rss"
+  },
+  {
+   "id": 308062,
+   "publisert": "2026-12-03 18:11",
+   "publisert_iso": "2026-12-03T17:11:16.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Snø hindrer utfor i Beaver Creek",
+   "ingress": "Kraftig snøfall har ført til at utforrennet i Beaver Creek måtte avlyses eller utsettes.",
+   "spik": "Kraftig snøfall hindret gjennomføringen av utforrennet i Beaver Creek torsdag, og rennet ble avlyst etter at starten allerede var skjøvet to timer frem. Det er andre gang i denne VM-vinteren at et fartsrenn for menn ryker på grunn av vær, etter at super-G i Copper Mountain også måtte avlyses forrige uke. Østerriksk sjefstrener Marko Pfeifer påpekte at et svakere punkt ved amerikanske arrangement er mangelen på arbeidskraft til banepreparering sammenlignet med for eksempel Østerrike, der hæren ofte stiller opp.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165776/"
+  },
   {
    "id": 307875,
    "publisert": "2026-12-03 18:00",
