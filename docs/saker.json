@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-03T21:30:07.222Z",
- "antall": 958,
+ "oppdatert": "2026-12-03T21:45:19.355Z",
+ "antall": 959,
  "saker": [
+  {
+   "id": 311213,
+   "publisert": "2026-12-03 22:41",
+   "publisert_iso": "2026-12-03T21:41:07.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "ØSV-stjerner returnerer i ny rolle",
+   "ingress": "Østerrikske alpinstjerner er tilbake, denne gangen i en ny rolle.",
+   "spik": "Dette er en skiskyting-sak, ikke alpin – men to østerrikske profiler gjør karriereskifte til TV-eksperter. Lisa Hauser og Simon Eder, som til sammen tok 33 pallplasser og ni VM-medaljer i skiskyting, begynner nå som ekspertkommentatorer for ORF. Begge la opp etter OL-sesongen og skal nå dekke hjemmeverdensdeputet i Hochfilzen. De blir en del av ORFs ekspertpanel sammen med tidligere verdenscupvinner Dominik Landertinger.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165731/"
+  },
   {
    "id": 310083,
    "publisert": "2026-12-03 20:50",
