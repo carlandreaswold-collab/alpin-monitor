@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-03T15:30:07.506Z",
- "antall": 945,
+ "oppdatert": "2026-12-03T15:41:05.702Z",
+ "antall": 946,
  "saker": [
+  {
+   "id": 306510,
+   "publisert": "2026-12-03 16:35",
+   "publisert_iso": "2026-12-03T15:35:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Sterkt italiensk lag til Mayrhofen: Trocker-søstrene og D'Antonios comeback i Europacupen",
+   "ingress": "Italia stiller med et bredt lag til Europacupen i Mayrhofen, med navn som Mondinelli, Pazzaglia, søstrene Trocker og et comeback fra D'Antonio.",
+   "spik": "Italia stiller med et sterkt lag på 13 utøvere til Europacup-helgen i Mayrhofen i Østerrike, der det er satt opp storslalåm lørdag og slalåm søndag 5.–6. desember. Blant de uttatte er Sola, som vant første renn i Europacupen denne sesongen, Mathiou etter en imponerende 8.-plass i verdenscupen i Killington, samt søstrene Trocker og et comeback for D'Antonio etter skade. Mayrhofen i Zillertal er et kjent alpinsenter i Østerrike og en fast post på Europacupkalenderen i tekniske grener.",
+   "utovere": [
+    "Nadine Trocker"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/squadrone-azzurro-per-mayrhofen-da-mondinelli-a-pazzaglia-le-sorelle-trocker-e-il-rientro-di-d-antonio-si-torna-in-coppa-europa"
+  },
   {
    "id": 305909,
    "publisert": "2026-12-03 15:47",
