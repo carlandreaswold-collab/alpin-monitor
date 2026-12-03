@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-03T13:00:14.697Z",
- "antall": 939,
+ "oppdatert": "2026-12-03T13:15:19.169Z",
+ "antall": 940,
  "saker": [
+  {
+   "id": 304294,
+   "publisert": "2026-12-03 14:05",
+   "publisert_iso": "2026-12-03T13:05:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Damelag C med Giaretta og lagvenninner i Val di Fassa – nytt pallplass for Nadine Trocker i Hochfügen",
+   "ingress": "Det italienske damelag C er samlet i Val di Fassa, mens Nadine Trocker igjen hevdet seg på pallen under rennet i Hochfügen.",
+   "spik": "Det italienske damelag C er samlet i Val di Fassa for treningsleir fra 6. til 11. desember, etter to FIS-slalomrenn i Hochfügen i Østerrike. I begge rennene tok den 18 år gamle sørtirolerske utøveren Nadine Trocker (født 2007) tredjeplass, bak kazakhstanske Alexandra Skorokhodova som vant begge, og israelske Noa Szollos. Trocker tapte 80 hundredeler for vinneren i det andre rennet, og viste dermed stabil form på dette nivået. FIS-renn på dette nivået fungerer som utviklingsarena for unge utøvere som sikter mot verdenscupen.",
+   "utovere": [
+    "Nadine Trocker"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/squadra-c-femminile-con-giaretta-e-compagne-in-val-di-fassa-altro-podio-per-nadine-trocker-a-hochfuegen"
+  },
   {
    "id": 303736,
    "publisert": "2026-12-03 13:20",
