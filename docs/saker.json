@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-03T14:15:13.863Z",
- "antall": 942,
+ "oppdatert": "2026-12-03T14:30:28.441Z",
+ "antall": 943,
  "saker": [
+  {
+   "id": 305224,
+   "publisert": "2026-12-03 15:21",
+   "publisert_iso": "2026-12-03T14:21:54.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Uvex Horizon: Skihjelm med integrert maske og magnetisk linseskifte",
+   "ingress": "Uvex lanserer Horizon-hjelmen med innebygd skimaske og et praktisk magnetisk system for rask linsebytting.",
+   "spik": "Uvex lanserer Horizon-serien, en ny helmefamilie som integrerer skihjelm og skimaske i ett produkt. Serien består av fem modeller med hybridkonstruksjon, og tre av dem har et magnetisk system som gjør det mulig å bytte linse på sekunder. Øverst i hierarkiet finner vi uvex ultimate horizon MIPS, som er laget som del av merkets 100-årsjubileumskoleksjon. Den integrerte visiren er designet for å eliminere trekk og hindre dugging, og gir samtidig plass til brillebrukere.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/materiali/caschi/news/uvex-horizon-il-casco-da-sci-con-maschera-integrata-e-cambio-lenti-magnetico"
+  },
   {
    "id": 304480,
    "publisert": "2026-12-03 14:25",
