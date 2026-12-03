@@ -1,6 +1,6 @@
 {
- "oppdatert": "2026-12-03T15:45:09.359Z",
- "antall": 946,
+ "oppdatert": "2026-12-03T16:00:21.628Z",
+ "antall": 947,
  "saker": [
   {
    "id": 306510,
@@ -186,6 +186,21 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/smukaci-danes-na-prvi-preizkusnji-sezone-v-beaver-creeku/802115"
+  },
+  {
+   "id": 307002,
+   "publisert": "2026-12-03 11:56",
+   "publisert_iso": "2026-12-03T10:56:29.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Utfor i Beaver Creek utsatt to timer på grunn av snøfall",
+   "ingress": "Utforrennet i Beaver Creek er utsatt med to timer etter kraftig snøfall i området.",
+   "spik": "Utforrennet i Beaver Creek er utsatt to timer på grunn av kraftig snøfall i løypene. Beaver Creek i Colorado er et av de mest tradisjonsrike alpinstedene på World Cup-kalenderen, og Birds of Prey-utforen regnes som en av de teknisk mest krevende. Forsinkelser på grunn av vær er ikke uvanlig her, men arrangørene er kjent for å strekke seg langt for å gjennomføre rennene når forholdene bedrer seg.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/smuk-v-beaver-creeku-zaradi-snezenja-prestavljen-za-dve-uri/802115"
   },
   {
    "id": 301766,
