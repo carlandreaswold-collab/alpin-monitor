@@ -1,7 +1,37 @@
 {
- "oppdatert": "2026-12-03T17:00:09.744Z",
- "antall": 947,
+ "oppdatert": "2026-12-03T17:10:32.020Z",
+ "antall": 949,
  "saker": [
+  {
+   "id": 307875,
+   "publisert": "2026-12-03 18:00",
+   "publisert_iso": "2026-12-03T17:00:39.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Utfor i Beaver Creek avlyst på grunn av nysnø",
+   "ingress": "Utforrennet i Beaver Creek er avlyst som følge av nysnøfall.",
+   "spik": "Utforrennet i Beaver Creek er avlyst på grunn av kraftig snøfall og krevende pistekjøring. Det er det andre fartsrennet på rad som ryker i årets VM-vinter, etter at super-G i Copper Mountain også ble kansellert uken før. Østerriksk sjefstrener Marko Pfeifer pekte på at USA har færre ressurser til pistemaskinkjøring enn land som Østerrike, der militæret tradisjonelt bistår. Rennet var allerede utsatt to timer, men ble endelig avlyst klokken 18 norsk tid.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165775/"
+  },
+  {
+   "id": 307819,
+   "publisert": "2026-12-03 18:00",
+   "publisert_iso": "2026-12-03T17:00:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Ingen renn i Beaver Creek i dag: Første utfor i verdenscupen offisielt kansellert",
+   "ingress": "Årets første utforrenn i verdenscupen i Beaver Creek er offisielt kansellert.",
+   "spik": "Den første verdenscuputforen i sesongen, på den klassiske \"Birds of Prey\"-løypen i Beaver Creek, er kansellert etter kraftig nattlig snøfall. Det var allerede varslet usikkerhet rundt rennet, og starttidspunktet ble skjøvet to timer frem før avlysningen kom tre timer før planlagt start. Rennet ventes å bli overkjørt i Val Gardena, som er neste fartshelg på kalenderen. Den franske stjernen Cyprien Sarrazins comeback til verdenscupen er dermed utsatt til fredag, da forholdene ventes å bedre seg.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/alle-2100-si-dovrebbe-partire-per-l-atteso-opening-di-discesa-sulla-birds-of-prey-franzoni-con-l-11-von-allmen-n-15-dopo-kriech"
+  },
   {
    "id": 306510,
    "publisert": "2026-12-03 16:35",
