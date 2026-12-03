@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-03T07:15:34.287Z",
- "antall": 928,
+ "oppdatert": "2026-12-03T07:30:20.539Z",
+ "antall": 929,
  "saker": [
+  {
+   "id": 300101,
+   "publisert": "2026-12-03 08:25",
+   "publisert_iso": "2026-12-03T07:25:55.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Bibers Utah-seier var en historisk premiere",
+   "ingress": "Biber sikret seg en merittert seier i Utah i det som var en historisk begivenhet for utøveren.",
+   "spik": "Dette er en ishockeysak, ikke alpin, men her er konteksten: 20 år gamle Gregor Biber fra Niederösterreich noterte seg for sin første assist i NHL da Utah Mammoth slo Winnipeg Jets 6-5 etter straffeskudd. Biber, som debuterte i verdens beste ishockeyliga så sent som forrige fredag, la opp til Anders Lees 3-3-scoring i andre periode. Det var hans fjerde kamp i NHL, og Utah har vunnet fire av sine siste fem kamper.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165755/"
+  },
   {
    "id": 299877,
    "publisert": "2026-12-03 08:10",
