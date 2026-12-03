@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-03T09:30:14.826Z",
- "antall": 934,
+ "oppdatert": "2026-12-03T09:45:23.114Z",
+ "antall": 935,
  "saker": [
+  {
+   "id": 301766,
+   "publisert": "2026-12-03 10:38",
+   "publisert_iso": "2026-12-03T09:38:32.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Sveitsiske fartsstjerne Blanc går glipp av hjemme-VM",
+   "ingress": "Det sveitsiske fartsisset Blanc må stå over verdensmesterskapet som arrangeres på hjemmebane.",
+   "spik": "22 år gamle Malorie Blanc har pådratt seg et korsbåndbrudd under trening i Copper Mountain i Colorado og går glipp av hele sesongen, inkludert hjemme-VM i Crans-Montana i Wallis 1.–14. februar 2027. Blanc var i fjor vinter Sveits' beste Super G-kjører og vant hjemmerennnet i Crans-Montana i januar. Hun ble regnet som en av Sveits' fremste gullkandidater nettopp på den pisten der VM skal avholdes. – Det er ikke enkelt å akseptere, sier Blanc selv.",
+   "utovere": [
+    "Malorie Blanc"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165759/"
+  },
   {
    "id": 301618,
    "publisert": "2026-12-03 10:21",
