@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-03T18:00:15.385Z",
- "antall": 952,
+ "oppdatert": "2026-12-03T18:12:14.068Z",
+ "antall": 953,
  "saker": [
+  {
+   "id": 308964,
+   "publisert": "2026-12-03 19:04",
+   "publisert_iso": "2026-12-03T18:04:20.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Utfor avlyst – fartssesongåpningen utsatt nok en gang",
+   "ingress": "Utforrennet er avlyst og åpningen av fartsdisiplinene er nok en gang utsatt.",
+   "spik": "Utforrennet i Beaver Creek er avlyst på grunn av store mengder nysnø, og åpningen av fartsdisiplinene i verdenscupen 2026/27 er dermed utsatt for andre gang. Allerede forrige lørdag måtte super-G-rennet i Copper Mountain avlyses, og nå har altså heller ikke det første utforrennet på den klassiske «Birds of Prey»-løypa latt seg gjennomføre. Arrangørene er likevel optimistiske med tanke på fredagens utfor, og jobber for at sesongen endelig kan komme i gang.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/abfahrt-abgesagt-auftakt/"
+  },
   {
    "id": 308328,
    "publisert": "2026-12-03 18:19",
