@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-03T11:15:10.598Z",
- "antall": 936,
+ "oppdatert": "2026-12-03T11:30:27.943Z",
+ "antall": 937,
  "saker": [
+  {
+   "id": 303049,
+   "publisert": "2026-12-03 12:28",
+   "publisert_iso": "2026-12-03T11:28:50.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "«Birds of Prey» som tøff prøve for utforskjørerne",
+   "ingress": "Den krevende utforløypen «Birds of Prey» venter som en skikkelig utfordring for fartskjørerne.",
+   "spik": "Utforløypen «Birds of Prey» i Beaver Creek åpner fartssesong for alpinistene, med Vincent Kriechmayr og co. som tar fatt på en krevende bane fra 3483 meters høyde. Kriechmayr vant Super-G her i 2017 og igjen forrige sesong, men Østerrike venter fortsatt på pallplass i utfor siden Matthias Mayers andreplass i 2021. Sist østerriksk seier i utforkjøringen i Beaver Creek var Michael Walchhofers triumf 30. november 2007 — en tørkeperiode på snart to tiår som laget ønsker å bryte.",
+   "utovere": [
+    "Vincent Kriechmayr"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165738/"
+  },
   {
    "id": 302734,
    "publisert": "2026-12-03 11:56",
