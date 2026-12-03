@@ -1,7 +1,57 @@
 {
- "oppdatert": "2026-12-03T18:30:20.201Z",
- "antall": 954,
+ "oppdatert": "2026-12-03T18:45:37.266Z",
+ "antall": 957,
  "saker": [
+  {
+   "id": 309592,
+   "publisert": "2026-12-03 19:38",
+   "publisert_iso": "2026-12-03T18:38:14.000Z",
+   "kilde": "SVT Sport",
+   "kilde_land": "SWE",
+   "tittel": "Alvar Myhlback: – Jeg tror jeg kan bli best i verden",
+   "ingress": "Den svenske alpinisten Alvar Myhlback legger ikke skjul på ambisjonene og erklærer at han tror han kan nå verdenstoppen.",
+   "spik": "Denne saken handler om langrenn, ikke alpint — artikkelen omhandler den svenske langrennsløperen Alvar Myhlback, som er tilbake i verdenscupen etter sykdom. Den 20 år gamle svensken erklærer til SVT Sport at han tror han kan bli best i verden, og flere eksperter peker på 10 kilometer klassisk som en distanse der han kan hevde seg i VM i Falun i 2027. Han sto over verdenscupåpningen i Ruka etter å ha blitt syk.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.svt.se/sport/langdskidor/alvar-myhlback-jag-tror-jag-kan-vara-bast-i-varlden"
+  },
+  {
+   "id": 309515,
+   "publisert": "2026-12-03 19:35",
+   "publisert_iso": "2026-12-03T18:35:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Blancs skade et hardt slag for Sveits: – Vil savnes enormt",
+   "ingress": "Skaden til Blanc er et tungt tap for det sveitsiske laget foran VM. Lagkamerat Flatscher beskriver ham som et solskinn på laget som vil savnes stort.",
+   "spik": "Den 22 år gamle sveitsiske alpinisten Malorie Blanc har pådratt seg et korsbånd i høyre kne under trening i super-G på Copper Mountain, og mister dermed hele sesongen — inkludert et hjemme-VM som skulle vært arrangert kun to mil fra hjembyen hennes. Lagkamerat Flatscher beskriver henne som et solskinn på laget som vil savnes enormt. Skaden minner om det Lara Gut-Behrami opplevde på samme sted ett år tidligere, og er et hardt slag for et sveitsisk damelag som allerede sliter med frafall.",
+   "utovere": [
+    "Anna Flatscher",
+    "Malorie Blanc"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/l-infortunio-di-blanc-per-una-svizzera-che-piange-malo-senza-il-suo-mondiale-fa-male-flatscher-un-raggio-di-sole-nel-team-manch"
+  },
+  {
+   "id": 309531,
+   "publisert": "2026-12-03 19:32",
+   "publisert_iso": "2026-12-03T18:32:34.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "EC: Norsk dobbeltseier – sveitserne skuffer i hjemmepremiere",
+   "ingress": "Norge tok en imponerende dobbeltseier i europacupen, mens de sveitsiske utøverne skuffet stort i sitt første hjemmearrangement.",
+   "spik": "Norge tok en imponerende dobbeltseier i europacup-storslalåmen i Zinal i Sveits, der Halvor Hilde Gundleiksrud og Rasmus Bakkevig tok de to øverste plassene. Etter tre renn i europacupsesongen 2026/27 har Norge sikret seg fire av ni mulige pallplasser, mens Sverige har tre. Sveitserne, som var vertsnasjon, skuffet stort og mangler fortsatt en eneste topp tre-plassering etter to slalåm og én storslalåm denne sesongen.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/doppelsieg-schweizer-enttaeuschen/"
+  },
   {
    "id": 309306,
    "publisert": "2026-12-03 19:25",
