@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-03T09:15:15.855Z",
- "antall": 933,
+ "oppdatert": "2026-12-03T09:30:14.826Z",
+ "antall": 934,
  "saker": [
+  {
+   "id": 301618,
+   "publisert": "2026-12-03 10:21",
+   "publisert_iso": "2026-12-03T09:21:23.000Z",
+   "kilde": "Expressen",
+   "kilde_land": "SWE",
+   "tittel": "Tidligere brasiliansk landslagsutøver omkom i trafikkulykke",
+   "ingress": "En tidligere brasiliansk landslagsutøver i alpint har mistet livet i en trafikkulykke.",
+   "spik": "Artikkelteksten handler ikke om alpint, men om den tidligere brasilianske fotballspilleren Palhinha, som omkom i en trafikkulykke onsdag morgen. 58-åringen var i en bil som kjørte av motorveien i byen Guaranta og kolliderte med en stolpe. Palhinha spilte for storklubber som São Paulo, Cruzeiro og Mallorca, og rakk 16 landskamper for Brasil. Det er ikke grunnlag for å knytte denne saken til alpinsport.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.expressen.se/sport/fotboll/tidigare-brasiliansk-landslagsman-dod-i-trafikolycka/"
+  },
   {
    "id": 301155,
    "publisert": "2026-12-03 09:55",
