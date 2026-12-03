@@ -1,7 +1,49 @@
 {
- "oppdatert": "2026-12-03T07:00:13.934Z",
- "antall": 926,
+ "oppdatert": "2026-12-03T07:15:34.287Z",
+ "antall": 928,
  "saker": [
+  {
+   "id": 299877,
+   "publisert": "2026-12-03 08:10",
+   "publisert_iso": "2026-12-03T07:10:20.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Bittert sesongavslutning for Malorie Blanc",
+   "ingress": "Malorie Blanc opplevde en skuffende avslutning på sesongen.",
+   "spik": "Den 22 år gamle sveitsiske fartsspesialisten Malorie Blanc er ferdig for hele VM-vinteren 2026/27 etter en alvorlig kneskade. Hun falt under super-G-trening i Copper Mountain i Nord-Amerika og pådro seg et fremre korsbåndsbrudd i høyre kne. Blanc er fra Vaud-kantonen og regnes som et av de største fartstalentene i sveitsisk alpint. Skaden er et hardt tilbakeslag for en utøver som fortsatt er tidlig i karrieren.",
+   "utovere": [
+    "Malorie Blanc"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/bitteres-saisonende-malorie/"
+  },
+  {
+   "id": 299861,
+   "publisert": "2026-12-03 08:10",
+   "publisert_iso": "2026-12-03T07:10:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Alliod første italiener, Odermatt (nr. 9), Franzoni (11) og Paris (12) – von Allmen avslutter blant de store: startliste for utforen på Birds of Prey",
+   "ingress": "Alliod er første italiener i startlisten for utforrennet på Birds of Prey, med Odermatt som nummer ni, etterfulgt av Franzoni og Paris. Von Allmen starter blant de store favorittene.",
+   "spik": "Utforrennet på Birds of Prey-løypen i Beaver Creek åpner den mannlige fartssyklusen i Alpint-verdenscupen, med en startliste der unge Alliod er første italiener ut som nummer fire. Marco Odermatt, som vant her for ett år siden, starter som nummer ni og er blant de store favorittene, mens Aleksander Aamodt Kilde-utfordrerne Franzoni og Dominik Paris følger som henholdsvis 11 og 12. Sveitsiske Franjo von Allmen, en av sesongens store fartshåp, avslutter blant de fremste favorittene som nummer 15.",
+   "utovere": [
+    "Dominik Paris",
+    "Franjo von Allmen",
+    "Giovanni Franzoni",
+    "Marco Odermatt"
+   ],
+   "land": [
+    "ITA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/alliod-primo-azzurro-odermatt-n-9-poi-franzoni-11-e-paris-12-von-allmen-chiudera-il-gruppo-big-la-startlist-della-discesa-sulla"
+  },
   {
    "id": 298665,
    "publisert": "2026-12-03 06:32",
