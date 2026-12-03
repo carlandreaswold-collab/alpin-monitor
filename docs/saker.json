@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-03T11:45:14.620Z",
- "antall": 937,
+ "oppdatert": "2026-12-03T12:00:24.723Z",
+ "antall": 938,
  "saker": [
+  {
+   "id": 303364,
+   "publisert": "2026-12-03 12:50",
+   "publisert_iso": "2026-12-03T11:50:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Norsk dobbelt i Zinal-slalåm – Seppi faller fra 1. til 6. plass",
+   "ingress": "Gunleiksrud og Bakkevig sikret norsk dobbelt i storslalåmen i Zinal, mens Seppi stupte fra førsteplass til sjetteplass i den avgjørende omgangen.",
+   "spik": "Halvor Hilde Gunleiksrud vant storslalåmen i Zinal foran landsmann Bakkevig, og sikret dermed norsk dobbelt i Europacupen. Italienske Davide Seppi, født 2002 og fra Val di Fiemme, ledet etter første omgang, men kollapset i den avgjørende omgangen og falt fra førsteplass til sjetteplass – bare ett tidels sekund unna sin første pallplass i Europacupen. Tredjeplass gikk til Drukarov, som tok seg kraftig opp fra en langt lavere startposisjon.",
+   "utovere": [
+    "Davide Seppi"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/seppi-amaro-dal-1-al-6-posto-nella-manche-decisiva-del-gigante-di-zinal-doppietta-norge-con-gunleiksrud-e-bakkevig"
+  },
   {
    "id": 303049,
    "publisert": "2026-12-03 12:28",
