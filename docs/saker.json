@@ -1,7 +1,29 @@
 {
- "oppdatert": "2026-12-04T06:30:15.621Z",
- "antall": 962,
+ "oppdatert": "2026-12-04T06:45:29.414Z",
+ "antall": 963,
  "saker": [
+  {
+   "id": 318495,
+   "publisert": "2026-12-04 07:30",
+   "publisert_iso": "2026-12-04T06:30:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Franzoni og Odermatt trekker lav startnummer, Schieder får 15 etter von Allmen – ny sjanse i Beaver Creek",
+   "ingress": "Franzoni og Odermatt har fått lave startnumre til neste renn i Beaver Creek, mens Schieder starter som nummer 15 etter von Allmen.",
+   "spik": "Neste utfor i Beaver Creek på «Birds of Prey»-løypa ble utsatt etter dårlig vær, og nå er startnumrene klare for andreforsøket. Italiano Lorenzo Franzoni og sveitsiske Marco Odermatt trekker lave nummer, noe som gir dem gunstige betingelser på en piste som erfaringsmessig er best tidlig. Odermatt er forsvarende verdenscupmester sammenlagt og regjerende olympisk storslalåmmester, og er blant favorittene. Alexis Pinturault-utfordreren Stefan Schieder starter som nummer 15, rett etter Stefan Rogentin von Allmen.",
+   "utovere": [
+    "Franjo von Allmen",
+    "Giovanni Franzoni",
+    "Marco Odermatt"
+   ],
+   "land": [
+    "ITA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/franzoni-e-odermatt-pescano-basso-schieder-con-il-15-dopo-von-allmen-la-startlist-bis-per-riprovarci-a-beaver-creek"
+  },
   {
    "id": 317847,
    "publisert": "2026-12-04 06:38",
