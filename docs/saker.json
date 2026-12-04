@@ -1,7 +1,37 @@
 {
- "oppdatert": "2026-12-04T05:30:12.595Z",
- "antall": 960,
+ "oppdatert": "2026-12-04T05:45:20.653Z",
+ "antall": 962,
  "saker": [
+  {
+   "id": 317847,
+   "publisert": "2026-12-04 06:38",
+   "publisert_iso": "2026-12-04T05:38:04.000Z",
+   "kilde": "Expressen",
+   "kilde_land": "SWE",
+   "tittel": "Sprekk i det norske landslaget: «Kollektiv kollaps»",
+   "ingress": "Det norske alpinlandslaget er rammet av intern uro, og situasjonen beskrives som en kollektiv kollaps.",
+   "spik": "Denne saken handler ikke om alpint, men om norsk langrenn. Ifølge Expressen og NRK-ekspert Fredrik Aukland er det store interne spenninger på det norske langrennslandslaget for kvinner, etter at 20-årige Milla Grosberghaugen Andreassen møtte opp alene på leir i svenske Idre mens resten av laget valgte individuelle opplegg. Situasjonen beskrives som en «kollektiv kollaps», og både Marit Bjørgen og flere profiler har uttalt seg kritisk. Innholdet er ikke relevant for NRK Sport alpint.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.expressen.se/sport/langdskidor/spricka-i-norska-landslaget-kollektiv-kollaps/"
+  },
+  {
+   "id": 317827,
+   "publisert": "2026-12-04 06:29",
+   "publisert_iso": "2026-12-04T05:29:56.000Z",
+   "kilde": "SVT Sport",
+   "kilde_land": "SWE",
+   "tittel": "Bilde for bilde: Johanna Bundsens perfekte utkast",
+   "ingress": "En bildeserie som viser Johanna Bundsens perfekte utkast i alpint.",
+   "spik": "Denne saken handler ikke om alpint, men om håndball. Artikkelen fra SVT Sport omhandler den svenske håndballmålvakten Johanna Bundsen, som nylig ble kåret til verdens beste målvakt. 35-åringen er kjent for sine raske og presise utkast, og spiller nå for Odense i Danmark etter å ha vunnet Champions League med franske Metz. Innholdet er ikke relevant for NRK Sport alpint.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.svt.se/sport/handboll/bild-for-bild-johanna-bundsens-perfekta-utkast"
+  },
   {
    "id": 314140,
    "publisert": "2026-12-04 01:51",
