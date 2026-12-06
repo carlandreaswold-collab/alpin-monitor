@@ -1,7 +1,50 @@
 {
- "oppdatert": "2026-12-06T20:45:15.206Z",
- "antall": 996,
+ "oppdatert": "2026-12-06T21:00:28.214Z",
+ "antall": 998,
  "saker": [
+  {
+   "id": 321029,
+   "publisert": "2026-12-06 21:58",
+   "publisert_iso": "2026-12-06T20:58:49.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Odermatt vinner storslalåm i Beaver Creek",
+   "ingress": "Marco Odermatt tok seieren i storslalåm i Beaver Creek og befestet sin posisjon i verdenstoppen.",
+   "spik": "Marco Odermatt vant storslalåm i Beaver Creek og feiret dermed sin 56. verdenscupseier. Sveitseren slo Lucas Pinheiro Braathen, som hadde vunnet fem strake verdenscuprenn i storslalåm på tvers av sesonger, mens VM-mesteren i storslalåm, Raphael Haaser, endte på fjerdeplass. Odermatt befester seg som en av tidenes dominante alpinister og har vunnet det meste som finnes å vinne i sporten, inkludert sammenlagtcupen flere år på rad.",
+   "utovere": [
+    "Lucas Braathen",
+    "Marco Odermatt",
+    "Marco Schwarz",
+    "Stefan Brennsteiner"
+   ],
+   "land": [
+    "AUT",
+    "BRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165957/"
+  },
+  {
+   "id": 320973,
+   "publisert": "2026-12-06 21:55",
+   "publisert_iso": "2026-12-06T20:55:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Bare Odermatt lyser opp Beaver Creek – italienerne skuffer",
+   "ingress": "Marco Odermatt dominerte storslalåm i Beaver Creek, mens de italienske løperne leverte en skuffende prestasjon.",
+   "spik": "Marco Odermatt tok sin 56. verdenscupseier i storslalåm i Beaver Creek og vant dermed for andre gang på helgen — han gjentok også sin seier fra 2025 på samme Birds of Prey-løype. Braathen kjempet seg opp fra andreplass, mens Meillard tok tredjeplassen. De italienske løperne skuffet: Vinatzer endte utenfor topp ti, Della Vite hadde det tøft, og Franzoni tok seg kun akkurat videre til andreomlaupen med ett hundredels margins.",
+   "utovere": [
+    "Marco Odermatt"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/c-e-solo-odermatt-ad-illuminare-beaver-creek-il-campionissimo-fa-centro-anche-in-gigante-deludono-gli-azzurri"
+  },
   {
    "id": 320202,
    "publisert": "2026-12-06 20:57",
