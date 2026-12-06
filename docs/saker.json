@@ -1,7 +1,342 @@
 {
- "oppdatert": "2026-12-04T08:00:17.281Z",
- "antall": 963,
+ "oppdatert": "2026-12-06T19:29:12.259Z",
+ "antall": 982,
  "saker": [
+  {
+   "id": 319617,
+   "publisert": "2026-12-06 19:04",
+   "publisert_iso": "2026-12-06T18:04:50.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Odermatt på vei mot sin 7. seier i Beaver Creek?",
+   "ingress": "Marco Odermatt jakter sin syvende seier i Beaver Creek og er i storslalåg form foran helgens renn i det amerikanske alpinsenteret.",
+   "spik": "Marco Odermatt stiller som soleklar favoritt til riesenslalåmrennet i Beaver Creek, der han jakter sin syvende seier totalt på denne løypen. Sveitseren har vunnet sammenlagtcupen fem ganger på rad og er den dominerende riesenslalåmkjøreren i verdenscupen, med over 20 seirer i disiplinen. Beaver Creek er en av løypene der Odermatt historisk har vært spesielt sterk, og en ny seier ville ytterligere befeste hans rekord på «Birds of Prey».",
+   "utovere": [
+    "Marco Odermatt"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/marco-odermatt-beaver/"
+  },
+  {
+   "id": 319661,
+   "publisert": "2026-12-06 19:02",
+   "publisert_iso": "2026-12-06T18:02:28.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Odermatt setter tempoet i storslalåm",
+   "ingress": "Marcel Odermatt markerte seg i toppen og satte standarden i storslalåmrennet.",
+   "spik": "Marco Odermatt leder etter første omgang i riesenslalåm i Beaver Creek søndag og er på vei mot sin 30. verdenscupseier i disiplinen. Franskmannen Thibaut Favrot ligger 24 hundredeler bak på annenplass, mens Henrik Kristoffersen er tredde ytterligere 12 hundredeler bak. Odermatt har hatt en tørkeperiode i riesenslalåm med seks strake renn uten seier, og han omtaler selv omgangen som «endelig igjen et rent riesenslalåm fra første til siste port».",
+   "utovere": [
+    "Henrik Kristoffersen",
+    "Marco Odermatt"
+   ],
+   "land": [
+    "NOR",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165941/"
+  },
+  {
+   "id": 319712,
+   "publisert": "2026-12-06 17:53",
+   "publisert_iso": "2026-12-06T16:53:25.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Odermatt leder etter første omgang i Beaver Creek – Kranjec på 25.-plass",
+   "ingress": "Marco Odermatt leder etter første omgang i storslalåm i Beaver Creek. Sloveneren Zan Kranjec er på 25.-plass.",
+   "spik": "Marco Odermatt leder etter første omgang i riesenslalåmrennet i Beaver Creek, med sloveneren Zan Kranjec på 25.-plass. Odermatt har dominert riesenslalåm i verdenscupen de siste sesongene og jakter sin 30. seier i disiplinen. Kranjec er en erfaren riesenslalåmkjører som har tatt verdenscupseirer tidligere, men en 25.-plass etter første omgang gir ham lite å kjempe for i finalen.",
+   "utovere": [
+    "Marco Odermatt",
+    "Zan Kranjec"
+   ],
+   "land": [
+    "SLO",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/v-beaver-creeku-po-prvi-voznji-vodi-odermatt-kranjec-25/802460"
+  },
+  {
+   "id": 319618,
+   "publisert": "2026-12-06 16:18",
+   "publisert_iso": "2026-12-06T15:18:59.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Tommy Ford legger opp",
+   "ingress": "Den amerikanske alpinisten Tommy Ford har annonsert at han avslutter sin aktive karriere som utøver.",
+   "spik": "Amerikanske Tommy Ford har annonsert at han avslutter karrieren som aktiv alpinist. Ford er en av de mest profilerte amerikanske teknikkjørerne de siste ti årene, med spesialitet i riesenslalåm, og han representerte USA i flere OL og VM. Karrieren hans ble preget av alvorlige kneskader som kostet ham mye tid borte fra løypen, men han klarte å kjempe seg tilbake til verdenscupen ved flere anledninger.",
+   "utovere": [
+    "Tommy Ford"
+   ],
+   "land": [
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/tommy-tritt-zurueck/"
+  },
+  {
+   "id": 319619,
+   "publisert": "2026-12-06 13:18",
+   "publisert_iso": "2026-12-06T12:18:21.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Selina Egloff tok sin første Europacup-seier i Østerrike",
+   "ingress": "Selina Egloff sikret seg sin første seier i Europacupen under rennet i Østerrike.",
+   "spik": "Selina Egloff tok sin første Europacup-seier under rennet i Østerrike. Europacupen fungerer som det nest høyeste nivået i alpint under verdenscupen, og er en viktig arena der unge utøvere kjemper om verdenscuppoeng og erfaring for å ta steget opp til toppnivået. En første Europacup-seier er et viktig gjennombrudd for enhver ung alpinist med ambisjoner om verdenscupen.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/selina-oesterreich-europacup/"
+  },
+  {
+   "id": 319730,
+   "publisert": "2026-12-06 09:39",
+   "publisert_iso": "2026-12-06T08:39:57.000Z",
+   "kilde": "franceinfo",
+   "kilde_land": "FRA",
+   "tittel": "Sarrazin tilbake med 8.-plass i super-G i Beaver Creek",
+   "ingress": "Cyprien Sarrazin sikret seg en sterk 8.-plass i super-G i Beaver Creek og omtaler prestasjonen som et ekte comeback.",
+   "spik": "Cyprien Sarrazin tok en 8.-plass i super-G i Beaver Creek dagen etter at han brøt utforkjøringen, og karakteriserer det selv som et ekte comeback. Den franske fartsspesialisten har vært borte fra konkurransesirkuset i to år etter et alvorlig fall i utforkjøringen i Wengen i januar 2025, der han pådro seg alvorlige hodeskader. Sarrazin var en av verdens beste utforkjørere i 2024-sesongen, med flere verdenscupseirer, og en topp 10-plassering i super-G ved første forsøk etter comebacket er oppmuntrende.",
+   "utovere": [
+    "Cyprien Sarrazin"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/coupe-du-monde/la-c-est-un-vrai-come-back-cyprien-sarrazin-boucle-sa-premiere-manche-de-coupe-du-monde-avec-une-8e-place-tres-rassurante-sur-le-super-g-de-beaver-creek_8316891.html#xtor=RSS-3-%5Bsports%2Fsports-d-hiver%2Fski-alpin%5D"
+  },
+  {
+   "id": 319620,
+   "publisert": "2026-12-06 08:46",
+   "publisert_iso": "2026-12-06T07:46:48.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Europacup-slalåm for kvinner i Hippach/Mayrhofen – 2. omgang direkte fra kl. 12.30",
+   "ingress": "Andre omgang av Europacup-slalåmen for kvinner i Hippach/Mayrhofen sendes direkte fra klokken 12.30.",
+   "spik": "Andre omgang av Europacup-slalåmen for kvinner i Hippach/Mayrhofen sendes direkte fra klokken 12.30. Hippach i Østerrike er et kjent senter for Europacup-alpint, og Mayrhofen-dalen har lange tradisjoner som alpinarrangør. Europacup er trinnet under verdenscupen og er en viktig rekrutteringsarena der unge utøvere kjemper om å kvalifisere seg for det øverste nivået.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/video/2026/europacup-hippach-mayrhofen/"
+  },
+  {
+   "id": 319621,
+   "publisert": "2026-12-06 08:24",
+   "publisert_iso": "2026-12-06T07:24:10.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Erstatningssted funnet for avlyste utforrennet i Beaver Creek",
+   "ingress": "Det avlyste utforrennet i Beaver Creek får et nytt arrangementsted etter at det opprinnelige løpet måtte avlyses.",
+   "spik": "Det avlyste utforrennet i Beaver Creek får et erstatningsarrangement på et nytt sted. Beaver Creek i Colorado er en av de mest prestisjefylte nedfartsbakkene på verdenscupkalenderen, kjent for Birds of Prey-løypen som stiller store krav til utøverne. Avlysninger i alpint skyldes som regel vanskelige vindforhold eller mangel på snø, og FIS arbeider aktivt for å finne alternative arenaer slik at flest mulig renn gjennomføres i løpet av sesongen.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/ersatzort-abgesagte-abfahrt-gefunden/"
+  },
+  {
+   "id": 319745,
+   "publisert": "2026-12-05 21:23",
+   "publisert_iso": "2026-12-05T20:23:06.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Super-G i Beaver Creek – her er oppsummeringen",
+   "ingress": "Her er en oppsummering av super-G-rennet i Beaver Creek.",
+   "spik": "Super-G-rennet i Beaver Creek på den ikoniske «Birds of Prey»-løypen endte med en overraskende vinner da østerrikske Raphael Haaser tok sin første verdenscupseier. Marco Odermatt, som hadde vunnet utforkjøringen dagen før, måtte nøye seg med andreplass. Beaver Creek-helgen samlet verdenseliten for de første fartsdisiplinrennene i verdenscupsesongen 2026/27 etter at torsdagens utforkjøring ble avlyst på grunn av nysnø.",
+   "utovere": [
+    "Marco Odermatt"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/super-g-in-beaver-creek-die-zusammenfassung,video-super-g-beaver-creek-highlights-100.html"
+  },
+  {
+   "id": 319746,
+   "publisert": "2026-12-05 20:22",
+   "publisert_iso": "2026-12-05T19:22:51.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Østerrikske Haaser tok sin første verdenscupseier",
+   "ingress": "Østerrikeren Raphael Haaser jublet for sin aller første verdenscupseier i alpint.",
+   "spik": "Raphael Haaser tok sin aller første verdenscupseier da han vant super-G i Beaver Creek på «Birds of Prey»-løypen med tiden 1:09,76 – 17 hundredeler foran femdobbel sammenlagtvinner Marco Odermatt. Tredjeplass gikk til Haasers landsmann Vincent Kriechmayr. Haaser er en allsidig østerriksk alpinist som tidligere har vist seg frem i tekniske disipliner, men har hatt podiumambisjoner i fartsrenn over tid – og i Beaver Creek satte han endelig inn seieren.",
+   "utovere": [
+    "Marco Odermatt"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/oesterreicher-haaser-rast-zum-premieren-sieg,super-g-beaver-creek-maenner-100.html"
+  },
+  {
+   "id": 319623,
+   "publisert": "2026-12-05 19:29",
+   "publisert_iso": "2026-12-05T18:29:38.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Haaser tok endelig sin første seier – i sitt 111. verdenscuprenn",
+   "ingress": "Raphael Haaser ventet lenge på sin første verdenscupseier, men i sitt 111. renn var tiden endelig inne.",
+   "spik": "Østerrikske Raphael Haaser tok sin aller første verdenscupseier i sitt 111. renn på øverste nivå. Haaser er allrounder med superkombinasjon og super-G som sine sterkeste grener, og har vært en fast del av verdenscupsirkuset gjennom flere sesonger uten å klatre øverst på pallen. Seieren er en stor personlig milepæl og viser at utholdenhet lønner seg – svært få løpere venter så lenge på gjennombruddet.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/raphael-weltcup-endlich/"
+  },
+  {
+   "id": 319624,
+   "publisert": "2026-12-05 19:25",
+   "publisert_iso": "2026-12-05T18:25:55.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Eirik Hystad Solberg ute resten av vinteren 2026/27",
+   "ingress": "Norske Eirik Hystad Solberg er skadet og må stå over resten av vintersesongen 2026/27.",
+   "spik": "Norske Eirik Hystad Solberg er skadet og må avslutte sesongen 2026/27 før tid. Solberg er en av de norske håpene i de tekniske grenene og har vært i utvikling gjennom Europacup- og verdenscupsystemet. Skader er dessverre en gjenganger i alpint, der høy fart og krevende underlag setter kroppen under ekstremt press gjennom hele vinteren.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/hystad-solberg-winters/"
+  },
+  {
+   "id": 319625,
+   "publisert": "2026-12-05 13:35",
+   "publisert_iso": "2026-12-05T12:35:17.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Europacup: Viktoria Bürgler vant hjemmerennet i Hippach",
+   "ingress": "Viktoria Bürgler triumferte foran hjemmepublikum og vant Europacup-rennet i Hippach.",
+   "spik": "Østerrikske Viktoria Bürgler vant Europacup-slalåmen i Hippach foran hjemmepublikum. En hjemmeseier i alpint har alltid ekstra symbolsk verdi i Østerrike, der alpin skiidrett er nær nasjonalsport og publikumstrykket er stort. Bürgler tilhører den yngre generasjonen østerrikske slalåmkjørere som kjemper om å etablere seg i verdenscupen, og en seier i Europacup gir verdifull selvtillit og viktige poeng i kampen om en fast plass på øverste nivå.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/viktoria-buergler-heimrennen/"
+  },
+  {
+   "id": 319626,
+   "publisert": "2026-12-05 07:47",
+   "publisert_iso": "2026-12-05T06:47:59.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Alessio Miggiano returnerer til Sveits med kneskade",
+   "ingress": "Alessio Miggiano har pådradd seg en kneskade og reiser tilbake til Sveits for videre behandling.",
+   "spik": "Sveitsiske Alessio Miggiano har pådratt seg en kneskade og reiser hjem til Sveits for behandling og videre oppfølging. Kneskader er blant de mest frykede i alpint og kan i verste fall kreve operasjon og lang rehabilitering. Miggiano er en del av den sveitsiske skiforbundets bredde av unge løpere, og en slik skade midt i sesongen er et alvorlig tilbakeslag for den videre karriereutviklingen.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/alessio-miggiano-knieverletzung/"
+  },
+  {
+   "id": 319627,
+   "publisert": "2026-12-04 21:36",
+   "publisert_iso": "2026-12-04T20:36:29.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Marco Odermatt slo til igjen i Beaver Creek",
+   "ingress": "Sveitsiske Marco Odermatt leverte nok en sterk prestasjon og seiret i Beaver Creek.",
+   "spik": "Marco Odermatt vant nok et verdenscuprenn i Beaver Creek og befester sin posisjon som dominerende kraft i alpint. Sveitseren har siden 2022 vunnet tre strake sammenlagttitler i verdenscupen og er regnet som en av tidenes beste alpinister allerede i 20-årene. Beaver Creek er en av bakkene der Odermatt har vist seg frem gjentatte ganger, og seierene hans der illustrerer hans evne til å prestere på de mest krevende og prestisjetunge arenaene.",
+   "utovere": [
+    "Marco Odermatt"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/video/2026/odermatt-schlaegt-beaver/"
+  },
+  {
+   "id": 319748,
+   "publisert": "2026-12-04 21:24",
+   "publisert_iso": "2026-12-04T20:24:15.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Odermatt tok første sesongseier i Beaver Creek",
+   "ingress": "Marcel Odermatt vant sitt første renn denne sesongen i alpint under konkurransen i Beaver Creek.",
+   "spik": "Marco Odermatt vant utforkjøringen i Beaver Creek fredag med tiden 1:42,85 og tok dermed sin første seier i sesongen 2026/27. Sveitseren, som har vunnet sammenlagtcupen fem ganger på rad, hadde en skuffende åttendeplass i riesenslalåm i Copper Mountain tidligere i sesongen. Andreplass gikk overraskende til østerrikske Marco Schwarz med startnummer 31, mens Stefan Rogentin fra Sveits tok tredjeplassen.",
+   "utovere": [
+    "Marco Odermatt",
+    "Marco Schwarz"
+   ],
+   "land": [
+    "AUT",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/odermatt-der-schnellste-auf-der-birds-of-prey,beaver-creek-abfahrt-freitag-100.html"
+  },
+  {
+   "id": 319628,
+   "publisert": "2026-12-04 20:16",
+   "publisert_iso": "2026-12-04T19:16:48.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Odermatt raskest igjen i Beaver Creek – forsvarer tittelen",
+   "ingress": "Fjorårets vinner Marco Odermatt viste klassen og tok igjen førsteplassen i Beaver Creek.",
+   "spik": "Marco Odermatt tok sin andre seier i Beaver Creek denne helgen og forsvarte tittelen fra fjoråret. Sveitseren er kjent for sin evne til å dominere gjentatte ganger på de samme bakkene, noe som vitner om en ekstraordinær teknisk og fysisk konsistens. Med dette rennet fortsetter Odermatt å bygge sin rekordsamling i verdenscupen, og han er godt i rute i kampen om nok en stor krystallkule.",
+   "utovere": [
+    "Marco Odermatt"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/vorjahressieger-odermatt-schnellste/"
+  },
+  {
+   "id": 319731,
+   "publisert": "2026-12-04 19:44",
+   "publisert_iso": "2026-12-04T18:44:33.000Z",
+   "kilde": "franceinfo",
+   "kilde_land": "FRA",
+   "tittel": "Sarrazin brøt utforkjøringen i Beaver Creek to år etter sitt dramatiske fall",
+   "ingress": "To år etter et alvorlig fall gikk Cyprien Sarrazin ut av utforkjøringen i Beaver Creek og avbrøt sitt etterlengtede comeback.",
+   "spik": "Cyprien Sarrazin brøt sin etterlengtede comeback-start i utforkjøringen i Beaver Creek fredag, to år etter at han pådro seg alvorlige hodeskader i et dramatisk fall i Wengen i januar 2025. 32-åringen nærmet seg en ny styrt under fredagens renn, men klarte å holde seg på beina – før han valgte å gå ut av løypen. Det ble dermed en tøff start på comebacket for franskmannen, som var blant verdens aller beste fartskjørere i sesongen 2023/24 med flere verdenscupseirer.",
+   "utovere": [
+    "Cyprien Sarrazin"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/deux-ans-apres-sa-terrible-chute-cyprien-sarrazin-se-fait-peur-pour-son-retour-et-abandonne-la-descente-de-beaver-creek_8313003.html#xtor=RSS-3-%5Bsports%2Fsports-d-hiver%2Fski-alpin%5D"
+  },
+  {
+   "id": 319629,
+   "publisert": "2026-12-04 19:08",
+   "publisert_iso": "2026-12-04T18:08:54.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Europacup: Tre nordmenn delte førsteplassen med identisk tid",
+   "ingress": "Tre norske utøvere endte på delt førsteplass etter å ha registrert nøyaktig samme tid i Europacup-rennet.",
+   "spik": "Tre norske utøvere endte på delt førsteplass i et Europacup-renn etter å ha registrert identisk tid – et svært sjeldent utfall i alpint. I moderne alpint tidtas løpene til hundredeler, og delt seier forekommer, men tre utøvere med nøyaktig samme tid er ekstremt uvanlig. At alle tre er norske gjør resultatet historisk og viser bredden i norsk alpinutvikling på Europacup-nivå.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/norweger-identischer-platz/"
+  },
   {
    "id": 318495,
    "publisert": "2026-12-04 07:30",
