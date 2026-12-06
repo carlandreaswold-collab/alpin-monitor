@@ -1,7 +1,29 @@
 {
- "oppdatert": "2026-12-06T19:31:37.373Z",
- "antall": 994,
+ "oppdatert": "2026-12-06T19:45:26.034Z",
+ "antall": 995,
  "saker": [
+  {
+   "id": 319965,
+   "publisert": "2026-12-06 20:40",
+   "publisert_iso": "2026-12-06T19:40:25.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Nok et frafall på det sveitsiske kvinnelaget",
+   "ingress": "Det sveitsiske kvinnelaget må klare seg uten ytterligere en utøver etter et nytt frafall på laget.",
+   "spik": "Det sveitsiske kvinnelandslaget rammes av nok et skadeavbrekk: 18 år gamle Lara Bianchi skadet seg under oppvarming til et Europacup-storslalåmrenn i Zinal i slutten av november. Bianchi, som er C-landslagsutøver og teknikkspesialist fra Obersaxen, er dermed den siste i en lang rekke sveitsiske utøvere som er ute med skade denne sesongen. Tidligere er blant andre Melanie Meillard, Malorie Blanc, Anuk Brändli, Jasmin Mathis og Daria Zurlinden rammet — noe som setter Swiss Ski-damene i en krevende situasjon tidlig i sesongen.",
+   "utovere": [
+    "Anuk Brändli",
+    "Jasmin Mathis",
+    "Malorie Blanc",
+    "Melanie Meillard"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/noch-ausfall-schweizerinnen/"
+  },
   {
    "id": 319601,
    "publisert": "2026-12-06 20:15",
