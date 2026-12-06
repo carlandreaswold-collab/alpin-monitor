@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-06T19:45:26.034Z",
- "antall": 995,
+ "oppdatert": "2026-12-06T20:00:20.984Z",
+ "antall": 996,
  "saker": [
+  {
+   "id": 320202,
+   "publisert": "2026-12-06 20:57",
+   "publisert_iso": "2026-12-06T19:57:15.000Z",
+   "kilde": "Expressen",
+   "kilde_land": "SWE",
+   "tittel": "Zoë Sprengers skadet – skriker ut av smerte",
+   "ingress": "Den nederlandske alpinisten Zoë Sprengers ble skadet og ga tydelig uttrykk for smertene sine i etterkant av ulykken.",
+   "spik": "Den nederlandske alpinisten Zoë Sprengers pådro seg en skade under konkurranse og ga tydelig uttrykk for smertenivået i etterkant. Sprengers er en lovende nederlandsk alpinist, men Nederland er langt fra en tradisjonell alpinnasjoner på toppnivå. Detaljene rundt skadens alvorlighetsgrad er foreløpig ikke kjent, men reaksjonene hennes etter ulykken tyder på at hun fikk seg en alvorlig støyt.",
+   "utovere": [
+    "Zoë Sprengers"
+   ],
+   "land": [
+    "NED"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.expressen.se/sport/handboll/zoe-sprengers-skadad-skriker-ut-smartan-/"
+  },
   {
    "id": 319965,
    "publisert": "2026-12-06 20:40",
