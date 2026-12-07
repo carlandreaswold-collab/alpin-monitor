@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-07T10:45:12.299Z",
- "antall": 1011,
+ "oppdatert": "2026-12-07T11:00:21.870Z",
+ "antall": 1012,
  "saker": [
+  {
+   "id": 323117,
+   "publisert": "2026-12-07 11:54",
+   "publisert_iso": "2026-12-07T10:54:31.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Hirscher gjør comeback i Val d'Isère",
+   "ingress": "Marcel Hirscher er klar for comeback i alpint og stiller til start i Val d'Isère.",
+   "spik": "Marcel Hirscher gjør comeback i alpint og stiller til start i storslalåmen i Val d'Isère lørdag. 37-åringen fra Salzburg beskriver det selv som «et forsøk – en ekte test som bare et renn kan gi», og bruker sin første wildcard i Riesentorlauf denne sesongen. Hirscher er tidenes mest meritterte utøver i verdenscupen med åtte sammenlagtseire på rad fra 2012 til 2019, og hans siste renn var slalåmen i Gurgl i november 2024. Han konkurrerer nå for Nederland etter å ha avsluttet karrièren for Østerrike, og FIS har tildelt ham fire wildcards per disiplin denne sesongen.",
+   "utovere": [
+    "Marcel Hirscher"
+   ],
+   "land": [
+    "NED"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165972/"
+  },
   {
    "id": 322745,
    "publisert": "2026-12-07 11:20",
