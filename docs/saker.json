@@ -1,6 +1,6 @@
 {
- "oppdatert": "2026-12-07T15:30:21.050Z",
- "antall": 1022,
+ "oppdatert": "2026-12-07T15:45:22.010Z",
+ "antall": 1023,
  "saker": [
   {
    "id": 326852,
@@ -20,6 +20,25 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://skiracing.com/keely-cashman-world-cup-super-g-breakthrough/"
+  },
+  {
+   "id": 327169,
+   "publisert": "2026-12-07 16:23",
+   "publisert_iso": "2026-12-07T15:23:05.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Hirscher tilbake i startgropa i Val d'Isère denne helgen",
+   "ingress": "Marcel Hirscher stiller til start i Val d'Isère denne helgen.",
+   "spik": "Marcel Hirscher stiller til start i Val d'Isère denne helgen, og markerer med det en av de mest omtalte comebackene i alpinhistorien. Østerrikeren, som dominerte alpinsporten med åtte strake verdenscuptitler mellom 2012 og 2019, la opp etter sesongen 2018/19. Han kom tilbake i 2024 under nederlandsk flagg – hans mors nasjonalitet – noe som skapte stor debatt i Østerrike. Val d'Isère er en klassisk åpningsdestinasjon i alpinkalenderen og en bane Hirscher kjenner godt fra sin storhetsperiode.",
+   "utovere": [
+    "Marcel Hirscher"
+   ],
+   "land": [
+    "NED"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/hirscher-ta-konec-tedna-v-val-d-iseru-spet-na-startu/802554"
   },
   {
    "id": 326777,
