@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-07T11:00:21.870Z",
- "antall": 1012,
+ "oppdatert": "2026-12-07T11:15:18.243Z",
+ "antall": 1013,
  "saker": [
+  {
+   "id": 323247,
+   "publisert": "2026-12-07 12:00",
+   "publisert_iso": "2026-12-07T11:00:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Roesti tok sin syvende Europa Cup-seier – slo lagkamerat Wyler i super-G i Zinal",
+   "ingress": "Lars Roesti vant super-G i Zinal og sikret seg sin syvende Europa Cup-seier, foran lagkamerat Wyler. De italienske løperne var ikke i nærheten av toppen.",
+   "spik": "Lars Roesti vant super-G i Zinal og tok sin syvende Europa Cup-seier, den tredje i super-G. Den 28 år gamle sveitseren slo lagkamerat Eric Wyler med kun 13 hundredeler i det kortformatede løpet. Roesti kom rett fra Verdenscup-åpningen i Beaver Creek, der han leverte en sterk 16. plass i utforkjøringen fredag. De italienske løperne Ruffinoni og Lamp endte på henholdsvis 26. og 27. plass som eneste italikere i poengene.",
+   "utovere": [
+    "Lars Rösti"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/lars-roesti-firma-la-sua-settima-in-coppa-europa-battuto-il-compagno-wyler-nel-super-g-di-zinal-azzurri-lontani"
+  },
   {
    "id": 323117,
    "publisert": "2026-12-07 11:54",
