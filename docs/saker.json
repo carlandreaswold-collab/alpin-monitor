@@ -1,7 +1,57 @@
 {
- "oppdatert": "2026-12-07T14:00:07.280Z",
- "antall": 1016,
+ "oppdatert": "2026-12-07T14:14:24.939Z",
+ "antall": 1019,
  "saker": [
+  {
+   "id": 325904,
+   "publisert": "2026-12-07 15:12",
+   "publisert_iso": "2026-12-07T14:12:56.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Grammel imponerer igjen – Palamaras henter sine første verdenscuppoeng",
+   "ingress": "Grammel leverte nok en overbevisende prestasjon, mens Palamaras sikret sine første poeng i verdenscupen.",
+   "spik": "Anton Grammel tok en sterk sjetteplass i storslalåm i Beaver Creek og bekrefter dermed den gode formen han har vist denne sesongen. Samtidig sikret unge Palamaras sine aller første verdenscuppoeng, en viktig milepæl i enhver løpers karriere. Beaver Creek er et av de mest prestisjefylte stoppestedene på verdenscupkalenderen, og resultater her teller tungt i den samlede verdenscupkampen.",
+   "utovere": [
+    "Anton Grammel",
+    "Nickco Palamaras"
+   ],
+   "land": [
+    "GER"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/video/grammel-ueberzeugt-erneut-palamaras-sammelt-erste-weltcup-punkte,video-mima-riesenslalom-100.html"
+  },
+  {
+   "id": 325815,
+   "publisert": "2026-12-07 15:06",
+   "publisert_iso": "2026-12-07T14:06:42.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Østerrike får arrangere U21-EM i 2029",
+   "ingress": "Østerrike er tildelt arrangementet av U21-europamesterskapet i alpint i 2029.",
+   "spik": "Det østerrikske fotballforbundet (ÖFB) har fått tildelt U21-EM i fotball i 2029 av UEFAs eksekutivkomité, etter å ha slått ut Spania i budrunden. Turneringen med 16 lag vil avvikles på arenaer tilknyttet klubber som Rapid, Austria Wien, LASK og Wacker Innsbruck. For Østerrike blir dette det største fotballmesterskapet på hjemmebane siden EM i 2008, og landet er automatisk kvalifisert som vertsnasjon – noe som også betyr at de for andre gang deltar i en U21-EM-sluttspillrunde.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165954/"
+  },
+  {
+   "id": 325759,
+   "publisert": "2026-12-07 15:05",
+   "publisert_iso": "2026-12-07T14:05:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Sesongåpning i Val di Fassa: D'Incà vinner NJR-storslalåm",
+   "ingress": "\"Aloch\" åpner sesongen med en storslalåm i NJR-regi i Val di Fassa, der Leonardo D'Incà går til topps under GP Italia.",
+   "spik": "Den 17 år gamle Leonardo D'Incà fra Belluno vant åpningsrennet i storslalåm på NJR-runden GP Italia i Val di Fassa, der den berømte Aloch-løypen var arena. D'Incà, som representerer Fiamme Gialle, lå på fjerdeplass etter første omgang, men tok en imponerende andremann for å gå til topps i kategorien Giovani og Aspiranti foran Pietro Scesa med bare 31 hundredeler. Tirsdag fortsetter GP Italia-programmet med slalåm på samme anlegg.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/news/la-aloch-apre-la-stagione-con-un-gigante-njr-in-val-di-fassa-via-al-gp-italia-con-leonardo-d-inca-che-fa-centro"
+  },
   {
    "id": 325019,
    "publisert": "2026-12-07 14:25",
