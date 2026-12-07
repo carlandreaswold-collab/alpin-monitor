@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-07T15:00:06.687Z",
- "antall": 1020,
+ "oppdatert": "2026-12-07T15:15:15.946Z",
+ "antall": 1021,
  "saker": [
+  {
+   "id": 326777,
+   "publisert": "2026-12-07 16:03",
+   "publisert_iso": "2026-12-07T15:03:00.000Z",
+   "kilde": "Expressen",
+   "kilde_land": "SWE",
+   "tittel": "Spillet bak Gabriel Kohonens valg av Sverige",
+   "ingress": "En nærmere titt på historien og avgjørelsen bak hvorfor Gabriel Kohonen valgte å representere Sverige i alpint.",
+   "spik": "Artikkelen handler om innebandy, ikke alpint — Gabriel Kohonen er en innebandyspiller som valgte å representere Sverige fremfor Finland, der faren Mika Kohonen regnes som historiens beste innebandyspiller gjennom tidene. Saken har ingen tilknytning til alpint, og det er trolig en feilkategorisering. Det finnes ingen kjent alpinist med dette navnet i det nordiske alpinmiljøet.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.expressen.se/sport/innebandy/spelet-bakom-gabriel-kohonens-val-av-sverige/"
+  },
   {
    "id": 326274,
    "publisert": "2026-12-07 15:19",
