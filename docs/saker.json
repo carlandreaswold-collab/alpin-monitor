@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-07T16:15:16.675Z",
- "antall": 1023,
+ "oppdatert": "2026-12-07T16:30:20.376Z",
+ "antall": 1024,
  "saker": [
+  {
+   "id": 327687,
+   "publisert": "2026-12-07 17:19",
+   "publisert_iso": "2026-12-07T16:19:50.000Z",
+   "kilde": "SVT Sport",
+   "kilde_land": "SWE",
+   "tittel": "Roger Rönnberg om William Worge Kreü: – Det er tøft",
+   "ingress": "Landslagssjef Roger Rönnberg kommenterer situasjonen til alpinisten William Worge Kreü og beskriver den som tøff.",
+   "spik": "Dette er egentlig en ishockeysak, ikke alpin: William Worge Kreü er en 26 år gammel svensk ishockeyspiller som skadet seg alvorlig i trening med sveitsiske Fribourg-Gottéron, og slo hodet i isen. Landslagssjef Roger Rönnberg, tidligere Frölunda-trener, besøkte spilleren på sykehuset og formidler at han var ved godt mot etter omstendighetene. Dette er ikke relevant som alpinsak for NRK Sport.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.svt.se/sport/ishockey/roger-ronnbergs-besked-om-william-worge-kreu-det-ar-tufft"
+  },
   {
    "id": 326852,
    "publisert": "2026-12-07 16:27",
