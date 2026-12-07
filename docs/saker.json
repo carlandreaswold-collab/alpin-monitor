@@ -1,7 +1,41 @@
 {
- "oppdatert": "2026-12-07T11:15:18.243Z",
- "antall": 1013,
+ "oppdatert": "2026-12-07T11:30:31.368Z",
+ "antall": 1015,
  "saker": [
+  {
+   "id": 323449,
+   "publisert": "2026-12-07 12:23",
+   "publisert_iso": "2026-12-07T11:23:35.000Z",
+   "kilde": "VG",
+   "kilde_land": "NOR",
+   "tittel": "Geilo-overraskelsen Ytterhus får sjansen i verdenscupen",
+   "ingress": "",
+   "spik": "Dette er en skiskyting-sak, ikke alpin – men her er notatet: Guro Ytterhus fra Rennebu er tatt ut til verdenscuphelgen i Le Grand Bornand etter sterke prestasjoner i IBU-cupen sist helg, der hun tok 3.- og 4.-plass. Uttaket kom etter hard kritikk mot Norges Skiskytterforbund, som ble anklaget for å ha forhåndsbestemt plassene etter sesongåpningen på Geilo i november, der Ytterhus tok 1.- og 2.-plass. Tiril Eckhoff var blant dem som reagerte, og kalte forbundets fremgangsmåte verken fair eller toppidrett.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.vg.no/sport/i/KLyR9e/geilo-overraskelsen-ytterhus-faar-sjansen-i-verdenscupen?utm_medium=rss"
+  },
+  {
+   "id": 323412,
+   "publisert": "2026-12-07 12:20",
+   "publisert_iso": "2026-12-07T11:20:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Hirscher er tilbake: Marcel stiller til start i Val d'Isère lørdag",
+   "ingress": "Marcel Hirscher gjør comeback på lørdagens storslalåm i Val d'Isère, to år etter at han la opp. Det er i det alpinske «hjemmet» sitt at østerrikeren vender tilbake til konkurransescenen.",
+   "spik": "Marcel Hirscher gjør comeback i verdenscupen på lørdagens storslalåm i Val d'Isère – to år etter at han la opp og korsbåndet i venstre kne røk. Det er en spesiell arena for comebacket: det var nettopp i Val d'Isère Hirscher tok sin aller første verdenscupseier i storslalåm, 17 år tilbake. Østerrikeren, som nå konkurrerer for Nederland, beskriver returen som et eksperiment og vil ikke stille i slalåmen samme helg. Hirscher er tidenes mestvinnende utøver i verdenscupen samlet, med åtte store krystallkuler på rad.",
+   "utovere": [
+    "Marcel Hirscher"
+   ],
+   "land": [
+    "NED"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/hirscher-ecco-il-rientro-sabato-marcel-tornera-in-gara-dopo-due-anni-nel-suo-gigante-in-val-d-isere"
+  },
   {
    "id": 323247,
    "publisert": "2026-12-07 12:00",
