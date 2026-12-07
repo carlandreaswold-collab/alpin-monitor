@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-07T10:15:17.819Z",
- "antall": 1010,
+ "oppdatert": "2026-12-07T10:30:23.171Z",
+ "antall": 1011,
  "saker": [
+  {
+   "id": 322745,
+   "publisert": "2026-12-07 11:20",
+   "publisert_iso": "2026-12-07T10:20:59.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "EC: Lars Rösti leder an i total sveitsisk og østerriksk dominans",
+   "ingress": "Lars Rösti går foran i en imponerende dominans fra sveitsiske og østerrikske utøvere i Europacupen.",
+   "spik": "Lars Rösti vant super-G i Zinal og leder an i en total sveitsisk og østerriksk dominans i Europacup-sprinten denne sesongen. I de 20 beste plasseringene i løpet fant man hele 12 sveitsere, seks østerrikere og to franskmenn — ingen fra andre nasjoner. Nordmennene har satt sitt preg på de tekniske øvelsene i EC-vinteren 2026/27, men i det første fartsrennet var det alpinlandene Sveits og Østerrike som styrte fullstendig. Rösti, som nettopp hadde vært i Nord-Amerika, slo landsmannen Eric Wyler og østerrikske Florian Strauss.",
+   "utovere": [
+    "Lars Rösti"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/dominanz-schweizer-oesterreicher/"
+  },
   {
    "id": 322116,
    "publisert": "2026-12-07 10:25",
