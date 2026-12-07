@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-07T14:15:06.391Z",
- "antall": 1019,
+ "oppdatert": "2026-12-07T14:30:20.492Z",
+ "antall": 1020,
  "saker": [
+  {
+   "id": 326274,
+   "publisert": "2026-12-07 15:19",
+   "publisert_iso": "2026-12-07T14:19:22.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Historisk sterkt: DSV-løpere imponerer i storslalåm",
+   "ingress": "Tyske alpinister leverte en historisk god prestasjon i storslalåm.",
+   "spik": "I storslalåmrennet i Beaver Creek søndag 6. desember 2026 klarte alle fem tyske startere å kvalifisere seg til andre omgang — noe som ikke har skjedd siden Alta Badia i 1986. Den gang var det Frank Wörndl, Markus Wasmeier og tre andre som sto for bragden. Nå er det Anton Grammel, som allerede har vært på pallen i Copper Mountain, som leder an, med lovende unge Nickco Palamaras som en av overraskelsene. Alexander Schmid, med lang fartstid på landslaget, beskrev selv resultatet som en prestasjon å se opp til.",
+   "utovere": [
+    "Anton Grammel"
+   ],
+   "land": [
+    "GER"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/historisch-gut-dsv-starter-im-aufschwung,ski-alpin-dsv-story-100.html"
+  },
   {
    "id": 325904,
    "publisert": "2026-12-07 15:12",
