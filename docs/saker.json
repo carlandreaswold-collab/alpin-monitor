@@ -1,7 +1,75 @@
 {
- "oppdatert": "2026-12-07T17:00:15.371Z",
- "antall": 1024,
+ "oppdatert": "2026-12-07T18:49:11.834Z",
+ "antall": 1028,
  "saker": [
+  {
+   "id": 328174,
+   "publisert": "2026-12-07 19:05",
+   "publisert_iso": "2026-12-07T18:05:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Beaver Creek endrer pallen-spillet: nye ledere og første poeng i fartsdisiplinene",
+   "ingress": "Resultatene fra Beaver Creek har snudd opp ned på pallen-spillet med nye ledere og de første poengene i fartsdisiplinene.",
+   "spik": "Rennhelgen i Beaver Creek har rystet om pallen-spillet i den italienske fantasiligaen Gioco dei Podi for sesongen 2026–27, med Alberto Bisoglio som ny toppscorer på 68 poeng. Det var også starten på poenggivning i fartsdisiplinene, som først nå kom i gang etter at sesongen innledningsvis besto av tekniske renn i Killington og Copper Mountain. Neste helg er det tekniske renn for menn i Val d'Isère og fartsdisipliner for kvinner i Beaver Creek.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/fantasy/giocodeipodi/news/beaver-creek-cambia-le-classifiche-del-gioco-dei-podi-nuovi-leader-e-finalmente-ecco-i-primi-punti-delle-discipline-veloci"
+  },
+  {
+   "id": 328175,
+   "publisert": "2026-12-07 18:35",
+   "publisert_iso": "2026-12-07T17:35:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Frankrike ladet opp til hjemmehelgen på «Face»: Baraldi debuterer, Noel og Amiez i slalåm",
+   "ingress": "Frankrike stiller med et sterkt lag til helgens renn på Face de Bellevarde, der Baraldi debuterer og Noel, Amiez og Rassat kjører slalåm.",
+   "spik": "Frankrike stiller med et bredt og ambisiøst lag til helgens tekniske renn for menn i Val d'Isère på den berømte Face de Bellevarde. Høydepunktet er 22 år gamle Lio Baraldi, født 2004, som gjør sin Verdenscup-debut i storslalåm etter sterke resultater i Europacupen. Clement Noel, Clément Amiez og Victor Muffat-Jeandet er blant de franske favorittene i slalåmen, mens det franske kvinnelaget kjører fartsdisipliner i Beaver Creek — uten den skadde Cerutti, men med blant andre olympisk sølvvinner i super-G, Romane Miradoli.",
+   "utovere": [
+    "Clement Noel"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/news/francia-carica-a-mille-per-il-week-end-di-casa-sulla-face-debutta-baraldi-in-slalom-noel-amiez-rassat-muffat-jeandet"
+  },
+  {
+   "id": 328154,
+   "publisert": "2026-12-07 18:30",
+   "publisert_iso": "2026-12-07T17:30:40.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Sugar Bowl Academy søker alpint FIS-landslagstrener for 2026–27-sesongen",
+   "ingress": "Sugar Bowl Academy lyser ut en stilling som alpin FIS-trener til sesongen 2026–27.",
+   "spik": "Sugar Bowl Academy ved Donner Summit i Sierra Nevada søker en fulltids alpin FIS-trener for resten av sesongen 2026–27, med mulighet for helårsansettelse. Akademiet kombinerer konkurranseidrett med akademisk utdanning og har et etablert alpinprogram med fokus på langsiktig utøverutvikling og internasjonale konkurranser. Stillingen lønnes fra 73 000 dollar i året, og det tilbys H-2B visum for internasjonale søkere.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/sugar-bowl-academy-hiring-alpine-fis-coach-for-2026-27-season/"
+  },
+  {
+   "id": 328233,
+   "publisert": "2026-12-07 18:00",
+   "publisert_iso": "2026-12-07T17:00:30.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Hirscher satser igjen for fullt",
+   "ingress": "Marcel Hirscher går igjen all in og satser på topp resultater i alpint.",
+   "spik": "Marcel Hirscher stiller til renn i storslalåm i Val d'Isère lørdag, og beskriver det selv som en «ekte test» av formen etter mer enn to år med comebackforsøk. Val d'Isère er et symbolsk valg for 37-åringen fra Salzburg, som har vunnet storslalåmen der fem ganger — den første seieren i desember 2009 var også hans aller første av totalt 67 Verdenscupseire. Hirscher konkurrerer nå under nederlandsk flagg, og må forholde seg til FIS-regler som begrenser ham til fire wildcards per disiplin per sesong, med mindre han plasserer seg blant de 30 beste.",
+   "utovere": [
+    "Marcel Hirscher"
+   ],
+   "land": [
+    "NED"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165982/"
+  },
   {
    "id": 327687,
    "publisert": "2026-12-07 17:19",
