@@ -1,6 +1,6 @@
 {
- "oppdatert": "2026-12-08T11:15:25.359Z",
- "antall": 1037,
+ "oppdatert": "2026-12-08T11:30:23.512Z",
+ "antall": 1038,
  "saker": [
   {
    "id": 345026,
@@ -24,6 +24,21 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.skinews.ch/news/2026/victoria-schweizerinnen-ergebnis/"
+  },
+  {
+   "id": 345290,
+   "publisert": "2026-12-08 12:13",
+   "publisert_iso": "2026-12-08T11:13:37.000Z",
+   "kilde": "Expressen",
+   "kilde_land": "SWE",
+   "tittel": "Melvin Seliberg omtales som neste store talent: – Alltid vært min store drøm",
+   "ingress": "Melvin Seliberg pekes ut som neste store talent i svensk alpint. – Det har alltid vært min store drøm, sier han.",
+   "spik": "16 år gamle Melvin Seliberg omtales som neste store svenske talent i freeski, og han har selv en klar ambisjon om å bli en av verdens beste. Seliberg begynte med freeski allerede som femåring og har gradvis etablert seg i det svenske utviklinglandslaget. Den nye landslagssjefen Calle Eneflo, som har fulgt ham tett, kaller ham en «supertalent» og «utrolig dyktig». En av høydepunktene i den unge karrieren skal ha vært da han slo sin store idol i konkurranse.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.expressen.se/sport/vintersport/melvin-seliberg-nasta-stora-talang-alltid-varit-min-stora-drom/"
   },
   {
    "id": 345010,
