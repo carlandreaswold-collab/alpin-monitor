@@ -1,7 +1,46 @@
 {
- "oppdatert": "2026-12-08T12:45:10.888Z",
- "antall": 1038,
+ "oppdatert": "2026-12-08T12:58:45.810Z",
+ "antall": 1040,
  "saker": [
+  {
+   "id": 346500,
+   "publisert": "2026-12-08 13:55",
+   "publisert_iso": "2026-12-08T12:55:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Kajsa Vickhoff Lie bekreftet til Beaver Creek – Gunleiksrud tilbake i verdenscupen",
+   "ingress": "Kajsa Vickhoff Lie er offisielt klar for Beaver Creek. Steen Olsen sliter, mens talentet Gunleiksrud gjør comeback i verdenscupen.",
+   "spik": "Det norske skiforbundet har tatt ut Kajsa Vickhoff Lie til verdenscuphelgen i Beaver Creek, der det går utfor fredag og lørdag og super-G søndag. Lie er klar til tross for kneskaden hun pådro seg i Kvitfjell i mars og to påfølgende operasjoner. I uttaket er også talentet Gunleiksrud med tilbake i verdenscupen på herresiden, mens Steen Olsen sliter og ikke er med. Gunleiksrud har markert seg med seire i to storslalåmrenn i Europacupen i Zinal denne sesongen.",
+   "utovere": [
+    "Alexander Steen Olsen",
+    "Kajsa Vickhoff Lie"
+   ],
+   "land": [
+    "NOR"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/news/kajsa-vickhoff-lie-c-e-ufficiale-il-si-a-beaver-creek-tormento-steen-olsen-torna-in-cdm-il-talento-gunleiksrud"
+  },
+  {
+   "id": 346536,
+   "publisert": "2026-12-08 13:52",
+   "publisert_iso": "2026-12-08T12:52:26.000Z",
+   "kilde": "VG",
+   "kilde_land": "NOR",
+   "tittel": "Alpinprofilen Kajsa Vickhoff Lie gjør comeback fra skade",
+   "ingress": "",
+   "spik": "Kajsa Vickhoff Lie gjør comeback fra kneskade og er klar for verdenscupåpningen i Beaver Creek denne helgen. 28-åringen pådro seg skaden i super-G i Kvitfjell 22. mars, da en stor bit av brusk forsvant etter et uhell over Jansrud-hoppet. Hun måtte gjennom to operasjoner i løpet av våren og sommeren, og så sent som i oktober var hun usikker på om hele VM-sesongen ville ryke. Lie har elleve pallplasser i verdenscupen og én seier, som kom nettopp i Kvitfjell i 2023.",
+   "utovere": [
+    "Kajsa Vickhoff Lie"
+   ],
+   "land": [
+    "NOR"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.vg.no/sport/i/M53r30/alpinprofilen-kajsa-vickhoff-lie-gjoer-comeback-fra-skade?utm_medium=rss"
+  },
   {
    "id": 345026,
    "publisert": "2026-12-08 12:14",
