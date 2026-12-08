@@ -1,7 +1,30 @@
 {
- "oppdatert": "2026-12-08T14:30:18.212Z",
- "antall": 1042,
+ "oppdatert": "2026-12-08T14:45:19.093Z",
+ "antall": 1043,
  "saker": [
+  {
+   "id": 348230,
+   "publisert": "2026-12-08 15:33",
+   "publisert_iso": "2026-12-08T14:33:36.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "ØSV-håp vant første EC-utfor i St. Moritz",
+   "ingress": "Et stort talent fra det østerrikske skiforbundet tok sin første seier i et europacuputfor i St. Moritz.",
+   "spik": "Den 22 år gamle østerrikske alpinisten Victoria Olivier vant tirsdag sitt første europacuputfor i St. Moritz, og slo sveitsiske Fabienne Wenger med 0,13 sekunder på Corviglia-løypa. Det var Oliviers andre seier i europacupen totalt – den første kom i desember 2024 da hun vant en storslalåm i Mayrhofen. Vorarlberg-utøveren regnes som et av de store fremtidstalentene i ØSV, men nærmeste østerrikske konkurrent, Viktoria Bürgler, endte mer enn to sekunder bak på 19. plass.",
+   "utovere": [
+    "Fabienne Wenger",
+    "Ludovica Righi",
+    "Victoria Olivier"
+   ],
+   "land": [
+    "AUT",
+    "ITA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166018/"
+  },
   {
    "id": 347802,
    "publisert": "2026-12-08 15:05",
