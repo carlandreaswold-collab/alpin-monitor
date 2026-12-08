@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-08T13:15:11.153Z",
- "antall": 1040,
+ "oppdatert": "2026-12-08T13:30:27.170Z",
+ "antall": 1041,
  "saker": [
+  {
+   "id": 347058,
+   "publisert": "2026-12-08 14:20",
+   "publisert_iso": "2026-12-08T13:20:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "De Aliprandini utelatt fra Val d'Isère – Zucchini og Seppi får cupdebutene sine",
+   "ingress": "De Aliprandini er ikke med i troppen til Val d'Isère, mens Francesco Zucchini og Davide Seppi debuterer i verdenscupen. Franzoni får hvile.",
+   "spik": "Luca De Aliprandini er ikke tatt ut til verdenscuprennet i Val d'Isère, og italiensk alpint gjør i stedet plass til debutanter. Francesco Zucchini og Davide Seppi, begge fra Como- og Fiemme-regionen, får sine verdenscupdebuter etter begge å ha endt på sjetteplass i Europacupen i Zinal. De Aliprandini, tidligere VM-sølvvinner i storslalåm, er dermed holdt utenfor troppen, mens Giovanni Franzoni gis hvile. I slalåmen stiller Stefano Pizzato, som erstatter Bendotti, og Alexander Vinatzer – sistnevnte kjørte til henholdsvis åttende- og fjerdeplass i de to Val d'Isère-rennene i fjor.",
+   "utovere": [
+    "Davide Seppi",
+    "Giovanni Franzoni",
+    "Luca De Aliprandini"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/de-aliprandini-escluso-dalle-scelte-per-val-d-isere-debutto-in-coppa-per-francesco-zucchini-e-davide-seppi-franzoni-a-riposo"
+  },
   {
    "id": 346500,
    "publisert": "2026-12-08 13:55",
