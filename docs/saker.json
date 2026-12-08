@@ -1,7 +1,27 @@
 {
- "oppdatert": "2026-12-08T07:45:13.424Z",
- "antall": 1029,
+ "oppdatert": "2026-12-08T08:00:21.876Z",
+ "antall": 1030,
  "saker": [
+  {
+   "id": 342404,
+   "publisert": "2026-12-08 08:55",
+   "publisert_iso": "2026-12-08T07:55:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Åtte sveitsiske kvinner til Beaver Creek – Odermatt og Meillard vil gjenta suksessen i Val d'Isère",
+   "ingress": "Sveits stiller med åtte utøvere i Beaver Creek etter avganger og skader, med Suter og Flury i spissen. Odermatt og Meillard sikter mot ny suksess i Val d'Isère.",
+   "spik": "Sveits stiller med åtte kvinner i Beaver Creek til tross for en rekke avgang og skader som har svekket laget betraktelig. Lara Gut-Behrami og Michelle Gisin har begge lagt opp, og Mauro Caviezel-søsteren Malorie er ute med alvorlig skade. Corinne Suter, olympisk mester i utfor fra Beijing 2022, og Jasmine Flury er nå lagets fremste håp i fartsøvelsene. På herresiden sikter Marco Odermatt mot sin femte seier i storslalåm på Face de Bellevarde i Val d'Isère, etter at han vant tre på rad der forrige sesong.",
+   "utovere": [
+    "Loïc Meillard",
+    "Marco Odermatt"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/news/otto-svizzere-dopo-addii-e-infortuni-a-beaver-creek-suter-e-flury-i-fari-odermatt-e-meillard-per-ripetersi-in-val-d-isere"
+  },
   {
    "id": 328341,
    "publisert": "2026-12-07 19:56",
