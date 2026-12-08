@@ -1,7 +1,51 @@
 {
- "oppdatert": "2026-12-08T11:00:11.778Z",
- "antall": 1035,
+ "oppdatert": "2026-12-08T11:15:25.359Z",
+ "antall": 1037,
  "saker": [
+  {
+   "id": 345026,
+   "publisert": "2026-12-08 12:14",
+   "publisert_iso": "2026-12-08T11:14:24.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "EC: Victoria Olivier vinner – sveitserne med sterkt lagresultat",
+   "ingress": "Victoria Olivier tok seieren i Europacupen, mens de sveitsiske utøverne leverte et sterkt samlet resultat for laget.",
+   "spik": "Den østerrikske alpinisten Victoria Olivier vant utforrennet i Europacupen i St. Moritz, åpningsrennet i fartssesonen for Europacup-kvinner. Olivier, som tok juniorverdensmestertittelen i 2024, vant på tiden 1:28,57 foran sveitsiske Fabienne Wenger og italienske Ludovica Righi. Sveits imponerte som lag med hele fire utøvere på de seks første plassene, deriblant Wenger, Sina Fausch, Alina Willi og Aisha Läubli.",
+   "utovere": [
+    "Fabienne Wenger",
+    "Ludovica Righi",
+    "Victoria Olivier"
+   ],
+   "land": [
+    "AUT",
+    "ITA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/victoria-schweizerinnen-ergebnis/"
+  },
+  {
+   "id": 345010,
+   "publisert": "2026-12-08 12:05",
+   "publisert_iso": "2026-12-08T11:05:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Strålende Ludovica Righi tar sitt første Europacup-pall i St. Moritz",
+   "ingress": "Ludovica Righi imponerte stort i St. Moritz og klatret opp på pallen for første gang i Europacupen. De unge utøverne dominerte rennet, med Olivier som vinner.",
+   "spik": "Ludovica Righi tok sitt første Europacup-pall i St. Moritz da hun klatret opp på tredjeplassen i utforrennet, bak østerrikske Victoria Olivier og sveitsiske Fabienne Wenger. Den 20 år gamle italieneren fra Carpi har hatt en tøff vei tilbake etter et alvorlig skadeopphold for tre år siden, noe som forsinket karrieren betraktelig. Rennet ble dominert av unge utøvere, og Olivier befestet sin posisjon i Europacupen med sitt andre seierssignal i kretsen.",
+   "utovere": [
+    "Ludovica Righi",
+    "Victoria Olivier"
+   ],
+   "land": [
+    "AUT",
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/favolosa-ludovica-righi-a-st-moritz-il-primo-podio-in-coppa-europa-dominano-le-giovani-olivier-vincente"
+  },
   {
    "id": 344449,
    "publisert": "2026-12-08 11:25",
