@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-08T08:00:21.876Z",
- "antall": 1030,
+ "oppdatert": "2026-12-08T08:15:21.454Z",
+ "antall": 1031,
  "saker": [
+  {
+   "id": 342648,
+   "publisert": "2026-12-08 09:08",
+   "publisert_iso": "2026-12-08T08:08:25.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Porter avslører detaljer om egen vetteskandal",
+   "ingress": "Porter har gått ut med detaljer om sin egen involvering i en vetteskandal innen alpint.",
+   "spik": "Basketballspilleren Jontay Porter, som er livstidssutestengt fra NBA, har i et TV-intervju med CBS avslørt at han satte bort nærmere 500 millioner dollar på sportsspill i perioden fra slutten av 2020 til mars 2024. Porter, som spilte for Memphis Grizzlies og Toronto Raptors, bekjente seg skyldig i svindel i juli 2024 og venter en fengselsstraff på rundt fire år. Han beskriver hvordan det begynte med en innsats på 50 dollar, men etter hvert satte han opptil 500 000 dollar på ett enkelt spill — og stjal fra sin egen mor for å finansiere spillavhengigheten.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165998/"
+  },
   {
    "id": 342404,
    "publisert": "2026-12-08 08:55",
