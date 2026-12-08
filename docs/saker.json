@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-08T14:00:11.692Z",
- "antall": 1041,
+ "oppdatert": "2026-12-08T14:15:22.193Z",
+ "antall": 1042,
  "saker": [
+  {
+   "id": 347802,
+   "publisert": "2026-12-08 15:05",
+   "publisert_iso": "2026-12-08T14:05:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Pietro Scesa herjet i Val di Fassa: Vant FIS NJR-slalåm etter andreplass i storslalåm",
+   "ingress": "Bergamasken Pietro Scesa dominerte slalåmrennet i Val di Fassa etter å ha tatt andreplass i storslalåm samme helg.",
+   "spik": "Den tjue år gamle italieneren Pietro Scesa fra Clusone i Bergamo-provinsen dominerte slalåmrennet på Aloch-løypen i Val di Fassa, og vant med hele 1,58 sekunder foran Lorenzo Cuzzupè og Tommaso Brignoli. Dagen før hadde han tatt andreplass i storslalåm, noe som gjør helgen til en svært sterk dobbelprestasjonen for den unge alpinisten. Rennene inngår i GP Italia 2026/27, en nasjonal cup dedikert til unge utøvere og aspiranter, og var åpningshelgen for sesongen i det italienske juniorkretsløpet.",
+   "utovere": [
+    "Pietro Scesa"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/pietro-scesa-scatenato-in-val-di-fassa-dopo-il-2-posto-in-gigante-il-bergamasco-domina-lo-slalom-fis-njr"
+  },
   {
    "id": 347058,
    "publisert": "2026-12-08 14:20",
