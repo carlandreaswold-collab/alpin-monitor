@@ -1,7 +1,37 @@
 {
- "oppdatert": "2026-12-08T09:30:19.421Z",
- "antall": 1032,
+ "oppdatert": "2026-12-08T09:45:21.919Z",
+ "antall": 1034,
  "saker": [
+  {
+   "id": 344046,
+   "publisert": "2026-12-08 10:34",
+   "publisert_iso": "2026-12-08T09:34:26.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Super-G for kvinner",
+   "ingress": "Super-G-renn for kvinner i alpint.",
+   "spik": "Verdenscupen i Beaver Creek arrangerer super-G for kvinner, en av de klassiske fartsdisiplinene tidlig i sesongen. Beaver Creek i Colorado er et av alpinsportens mest prestisjefylte venues, og Birds of Prey-løypene er kjent for å kreve teknisk presisjon kombinert med høy fart. Super-G har tradisjonelt vært en disiplin der utøvere som Lara Gut-Behrami og Cornelia Hütter har dominert i nyere tid.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/abfahrt-der-frauen,livestream-ski-alpin-sonntag-100.html"
+  },
+  {
+   "id": 344048,
+   "publisert": "2026-12-08 10:32",
+   "publisert_iso": "2026-12-08T09:32:50.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Utfor for kvinner",
+   "ingress": "Utforrenn for kvinner i alpint.",
+   "spik": "Verdenscupen i Beaver Creek avvikler utforrenn for kvinner i alpint. Beaver Creek er et av de få amerikanske anleggene som jevnlig arrangerer verdenscuprenn i utfor, og Raptor-løypen for kvinner er kjent for sin tekniske og krevende karakter. Utfor er alpinsportens raskeste og mest spektakulære disiplin, og rennene i Beaver Creek teller som viktige poenggivere på veien mot sammenlagtseieren i verdenscupen.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/abfahrt-der-frauen,livestream-ski-alpin-freitag-100.html"
+  },
   {
    "id": 342778,
    "publisert": "2026-12-08 09:25",
