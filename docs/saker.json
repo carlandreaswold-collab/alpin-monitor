@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-08T16:15:13.544Z",
- "antall": 1043,
+ "oppdatert": "2026-12-08T16:30:19.849Z",
+ "antall": 1044,
  "saker": [
+  {
+   "id": 349707,
+   "publisert": "2026-12-08 17:16",
+   "publisert_iso": "2026-12-08T16:16:54.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Skerbinz og Kolodziejczyk vinner Austria-Top-12",
+   "ingress": "Skerbinz og Kolodziejczyk tok seieren i Austria-Top-12-konkurransen i alpint.",
+   "spik": "Nina Skerbinz og Maciej Kolodziejczyk vant Austria-Top-12-turneringen i Stockerau, begge som toppseede og uten å tape et eneste sett underveis til finalen. Skerbinz, 17 år, sikret sin første seier i turneringen ved å slå U15-EM-gullpartner Elina Fuchs, mens Kolodziejczyk beseiret Simon Pfeffer og vant prestisjefull turneringen for andre gang etter 2024. Begge er regjererende østerrikske mestre og regnes som to av de mest lovende unge profilene i østerriksk alpint.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166022/"
+  },
   {
    "id": 348230,
    "publisert": "2026-12-08 15:33",
