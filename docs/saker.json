@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-09T16:00:06.124Z",
- "antall": 1064,
+ "oppdatert": "2026-12-09T16:15:22.595Z",
+ "antall": 1065,
  "saker": [
+  {
+   "id": 356390,
+   "publisert": "2026-12-09 17:13",
+   "publisert_iso": "2026-12-09T16:13:18.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Scheib og Shiffrin starter i super-G i Beaver Creek",
+   "ingress": "Scheib og Shiffrin er blant utøverne som stiller til start i super-G-rennet i Beaver Creek.",
+   "spik": "Den østerrikske alpinisten Julia Scheib og amerikanske Mikaela Shiffrin stiller begge til start i super-G-rennet i Beaver Creek søndag. Scheib har hatt en skuffende sesongstart i storslalåm og ønsker å satse mer på super-G, der hun nå gjennomfører sitt åttende verdenscupstartfelt i disiplinen. Steireren har trent på «Birds of Prey»-løypa gjennom ukens utfor-treninger som forberedelse. Shiffrin, som er tidenes mestervinnende utøver i alpint med over 90 verdenscupseirer, bekreftet selv sin deltakelse.",
+   "utovere": [
+    "Julia Scheib",
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "AUT",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166062/"
+  },
   {
    "id": 355769,
    "publisert": "2026-12-09 16:30",
