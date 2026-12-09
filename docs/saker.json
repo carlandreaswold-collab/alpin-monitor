@@ -1,7 +1,43 @@
 {
- "oppdatert": "2026-12-09T19:45:09.891Z",
- "antall": 1070,
+ "oppdatert": "2026-12-09T20:00:27.297Z",
+ "antall": 1072,
  "saker": [
+  {
+   "id": 359397,
+   "publisert": "2026-12-09 20:55",
+   "publisert_iso": "2026-12-09T19:55:25.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Hütter imponerte under trening i Beaver Creek",
+   "ingress": "Cornelia Hütter leverte et sterkt treningsresultat i Beaver Creek foran de kommende rennene.",
+   "spik": "Cornelia Hütter åpnet sin siste sesong som aktiv med andreplass under det første utfortreningen i Beaver Creek, bare 0,35 sekunder bak olympiamester Breezy Johnson. 34-åringen fra Steiermark er en av Østerrikes mest meritterte utøvere i fart og har tidligere vunnet utforkula sammenlagt i verdenscupen. Treningen ble gjennomført på forkortet løype på grunn av sterk vind i de øvre partiene, og det er allerede klart at én av de to planlagte utforrennene vil bli kjørt som sprintutfor fra super-G-start.",
+   "utovere": [
+    "Breezy Johnson",
+    "Cornelia Hütter"
+   ],
+   "land": [
+    "AUT",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166069/"
+  },
+  {
+   "id": 359398,
+   "publisert": "2026-12-09 20:54",
+   "publisert_iso": "2026-12-09T19:54:56.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Kitzbühel-legende Rudi Sailer er død",
+   "ingress": "Skilegenden Rudi Sailer fra Kitzbühel er gått bort. Han var en av de store profilene i østerriksk alpint.",
+   "spik": "Rudolf «Rudi» Sailer fra Kitzbühel er død, 82 år gammel. Han var yngre bror av den legendariske Toni Sailer, som vant tre olympiske gull under lekene i Cortina d'Ampezzo i 1956 og regnes som en av alpinhistoriens største. Rudi Sailer konkurrerte selv i verdenscupen fra 1967 til 1970 og nådde pallen én gang, med en tredjeplass i utforen i Gröden. Han deltok også i VM 1970 i Val Gardena, der han ble nummer sju i utfor.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166072/"
+  },
   {
    "id": 359059,
    "publisert": "2026-12-09 20:25",
