@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-09T11:00:31.441Z",
- "antall": 1053,
+ "oppdatert": "2026-12-09T11:15:23.106Z",
+ "antall": 1054,
  "saker": [
+  {
+   "id": 352022,
+   "publisert": "2026-12-09 12:05",
+   "publisert_iso": "2026-12-09T11:05:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Fabienne Wenger vant i Europa Cup – Ludovica Righi igjen i topp ti",
+   "ingress": "20 år gamle Fabienne Wenger tok sin første Europa Cup-seier i St. Moritz, mens Ludovica Righi igjen endte blant de ti beste.",
+   "spik": "20 år gamle Fabienne Wenger tok sin første Europa Cup-seier i St. Moritz etter to sterke dager på Corviglia-løypa i Engadin. Den sveitsiske alpinisten, født i 2006, hadde allerede vist seg frem ved å ende på andreplass i den første utforrennet dagen før, og fulgte opp med å dominere i det andre løpet. Italia-duoen Ludovica Righi og Camilla Vanni var blant de fremste utøverne fra nasjonen, med Righi på 9. plass som beste italiener. Søndagens program avsluttes med super-G.",
+   "utovere": [
+    "Fabienne Wenger",
+    "Ludovica Righi"
+   ],
+   "land": [
+    "ITA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/fabienne-wenger-fa-ancora-meglio-a-20-anni-la-1-vittoria-in-coppa-europa-a-st-moritz-ludovica-righi-ancora-in-top-ten"
+  },
   {
    "id": 351849,
    "publisert": "2026-12-09 11:56",
