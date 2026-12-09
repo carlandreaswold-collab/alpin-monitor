@@ -1,7 +1,27 @@
 {
- "oppdatert": "2026-12-09T13:30:12.303Z",
- "antall": 1058,
+ "oppdatert": "2026-12-09T13:40:43.489Z",
+ "antall": 1059,
  "saker": [
+  {
+   "id": 353883,
+   "publisert": "2026-12-09 14:30",
+   "publisert_iso": "2026-12-09T13:30:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Haaser, Schwarz og Brennsteiner jakter pallplass på «Face» – Zwischenbrugger tilbake i Wunderteam",
+   "ingress": "De østerrikske alpinistene Haaser, Schwarz og Brennsteiner sikter mot pallen lørdag, mens Zwischenbrugger gjør comeback i Wunderteam.",
+   "spik": "Østerrike stiller sterkt til storslalåm på den legendariske Face de Bellevarde i Val d'Isère lørdag, med Raphael Haaser, Marco Schwarz og Stefan Brennsteiner som pallkandidater. Haaser vant super-G i Beaver Creek forrige helg – hans første verdenscupseier – og ble også verdensmester i super-G i Courchevel 2023. Schwarz tok andreplassen i utforkjøringen i Beaver Creek, og Østerrike hadde tre utøvere blant de fire beste i super-G. I tillegg gjør Stefan Zwischenbrugger comeback på laget, mens Manuel Feller fortsatt er fraværende i slalåmtroppen.",
+   "utovere": [
+    "Marco Schwarz",
+    "Stefan Brennsteiner"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/haaser-schwarz-e-brennsteiner-per-il-podio-sabato-sulla-face-torna-zwischenbrugger-nel-wunderteam"
+  },
   {
    "id": 353580,
    "publisert": "2026-12-09 14:05",
