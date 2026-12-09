@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-09T16:30:15.705Z",
- "antall": 1065,
+ "oppdatert": "2026-12-09T16:45:22.228Z",
+ "antall": 1066,
  "saker": [
+  {
+   "id": 356710,
+   "publisert": "2026-12-09 17:30",
+   "publisert_iso": "2026-12-09T16:30:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Odermatt ga bort den røde startnummervesten til vennen Miggiano – Alessio operert i Zürich",
+   "ingress": "Marco Odermatt ga sin røde vest til vennen Alessio Miggiano, som gjennomgikk en vellykket operasjon i Zürich og ser frem mot en ny utfordring.",
+   "spik": "Marco Odermatt ga sin røde ledertrøye til lagkameraten Alessio Miggiano, som nettopp hadde gjennomgått en vellykket operasjon ved Hirslanden-klinikken i Zürich etter å ha brukket venstre kne under utforrennet i Beaver Creek. Den 24 år gamle zuricheren pådro seg skaden samme dag som Odermatt vant åpningsutforen på Birds of Prey og dermed befestet sin røde vest som leder i verdenscupen. Miggiano hadde forberedt seg til en sesong der han kjempet om plass på det sterke sveitsiske landslaget foran VM i Crans-Montana, men er nå ute for resten av vinteren.",
+   "utovere": [
+    "Alessio Miggiano",
+    "Marco Odermatt"
+   ],
+   "land": [
+    "ITA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/il-pettorale-rosso-di-odermatt-per-l-amico-miggiano-operazione-ok-a-zurigo-per-alessio-arriva-l-ora-di-una-nuova-sfida"
+  },
   {
    "id": 356390,
    "publisert": "2026-12-09 17:13",
