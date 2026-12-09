@@ -1,7 +1,27 @@
 {
- "oppdatert": "2026-12-09T09:45:14.050Z",
- "antall": 1048,
+ "oppdatert": "2026-12-09T10:00:21.688Z",
+ "antall": 1049,
  "saker": [
+  {
+   "id": 350739,
+   "publisert": "2026-12-09 10:45",
+   "publisert_iso": "2026-12-09T09:45:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Tysk storform i storslalåm – Grammel sikter mot toppen i Val d'Isère",
+   "ingress": "Tyskland viser imponerende fremgang i storslalåm med Grammel som toppkandidat, mens Strasser ønsker å innløse seg i slalåm.",
+   "spik": "Tyskland viser imponerende fremgang i storslalåm foran helgens renn i Val d'Isère, der den 28 år gamle Stefan Grammel utpeker seg som en toppkandidat etter å ha stått på pallen i Copper Mountain. Alle fem tyske storslalåmkjørere endte innenfor topp 22 i Beaver Creek, noe som understreker bredden i det tyske laget. I slalåm stiller veteranen Linus Strasser, som ønsker å heve nivået etter en skuffende start på sesongen, flankert av Himmelsbach og Palamaras – sistnevnte hentet sine aller første verdenscuppoeng sist helg.",
+   "utovere": [
+    "Anton Grammel",
+    "Linus Straßer"
+   ],
+   "land": [
+    "GER"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/news/germania-una-crescita-clamorosa-in-gigante-con-grammel-che-punta-al-top-anche-per-val-d-isere-e-strasser-vuole-riscattarsi-in-s"
+  },
   {
    "id": 350027,
    "publisert": "2026-12-09 09:30",
