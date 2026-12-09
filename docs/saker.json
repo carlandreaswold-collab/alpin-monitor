@@ -1,7 +1,75 @@
 {
- "oppdatert": "2026-12-08T16:45:09.718Z",
- "antall": 1044,
+ "oppdatert": "2026-12-09T09:14:26.276Z",
+ "antall": 1048,
  "saker": [
+  {
+   "id": 350027,
+   "publisert": "2026-12-09 09:30",
+   "publisert_iso": "2026-12-09T08:30:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Lara Colturi tar super-G og slalåm i rask rekkefølge før jul",
+   "ingress": "Lara Colturi forbereder seg på fire renn før jul, med super-G på «Pra di Tori» i Carezza etterfulgt av slalåm på «Aloch».",
+   "spik": "Lara Colturi er en av de mest spennende unge løperne i alpinsporten og forbereder seg nå på et krevende program med både super-G og slalåm i løpet av kort tid før jul. Den unge albanskfødte italieneren, som konkurrerer for Albania, har imponert med sin allsidighet og tekniske ferdigheter. Colturi er datter av tidligere World Cup-løper Daniela Ceccarelli, og mange ser henne som en fremtidig stjerne som kan utfordre i flere disipliner på øverste nivå.",
+   "utovere": [
+    "Lara Colturi"
+   ],
+   "land": [
+    "ALB"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/super-g-sulla-pra-di-tori-a-carezza-poi-subito-sulla-aloch-a-fare-slalom-lara-colturi-e-il-prossimo-poker-di-gare-pre-natalizie"
+  },
+  {
+   "id": 350028,
+   "publisert": "2026-12-09 08:45",
+   "publisert_iso": "2026-12-09T07:45:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Elena Curtoni åpner fartssesongen med startnummer 1 i Beaver Creek – Macuga er tilbake",
+   "ingress": "Elena Curtoni får startnummer 1 når fartssesongen åpner i Beaver Creek. Macuga er også aktuell etter comeback.",
+   "spik": "Elena Curtoni åpner fartssesongen med startnummer 1 i Beaver Creek, noe som gjenspeiler hennes status som en av de fremste fartsløperne på kvinnesiden. Den italienske utøveren har vunnet World Cup-renn i både utfor og super-G, og er en erfaren veteran som debuterte i World Cup for over et tiår siden. I tillegg er det ventet comeback fra Macuga, som gjør at det italienske laget stiller med en bredere tropp enn på lenge.",
+   "utovere": [
+    "Lauren Macuga"
+   ],
+   "land": [
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/elena-curtoni-con-l-1-per-aprire-la-stagione-della-velocita-tempo-di-prova-a-beaver-creek-torna-macuga"
+  },
+  {
+   "id": 350007,
+   "publisert": "2026-12-09 03:02",
+   "publisert_iso": "2026-12-09T02:02:42.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Jacqueline Wiles: Fra flystyrt til olympisk bronse",
+   "ingress": "Jacqueline Wiles har hatt en bemerkelsesverdig karriere, der hun gikk fra å overleve et flystyrt til å vinne olympisk bronse.",
+   "spik": "Jacqueline Wiles' karriere er en av de mest dramatiske i moderne alpinhistorie. Den amerikanske utøveren overlevde et alvorlig flystyrt i 2016 og kjempet seg tilbake til toppnivå – en prosess som tok flere år. Belønningen kom under OL i Beijing 2022, da hun tok bronse i utfor og beviste at hun hørte til verdens beste. Historien hennes er blitt et symbol på utholdenhet og vilje i alpinsporten.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/jacqueline-wiles-from-plane-crash-to-olympic-bronze/"
+  },
+  {
+   "id": 350008,
+   "publisert": "2026-12-08 22:56",
+   "publisert_iso": "2026-12-08T21:56:00.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Doug Lewis vant hjemme – Europa lærte ham å tape",
+   "ingress": "Doug Lewis opplevde sine største triumfer hjemme, men det var i Europa han lærte de tøffe leksjonene om nederlag.",
+   "spik": "Doug Lewis er en av de mest kjente amerikanske alpinistene fra 1980-tallet, best husket for sin seier i utfor på hjemmebane i Beaver Creek i 1985. Det var i Europa, på de krevende klassiske løypene som Streif i Kitzbühel og Lauberhorn i Wengen, at Lewis møtte sine tøffeste motstandere og lærte hva det krevde å hevde seg internasjonalt. Erfaringene fra Europa formet ham til en mer komplett utøver og ga ham et perspektiv han siden har delt som trener og kommentator.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/doug-lewis-won-at-home-europe-taught-him-how-to-lose/"
+  },
   {
    "id": 349707,
    "publisert": "2026-12-08 17:16",
