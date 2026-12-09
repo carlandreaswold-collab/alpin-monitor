@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-09T10:00:21.688Z",
- "antall": 1049,
+ "oppdatert": "2026-12-09T10:15:20.421Z",
+ "antall": 1050,
  "saker": [
+  {
+   "id": 350964,
+   "publisert": "2026-12-09 11:00",
+   "publisert_iso": "2026-12-09T10:00:30.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Østerrikske alpinister opplever bittert déjà vu",
+   "ingress": "De østerrikske alpinistene opplever et bittert déjà vu i konkurransen.",
+   "spik": "Østerrike er ute av håndball-EM etter et smertefullt tap mot vertsnasjonen Tsjekkia i siste gruppespill, til tross for at en seier ville sikret avansement til hovedrunden. Nederlaget er et bittert gjensyn med historien: nøyaktig det samme skjedde for to år siden under hjemme-EM, da østerrikerne også røk ut i siste gruppekamp mot alle odds. Paradoksalt nok hadde laget bare to dager tidligere slått Nederland 29:28 i det som ble omtalt som en sensasjon, noe som skapte store forventninger.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166037/"
+  },
   {
    "id": 350739,
    "publisert": "2026-12-09 10:45",
