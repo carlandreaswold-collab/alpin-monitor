@@ -1,7 +1,37 @@
 {
- "oppdatert": "2026-12-09T13:45:14.776Z",
- "antall": 1059,
+ "oppdatert": "2026-12-09T14:00:28.456Z",
+ "antall": 1061,
  "saker": [
+  {
+   "id": 354314,
+   "publisert": "2026-12-09 14:58",
+   "publisert_iso": "2026-12-09T13:58:25.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "ØSV offentliggjør troppen til fartssesongåpningen",
+   "ingress": "Det østerrikske skiforbundet (ØSV) har kunngjort hvilke utøvere som er tatt ut til åpningsrennene i fartsgreinene.",
+   "spik": "Det østerrikske skiforbundet har tatt ut troppen til åpningsrennene i fartsgreinene for damer i Beaver Creek, USA. Programmet på den legendariske «Birds of Prey»-løypa inneholder to utforrenn og en super-G fra fredag til søndag. Sjeftrener Johannes Zöchling har nominert ni løpere til utfor og elleve til super-G, blant dem erfarne profiler som Cornelia Hütter og Nina Ortlieb. Beaver Creek er et av alpinsportens mest tradisjonsrike fartsarenaer og har stått på World Cup-programmet i flere tiår.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166055/"
+  },
+  {
+   "id": 354316,
+   "publisert": "2026-12-09 14:49",
+   "publisert_iso": "2026-12-09T13:49:56.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Skistjernen Stary innleder sesongen med to seire",
+   "ingress": "Alpinstjernen Stary har fått en drømmestart på sesongen med to strake seire i åpningsrennene.",
+   "spik": "Den 19 år gamle østerrikske para-alpinisten Elina Stary fra Kärnten innledet paraski-verdenscupsesongen med to strake seire i super-G for synshemmede i Steinach am Brenner. Stary kjørte i tandem med guiden Stefan Winter, og de to er nå inne i sin andre sesong sammen etter å ha arbeidet målrettet med super-G i treningsperioden. Stary selv beskriver det som «to solide kjøringer» og er fornøyd med oppkjøringen, særlig ettersom løypene var nye for duoen. Et eventuelt tredje renn kan bli arrangert torsdag avhengig av snøforholdene.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166053/"
+  },
   {
    "id": 353883,
    "publisert": "2026-12-09 14:30",
