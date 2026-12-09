@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-09T10:45:20.766Z",
- "antall": 1051,
+ "oppdatert": "2026-12-09T11:00:31.441Z",
+ "antall": 1053,
  "saker": [
+  {
+   "id": 351849,
+   "publisert": "2026-12-09 11:56",
+   "publisert_iso": "2026-12-09T10:56:11.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "EC: Fryktløse Fabienne Wenger raser til sin første seier",
+   "ingress": "Fabienne Wenger viste stor mot og sikret seg sin aller første seier i Europacupen med en imponerende prestasjon.",
+   "spik": "Den 20 år gamle sveitsiske fartsspesialisten Fabienne Wenger fra Diemtigtal i Berner Oberland tok sin første seier i Europacupen da hun vant den andre utforrennet i St. Moritz onsdag. Bare et døgn tidligere hadde hun satt sin Europacup-rekord med en andreplass i det første rennet på samme Corviglia-løype. Wenger vant i vanskelige og skiftende siktforhold, foran lagvenninne Laura Huber og tyske Isabella Schmelmer.",
+   "utovere": [
+    "Fabienne Wenger"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/unerschrockene-fabienne-wenger/"
+  },
   {
    "id": 351758,
    "publisert": "2026-12-09 11:30",
@@ -20,6 +39,21 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/tina-maze-nagrajena-za-izjemno-sportno-kariero/802736"
+  },
+  {
+   "id": 351833,
+   "publisert": "2026-12-09 11:25",
+   "publisert_iso": "2026-12-09T10:25:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Økt sikkerhet på ski: Komperdells nye Cross Flex-teknologi i ryggbeskyttere",
+   "ingress": "Komperdell lanserer ryggbeskyttere med ny Cross Flex-teknologi, som skal gi alpinister bedre sikkerhet på skiløypene.",
+   "spik": "Østerrikske Komperdell, kjent som en av verdens ledende produsenter av skistaver, lanserer nå ryggbeskyttere med ny Cross Flex-teknologi for sesongen 2026/27. Bakgrunnen er urovekkende statistikk: hele 24,4 prosent av alle skader i vinteridrett rammer ryggen og ryggraden, men ryggbeskyttere brukes likevel sjelden av vanlige skiløpere. Teknologien skal gi fleksibel og effektiv ryggbeskyttelse for utøvere på alle nivåer, fra nybegynnere til erfarne alpinister.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/materiali/accessori/news/maggiore-sicurezza-sulle-piste-ecco-i-paraschiena-con-la-nuova-tecnologia-cross-flex-di-komperdell"
   },
   {
    "id": 350964,
