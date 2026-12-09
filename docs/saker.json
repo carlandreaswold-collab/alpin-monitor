@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-09T10:30:12.763Z",
- "antall": 1050,
+ "oppdatert": "2026-12-09T10:45:20.766Z",
+ "antall": 1051,
  "saker": [
+  {
+   "id": 351758,
+   "publisert": "2026-12-09 11:30",
+   "publisert_iso": "2026-12-09T10:30:00.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Tina Maze hedret for enestående idrettskarriere",
+   "ingress": "Den slovenske alpinstjernen Tina Maze har mottatt en pris for sin fremragende idrettskarriere.",
+   "spik": "Den tidligere slovenske alpinstjernen Tina Maze er hedret med en pris for sin enestående idrettskarriere. Maze er en av de mest dekorerte alpinistene gjennom tidene og hadde sitt store gjennombrudd internasjonalt på 2000-tallet. I OL i Sotsji 2014 tok hun to gullmedaljer, i utfor og storslalåm, og sesongen 2012–13 satte hun verdensrekord med 2414 verdenscuppoeng på én sesong — et rekordtall ingen har slått. Maze avsluttet karrieren i 2017 etter en imponerende rekke av VM- og verdenscupmeritter.",
+   "utovere": [
+    "Tina Maze"
+   ],
+   "land": [
+    "SLO"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/tina-maze-nagrajena-za-izjemno-sportno-kariero/802736"
+  },
   {
    "id": 350964,
    "publisert": "2026-12-09 11:00",
