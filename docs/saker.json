@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-09T14:15:15.196Z",
- "antall": 1061,
+ "oppdatert": "2026-12-09T14:30:21.755Z",
+ "antall": 1062,
  "saker": [
+  {
+   "id": 354635,
+   "publisert": "2026-12-09 15:15",
+   "publisert_iso": "2026-12-09T14:15:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Pizio dominerte storslalåm i Far East Cup – Hurt tok dobbel i Nor-Am-utfor",
+   "ingress": "Pizio viste total dominans i storslalåmåpningen i Far East Cup, mens AJ Hurt sikret seg en imponerende dobbeltseier i utforrennet på Nor-Am-sirkusen i Copper.",
+   "spik": "Alessandro Pizio fra 2001-årgangen dominerte storslalåmåpningen i Far East Cup på de kinesiske snøene i Wanlong, og viste at han er i god form etter en start i Europa-cupen med plasseringer som 14., 20. og 22. plass. Den italienske bergamaskeren har tidligere slitt med skader, men ser nå ut til å ha funnet tilbake til toppnivå. I Nor-Am Cup i Colorado tok allroundkjøreren AJ Hurt en imponerende dobbeltseier i utfor på Copper Mountain, foran Nina O'Brien og Ava Sunshine – sistnevnte tilbake i konkurranseform etter et opphold.",
+   "utovere": [
+    "AJ Hurt",
+    "Alessandro Pizio"
+   ],
+   "land": [
+    "ITA",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/news/dominio-totale-di-pizio-nei-giganti-dell-opening-di-far-east-cup-aj-hurt-piazza-la-doppietta-nelle-discese-nor-am-a-copper"
+  },
   {
    "id": 354314,
    "publisert": "2026-12-09 14:58",
