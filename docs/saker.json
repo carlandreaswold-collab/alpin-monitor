@@ -1,7 +1,43 @@
 {
- "oppdatert": "2026-12-09T19:15:07.550Z",
- "antall": 1068,
+ "oppdatert": "2026-12-09T19:30:27.776Z",
+ "antall": 1070,
  "saker": [
+  {
+   "id": 359059,
+   "publisert": "2026-12-09 20:25",
+   "publisert_iso": "2026-12-09T19:25:32.000Z",
+   "kilde": "Expressen",
+   "kilde_land": "SWE",
+   "tittel": "Markus Pihlströms kritikk mot forbundet",
+   "ingress": "Den svenske alpinisten Markus Pihlström retter skarp kritikk mot sitt eget skiforbund.",
+   "spik": "Artikkelteksten handler ikke om alpinutøveren Markus Pihlström, men om travtreneren med samme navn, som kritiserer Svensk Travsport for manglende kommunikasjon rundt vaksinasjonsdokumentasjon. Det finnes ingen kjent svensk alpinist med dette navnet i verdenstoppen. Notatet kan derfor ikke skrives med alpinfaglig kontekst, og saken bør verifiseres før den brukes i NRK Sports alpindekning.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.expressen.se/sport/trav/markus-pihlstroms-kritik-mot-forbundet/"
+  },
+  {
+   "id": 358965,
+   "publisert": "2026-12-09 20:15",
+   "publisert_iso": "2026-12-09T19:15:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Johnson og Huetter leder etter lite avklarende trening på Birds of Prey – Curtoni beste italiener (8.)",
+   "ingress": "Treningen på Birds of Prey-traseen ga lite avklarende resultater, med Johnson og Huetter øverst. Curtoni var beste italienske utøver på åttendeplass.",
+   "spik": "I den første offisielle treningskjøringen foran utforrennet på Birds of Prey i Beaver Creek toppet olympisk og verdensmester Breezy Johnson listen foran østerrikske Cornelia Huetter, som vant rennet der i 2024. Kjøringen ble forkortet grunnet vind, med start på super-G-nivå, noe som gjør resultatene lite representative. Norske Kajsa Lie var sterk på tredjeplass, mens italienske Elena Curtoni var beste hjemlig løper på åttende. Sofia Goggia og Nicol Pirovano lå henholdsvis 1,14 og 1,34 sekunder bak.",
+   "utovere": [
+    "Breezy Johnson",
+    "Elena Curtoni"
+   ],
+   "land": [
+    "ITA",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/prova-poco-indicativa-sulla-birds-of-prey-per-alcune-big-johnson-e-huetter-sono-davanti-curtoni-miglior-azzurra-8"
+  },
   {
    "id": 358139,
    "publisert": "2026-12-09 19:00",
