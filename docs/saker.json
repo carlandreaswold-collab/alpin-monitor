@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-09T14:45:12.393Z",
- "antall": 1062,
+ "oppdatert": "2026-12-09T15:00:23.809Z",
+ "antall": 1063,
  "saker": [
+  {
+   "id": 355013,
+   "publisert": "2026-12-09 15:50",
+   "publisert_iso": "2026-12-09T14:50:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Østerrikske alpinister klare for «Birds of Prey» – fra Huetters siste til Scheibs super-G-debut",
+   "ingress": "De østerrikske utøverne gjør seg klare til «Birds of Prey»-rennet, der Huetter stiller til start for siste gang og Scheib dukker opp i super-G. Sverige sikter mot Val d'Isère.",
+   "spik": "De østerrikske alpinistene er klare for fartsdisiplinene på «Birds of Prey»-løypen i Beaver Creek, der Cornelia Hütter stiller til start i det som beskrives som hennes siste konkurranse, mens Nina Scheib gjør super-G-debut på verdenscupnivå. Østerrike stiller med ni utøvere i utfor og elleve i søndagens super-G, kun Julia Egger mangler etter at hun rev over korsbåndet i januar. Beaver Creek er en av de mest prestisjefylte fartsstasjonene på verdenscupkalenderen, og «Birds of Prey»-løypen er kjent for sine teknisk krevende passasjer og høye fart.",
+   "utovere": [
+    "Julia Scheib"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/le-austriache-per-la-birds-of-prey-dall-ultima-di-huetter-all-apparizione-in-super-g-di-scheib-la-svezia-verso-val-d-isere"
+  },
   {
    "id": 354635,
    "publisert": "2026-12-09 15:15",
