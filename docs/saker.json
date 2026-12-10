@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-10T15:00:19.317Z",
+ "oppdatert": "2026-12-10T15:15:17.347Z",
  "antall": 1089,
  "saker": [
+  {
+   "id": 371480,
+   "publisert": "2026-12-10 16:12",
+   "publisert_iso": "2026-12-10T15:12:45.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Gandler og Zdouc spurter seg inn i topp ti",
+   "ingress": "Gandler og Zdouc leverte sterke prestasjoner og sikret seg plasseringer blant de ti beste i alpint.",
+   "spik": "Anna Gandler og Dunja Zdouc sikret Østerrikes første topp ti-plasseringer i individuelle renn denne verdenscupsesongen, da de endte på henholdsvis åttende og niende plass i sprinten over 7,5 km i Le Grand Bornand. Gandler hadde ett bom på skytebanen, men kompenserte med god fart i løypa og slo Zdouc med 0,3 sekunder. For Gandler var det første topp ti-resultat i et enkeltstart siden Ruhpolding i januar 2025, mens Zdouc fikk sin beste individuelle plassering noensinne i verdenscupen.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166109/"
+  },
   {
    "id": 371238,
    "publisert": "2026-12-10 15:50",
@@ -169,21 +184,6 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.skinews.ch/news/2026/knieverletzung-martina-peterlini/"
-  },
-  {
-   "id": 366293,
-   "publisert": "2026-12-10 09:42",
-   "publisert_iso": "2026-12-10T08:42:05.000Z",
-   "kilde": "SVT Sport",
-   "kilde_land": "SWE",
-   "tittel": "Alvar Myhlback om forholdet: «Det var litt komplisert»",
-   "ingress": "Den svenske alpinisten Alvar Myhlback åpner opp om et forhold han beskriver som litt komplisert.",
-   "spik": "Den svenske langrennsløperen Alvar Myhlback bekrefter i SVT-serien «Utan filter» at forholdet til lagkompis Anja Stolpe startet som «litt komplisert» — de var på samme lag før de ble et par. Myhlback er en av Sveriges største langrennstalenter og representerer laget Lager 157, akkurat som Stolpe, som også satser på langdistanse. Paret bekreftet forholdet under OL i februar 2026 og har siden flyttet sammen i Bjursås i Dalarna.",
-   "utovere": [],
-   "land": [],
-   "kategori": "",
-   "flere_kilder": [],
-   "url": "https://www.svt.se/sport/langdskidor/alvar-myhlback-om-relationen-det-var-lite-komplicerat"
   },
   {
    "id": 366034,
