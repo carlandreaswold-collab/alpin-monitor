@@ -1,7 +1,37 @@
 {
- "oppdatert": "2026-12-10T15:45:14.902Z",
- "antall": 1089,
+ "oppdatert": "2026-12-10T16:00:25.423Z",
+ "antall": 1091,
  "saker": [
+  {
+   "id": 372058,
+   "publisert": "2026-12-10 16:51",
+   "publisert_iso": "2026-12-10T15:51:24.000Z",
+   "kilde": "SVT Sport",
+   "kilde_land": "SWE",
+   "tittel": "Omdiskutert regel kan forsvinne: «Begynt å like den»",
+   "ingress": "En omstridt regel i alpint kan bli avviklet. En sentral aktør sier at han har begynt å like regelen.",
+   "spik": "Artikkelteksten handler ikke om alpint, men om håndball — nærmere bestemt en omdiskutert regel innført i 2016 som nå kan bli avviklet av Det internasjonale håndballforbundet (IHF). Saken har ingen relevans for alpin skiing. Det er derfor ikke mulig å skrive et alpinfaglig bakgrunnsnotat basert på dette materialet.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.svt.se/sport/handboll/omdiskuterade-regeln-kan-forsvinna-borjat-gilla-den"
+  },
+  {
+   "id": 371985,
+   "publisert": "2026-12-10 16:50",
+   "publisert_iso": "2026-12-10T15:50:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "14 italienske utøvere klare til PGS hjemme i Carezza",
+   "ingress": "Fjorten italienske alpinister er klare for parallellstorslalåm i Carezza. Dalmasso sier: «Jeg vil bare kose meg gjennom hele sesongen».",
+   "spik": "Fjorten italienske utøvere er klare for parallellstorslalåm i Carezza, en av de mest tradisjonsrike snowboard-rennene i verdenslandslaget til Cesare Pisoni. Blant de uttatte er erfarne profiler som Roland Fischnaller og Edwin Coratti, men også unge Lucia Dalmasso, som med sitt avslappede innstilling — «jeg vil bare kose meg gjennom hele sesongen» — illustrerer en ny generasjon italianere på vei opp. Carezza-rennet på Pra di Tori-løypen er en av sesongenes høydepunkter for det italienske snowboardlandslaget, og Italia har tradisjonelt vært en stormakt i parallell-disiplinene.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/snowboard/news/a-carezza-i-14-azzurri-pronti-per-i-pgs-di-casa-dalmasso-voglio-solo-divertirmi-per-tutta-la-stagione"
+  },
   {
    "id": 371480,
    "publisert": "2026-12-10 16:12",
