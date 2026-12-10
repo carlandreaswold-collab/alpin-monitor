@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-10T10:15:08.206Z",
- "antall": 1082,
+ "oppdatert": "2026-12-10T10:30:17.935Z",
+ "antall": 1083,
  "saker": [
+  {
+   "id": 367530,
+   "publisert": "2026-12-10 11:25",
+   "publisert_iso": "2026-12-10T10:25:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Ghisalberti med sterk 7.-plass i super-G i St. Moritz – sveitsiske Alina Willi til topps",
+   "ingress": "Ilaria Ghisalberti leverte en solid 7.-plass i super-G i St. Moritz. Den 20 år gamle sveitseren Alina Willi tok seieren.",
+   "spik": "Ilaria Ghisalberti tok en sterk 7.-plass i super-G på Corviglia-løypa i St. Moritz, og var dermed klart best av de italienske utøverne i rennet. Seieren gikk til 20 år gamle sveitsiske Alina Willi, som tok sin første pallplass og seier i Europacupen – 47 hundredeler foran finske Erika Pykalainen. Rennets bane er den samme som skal arrangere verdenscup neste uke. Dagen før hadde Willis landskvinne Fabienne Wenger vunnet en av de to utforrennene i St. Moritz.",
+   "utovere": [
+    "Alina Willi",
+    "Ilaria Ghisalberti"
+   ],
+   "land": [
+    "ITA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/buon-7-posto-per-ilaria-ghisalberti-nel-super-g-di-st-moritz-ancora-una-ventenne-svizzera-in-trionfo-e-alina-willi"
+  },
   {
    "id": 367156,
    "publisert": "2026-12-10 10:50",
