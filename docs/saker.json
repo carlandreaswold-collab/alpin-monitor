@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-10T02:30:05.847Z",
- "antall": 1075,
+ "oppdatert": "2026-12-10T07:03:44.429Z",
+ "antall": 1076,
  "saker": [
+  {
+   "id": 364868,
+   "publisert": "2026-12-10 07:34",
+   "publisert_iso": "2026-12-10T06:34:51.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "ØSV-laget gleder seg til sesongstart",
+   "ingress": "Det østerrikske alpinlandslaget ser frem mot åpningen av sesongen med stor spenning og forventning.",
+   "spik": "Det østerrikske skicross-laget innleder sesongen i Val Thorens denne uken, og stemningen i troppen er optimistisk. Stedet har historisk sett vært heldig for Østerrike – siden 2020 har de hentet fem seire der, med Katrin Ofner, Johannes Rohrweck, Tristan Takats og Adam Kappacher blant vinnerne. Rohrweck og Takats er imidlertid ute med skader og starter sesongen senere, mens Johannes Aujesky måtte melde forfall i siste liten på grunn av rygproblemmer. Ofner og Sonja Gigler representerer kvinnelaget, og Gigler melder om framgang både fysisk og mentalt siden fjorårsåpningen.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3165973/"
+  },
   {
    "id": 359921,
    "publisert": "2026-12-09 21:37",
