@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-10T12:30:26.062Z",
- "antall": 1086,
+ "oppdatert": "2026-12-10T12:45:23.039Z",
+ "antall": 1087,
  "saker": [
+  {
+   "id": 369262,
+   "publisert": "2026-12-10 13:38",
+   "publisert_iso": "2026-12-10T12:38:26.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Østerriksk lag uten poeng i verdenscupåpningen",
+   "ingress": "Det østerrikske alpinlandslaget gikk tomhendt fra verdenscupåpningen og hentet ingen poeng i konkurransen.",
+   "spik": "Det østerrikske skicross-laget forlot verdenscupåpningen i Val Thorens uten et eneste poeng. Katrin Ofner og Moritz Opetnik var lagets beste, men røk ut i semifinalen etter å ha blitt nummer tre i hvert sitt heat. Sonja Gigler og Stefan Kappacher var ute allerede etter kvartfinalen. Østerrike er tradisjonelt en alpinnasjon, men skicross er en disiplin der de ikke har hevdet seg i verdenstoppen på samme måte som i de klassiske alpingrenene.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166101/"
+  },
   {
    "id": 369035,
    "publisert": "2026-12-10 13:18",
