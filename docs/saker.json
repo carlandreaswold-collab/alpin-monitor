@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-10T08:45:22.082Z",
- "antall": 1080,
+ "oppdatert": "2026-12-10T09:00:25.390Z",
+ "antall": 1081,
  "saker": [
+  {
+   "id": 366424,
+   "publisert": "2026-12-10 09:59",
+   "publisert_iso": "2026-12-10T08:59:39.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Kneskade setter stopper for Martina Peterlinis VM-sesong",
+   "ingress": "Martina Peterlini har pådratt seg en kneskade som avslutter hennes VM-vinter før den er skikkelig i gang.",
+   "spik": "Den 29 år gamle italienske slalomkjøreren Martina Peterlini er ferdig for sesongen etter å ha pådratt seg en kneskade. Vinteren hadde allerede startet svakt for henne – en 24.-plass i Levi og to nullresultater i Gurgl og Killington – og hun får dermed ikke muligheten til å rette opp fasiten. Peterlini har tidligere vist kapasitet i verdenstoppen og vunnet verdenscuprenn i slalom, noe som gjør skaden ekstra bitter med VM i sikte.",
+   "utovere": [
+    "Martina Peterlini"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/knieverletzung-martina-peterlini/"
+  },
   {
    "id": 366293,
    "publisert": "2026-12-10 09:42",
