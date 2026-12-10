@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-10T18:00:19.164Z",
- "antall": 1096,
+ "oppdatert": "2026-12-10T18:15:22.437Z",
+ "antall": 1097,
  "saker": [
+  {
+   "id": 373655,
+   "publisert": "2026-12-10 19:14",
+   "publisert_iso": "2026-12-10T18:14:48.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Slik har Vail og Beaver Creek formet verdenscupen i alpint",
+   "ingress": "De amerikanske alpinbakkene Vail og Beaver Creek har spilt en sentral rolle i utviklingen av verdenscuprennet i alpint.",
+   "spik": "Vail og Beaver Creek har vært vertskap for 133 verdenscuprenn over 39 sesonger – mer enn noe annet sted i Nord-Amerika. Historien startet allerede i 1967, da den aller første verdenscupsesongen tok Jean-Claude Killy og amerikaneren Jimmie Heuga til Vail, der Killy vant storslalåmen og Heuga tok andreplassen. De to Colorado-destinasjonene har også arrangert tre alpinske VM, og Birds of Prey-utforkjøringen i Beaver Creek regnes som en av de mest krevende og prestisjefylte på hele verdenscupkalenderen.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/beaver-creek-vail-world-cup-ski-racing-legacy/"
+  },
   {
    "id": 373113,
    "publisert": "2026-12-10 18:25",
