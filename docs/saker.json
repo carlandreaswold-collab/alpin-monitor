@@ -1,7 +1,27 @@
 {
- "oppdatert": "2026-12-10T10:45:14.419Z",
- "antall": 1083,
+ "oppdatert": "2026-12-10T11:00:26.252Z",
+ "antall": 1084,
  "saker": [
+  {
+   "id": 367919,
+   "publisert": "2026-12-10 11:51",
+   "publisert_iso": "2026-12-10T10:51:03.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Alina Willi feirer sin første seier i European Cup",
+   "ingress": "Alina Willi har sikret seg sin aller første seier i European Cup og kan juble over en historisk prestasjon.",
+   "spik": "Alina Willi fra St. Gallen vant sin første European Cup-renn da hun tok seieren i super-G på Corviglia-pisten i St. Moritz. Det var det tredje speed-rennet i EC-serien på stedet, og sveitserne dominerte med to seirer: Fabienne Wenger vant utforkjøringen dagen før, mens Willi altså tok super-G-en foran Erika Pykäläinen fra Finland og franske Emy Charbonnier. European Cup er andreklassen i alpint under verdenscupen, og fungerer som et viktig springbrett for unge utøvere på vei mot det øverste nivået.",
+   "utovere": [
+    "Alina Willi",
+    "Fabienne Wenger"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/alina-premieren-freuen/"
+  },
   {
    "id": 367530,
    "publisert": "2026-12-10 11:25",
