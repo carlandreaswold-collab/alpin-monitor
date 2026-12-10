@@ -1,7 +1,34 @@
 {
- "oppdatert": "2026-12-10T19:00:21.884Z",
- "antall": 1098,
+ "oppdatert": "2026-12-10T19:15:23.126Z",
+ "antall": 1099,
  "saker": [
+  {
+   "id": 374423,
+   "publisert": "2026-12-10 20:05",
+   "publisert_iso": "2026-12-10T19:05:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Huetter er en garantist på Birds of Prey, Ledecka og Aicher imponerer",
+   "ingress": "Huetter viste seg igjen som en sikker kraft på Birds of Prey-løypen. Bassino og Pirovano gjorde det bra på den mest tekniske delen, mens Goggia også markerte seg.",
+   "spik": "Cornelia Huetter gikk raskest i det andre og siste treningsrennet i utfor på Birds of Prey-løypen i Beaver Creek, og bekreftet at hun trives godt på dette sporet – hun vant her i 2024, som er hennes eneste seier på denne banen. Østerrikeren hadde Mollin, Haaser og Fest bak seg på resultatlisten. Av de italienske profilene imponerte Bassino og Pirovano på den tekniske delen av løypen, mens Goggia slet noe i den nedre halvdelen. Treningsrennene antyder et åpent utforrenn for kvinnene i Beaver Creek.",
+   "utovere": [
+    "Cornelia Hütter",
+    "Emma Aicher",
+    "Ester Ledecka",
+    "Laura Pirovano",
+    "Marta Bassino",
+    "Sofia Goggia"
+   ],
+   "land": [
+    "AUT",
+    "CZE",
+    "GER",
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/huetter-e-una-garanzia-sulla-birds-of-prey-ledecka-e-aicher-ci-sono-bassino-e-pirovano-ok-sul-tratto-piu-tecnico-poi-goggia"
+  },
   {
    "id": 374252,
    "publisert": "2026-12-10 19:49",
