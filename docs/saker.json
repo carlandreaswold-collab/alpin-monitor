@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-10T12:00:13.753Z",
- "antall": 1084,
+ "oppdatert": "2026-12-10T12:15:22.039Z",
+ "antall": 1085,
  "saker": [
+  {
+   "id": 368833,
+   "publisert": "2026-12-10 13:00",
+   "publisert_iso": "2026-12-10T12:00:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Kun Sandro Manser foran Perathoner i Santa Caterina – storløp av Max og Molteni nær pallen",
+   "ingress": "I utforrennet i Santa Caterina var det kun Sandro Manser som klarte å slå Perathoner. Max imponerte med en andreplass, mens Molteni var nære pallplass.",
+   "spik": "I den første utforrennet i Europacupen i Santa Caterina Valfurva vant sveitseren Sandro Manser, men italienske Perathoner var bare ni hundredeler bak og tok en sterk annenplass på hjemmebane. Rennet ble avkortet og startet en time forsinket på grunn av kraftig vind, noe som påvirket forholdene på den berømte Deborah Compagnoni-løypa. Max endte på fjerdeplass, slått av Ploier med startnummer 41, mens Molteni var nær pallen og Lamp tok sin første topp ti-plassering i Europacupen.",
+   "utovere": [
+    "Sandro Manser",
+    "Simon Perathoner"
+   ],
+   "land": [
+    "ITA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/c-e-solo-sandro-manser-davanti-a-perathoner-a-s-caterina-gran-discesa-da-2-posto-di-max-e-molteni-sfiora-il-podio"
+  },
   {
    "id": 367919,
    "publisert": "2026-12-10 11:51",
