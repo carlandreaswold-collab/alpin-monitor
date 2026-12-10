@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-10T19:30:20.773Z",
- "antall": 1100,
+ "oppdatert": "2026-12-10T19:45:21.155Z",
+ "antall": 1101,
  "saker": [
+  {
+   "id": 374855,
+   "publisert": "2026-12-10 20:30",
+   "publisert_iso": "2026-12-10T19:30:04.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Hütter satte beste tid i andre trening",
+   "ingress": "Hütter imponerte i det andre treningsløpet og noterte seg for den raskeste tiden.",
+   "spik": "Østerrikske Cornelia Hütter satte beste tid i det avsluttende treningsløpet i Beaver Creek torsdag, med tiden 1:32,56 – og posisjonerer seg dermed som en klar favoritt til fredagens utfor. 34-åringen fra Steiermark måtte se seg slått av amerikanske Breezy Johnson i det første treningsløpet onsdag, men svarte med en imponerende kjøring dagen etter. Østerrike sto sterkt samlet: Ricarda Haaser tok tredjeplass og Nadine Fest fjerdeplass, mens Nina Ortlieb og Ariane Rädler også var blant topp ti.",
+   "utovere": [
+    "Cornelia Hütter"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166118/"
+  },
   {
    "id": 374626,
    "publisert": "2026-12-10 20:20",
