@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-10T12:15:22.039Z",
- "antall": 1085,
+ "oppdatert": "2026-12-10T12:30:26.062Z",
+ "antall": 1086,
  "saker": [
+  {
+   "id": 369035,
+   "publisert": "2026-12-10 13:18",
+   "publisert_iso": "2026-12-10T12:18:12.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Sandro Manser tok sin tredje europacupseier",
+   "ingress": "Sandro Manser sikret seg sin tredje seier i europacupen og befester dermed sin sterke posisjon i alpinsporten.",
+   "spik": "Sveitsiske Sandro Manser vant europacupavfarten i Santa Caterina og tok dermed sin tredje europacupseier i karrieren. 21-åringen fra Schwyz var ni hundredeler raskere enn italienske Max Perathoner, mens østerrikske Andreas Ploier tok tredjeplassen. Seieren kom kort tid etter at Manser hentet sine første verdenscuppoeng i USA, noe som understreker at han er i god utvikling. Rennet ble kjørt fra reservestart på grunn av vind, ikke fra topppen som utøvere og trenere hadde sett frem til.",
+   "utovere": [
+    "Sandro Manser"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/dritter-europacup-erfolg/"
+  },
   {
    "id": 368833,
    "publisert": "2026-12-10 13:00",
