@@ -1,7 +1,27 @@
 {
- "oppdatert": "2026-12-10T08:05:12.929Z",
- "antall": 1077,
+ "oppdatert": "2026-12-10T08:15:23.530Z",
+ "antall": 1078,
  "saker": [
+  {
+   "id": 365864,
+   "publisert": "2026-12-10 09:12",
+   "publisert_iso": "2026-12-10T08:12:44.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "NorAm-Cup: AJ Hurt herjet i utfor og et comeback",
+   "ingress": "AJ Hurt utmerket seg som beste utforkjører i NorAm-cupen, og en utøver gjorde comeback.",
+   "spik": "AJ Hurt vant begge sprint-utforrennene for kvinner da NorAm-cupen 2026/27 åpnet i Copper Mountain. Det er overraskende fordi Hurt tidligere ikke har utmerket seg som speedspesialist — hun er best kjent som tekniker. NorAm-cupen er det nordamerikanske svaret på Europacupen og fungerer som en viktig rekrutteringsarena for Verdenscupen. Jeffrey Read og Aksel Lindenmeyr vant herrenes sprint-utforrenn, og det ble også markert et comeback under åpningshelgen.",
+   "utovere": [
+    "AJ Hurt",
+    "Aksel Lindenmeyr"
+   ],
+   "land": [
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/erfolgreiche-abfahrerin-comeback/"
+  },
   {
    "id": 365164,
    "publisert": "2026-12-10 08:20",
