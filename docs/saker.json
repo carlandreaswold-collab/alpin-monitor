@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-10T16:30:30.497Z",
- "antall": 1092,
+ "oppdatert": "2026-12-10T16:45:25.260Z",
+ "antall": 1093,
  "saker": [
+  {
+   "id": 372697,
+   "publisert": "2026-12-10 17:33",
+   "publisert_iso": "2026-12-10T16:33:49.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "«Lex Hirscher»: Hvor rettferdig er wildcard-ordningen for ski-stjernen?",
+   "ingress": "Debatten om Marcel Hirschers wildcard-plass fortsetter. Hvor rettferdig er det at ski-stjernen får en slik spesialbehandling?",
+   "spik": "Marcel Hirscher gjør sitt andre comeback i alpint og skal kjøre storslalåm i Val d'Isère med startnummer 31 takket være en wildcard-ordning som ga ham et gunstig startnummer. Regelen ble innført av FIS i 2024 – akkurat da Hirscher gjorde sitt første comeback – og har blitt kalt «Lex Hirscher» av kritikere. Den åttedoblede verdenscupmesteren, nå 37 år og under nederlandsk flagg, har vunnet alt det er mulig å vinne i alpint, men ikke alle er begeistret for at han får spesialbehandling. Tyske Linus Straßer og trener Christian Schwaiger var blant dem som reagerte negativt på ordningen allerede da den ble innført.",
+   "utovere": [
+    "Marcel Hirscher"
+   ],
+   "land": [
+    "NED"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/wie-fair-ist-der-rote-teppich-fuer-ski-star-hirscher,ski-alpin-264.html"
+  },
   {
    "id": 372361,
    "publisert": "2026-12-10 17:25",
