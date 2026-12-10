@@ -1,7 +1,30 @@
 {
- "oppdatert": "2026-12-10T19:15:23.126Z",
- "antall": 1099,
+ "oppdatert": "2026-12-10T19:30:20.773Z",
+ "antall": 1100,
  "saker": [
+  {
+   "id": 374626,
+   "publisert": "2026-12-10 20:20",
+   "publisert_iso": "2026-12-10T19:20:19.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Østerrikske utøvere imponerte i treningen i Beaver Creek",
+   "ingress": "Østerrikske alpinister sørget for musikken i treningen i Beaver Creek og imponerte med sterke prestasjoner.",
+   "spik": "Cornelia Hütter satte raskeste tid i det andre treningen foran utforrennet i Beaver Creek, med fire østerrikske utøvere blant de ti beste. Hütter, som har vært en av Østerrikes mest pålitelige utøvere i fart de siste årene, viste igjen at hun trives på nordamerikansk is. Østerrike har en sterk tradisjon i utfor på damesiden, og denne treningen antyder at de kan bli en dominerende kraft når løpet kjøres.",
+   "utovere": [
+    "Cornelia Hütter",
+    "Emma Aicher",
+    "Ester Ledecka"
+   ],
+   "land": [
+    "AUT",
+    "CZE",
+    "GER"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/oesterreicherinnen-sorgen-training/"
+  },
   {
    "id": 374423,
    "publisert": "2026-12-10 20:05",
