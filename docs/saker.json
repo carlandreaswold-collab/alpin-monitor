@@ -1,7 +1,27 @@
 {
- "oppdatert": "2026-12-10T19:45:21.155Z",
- "antall": 1101,
+ "oppdatert": "2026-12-10T20:00:24.339Z",
+ "antall": 1102,
  "saker": [
+  {
+   "id": 374984,
+   "publisert": "2026-12-10 20:45",
+   "publisert_iso": "2026-12-10T19:45:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Pirovano klar for renn: – Må justere et par passasjer",
+   "ingress": "«Bax» føler seg i storslag og full av selvtillit, mens Pirovano innrømmer at hun må finjustere noen partier av løypa før rennet.",
+   "spik": "Laura Pirovano innrømmer at hun må finjustere et par passasjer i løypa på Birds of Prey i Beaver Creek før fredagens utfor, mens Marta Bassino fremstår som den mest overbevisende av de italienske fartskjørerne etter den andre treningsomgangen. Bassino var beste italiener på ellevteplass, 93 hundredeler bak Cornelia Huetter, og viste god fart gjennom store deler av løypa. Ti italienske utøvere er påmeldt utforen, mens Sara Allemand ventes å stå over og heller sikte mot super-G søndag.",
+   "utovere": [
+    "Laura Pirovano",
+    "Marta Bassino"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/a-tutta-bax-mi-sento-molto-bene-e-in-fiducia-pirovano-alla-vigilia-della-gara-devo-sistemare-un-paio-di-passaggi"
+  },
   {
    "id": 374855,
    "publisert": "2026-12-10 20:30",
