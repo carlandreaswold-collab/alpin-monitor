@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-10T18:45:07.571Z",
- "antall": 1097,
+ "oppdatert": "2026-12-10T19:00:21.884Z",
+ "antall": 1098,
  "saker": [
+  {
+   "id": 374252,
+   "publisert": "2026-12-10 19:49",
+   "publisert_iso": "2026-12-10T18:49:52.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Kneskade setter stopper for Nicole Eibls sesong",
+   "ingress": "Nicole Eibl har pådratt seg en kneskade som gjør at sesongen er over for henne.",
+   "spik": "Den 23 år gamle østerrikske alpinisten Nicole Eibl er ferdig for sesongen etter å ha pådratt seg en alvorlig kneskade under Europa Cup-utforkjøringen i St. Moritz tirsdag. Eibl falt ikke, men klagde over smerter etter at hun forlot løypen, og medisinske undersøkelser bekreftet etterpå det mange fryktet: et korsbåndbrudd. Eibl tilhører det østerrikske B-landslaget og er en av flere østerrikske alpinister som har vært rammet av skadeproblemer denne sesongen.",
+   "utovere": [
+    "Nicole Eibl"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/knieverletzung-beendet-saison-vorzeitig/"
+  },
   {
    "id": 373655,
    "publisert": "2026-12-10 19:14",
