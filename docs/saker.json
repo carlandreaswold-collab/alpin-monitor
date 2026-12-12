@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-12T19:00:10.713Z",
- "antall": 1141,
+ "oppdatert": "2026-12-12T19:15:30.119Z",
+ "antall": 1142,
  "saker": [
+  {
+   "id": 379561,
+   "publisert": "2026-12-12 20:01",
+   "publisert_iso": "2026-12-12T19:01:30.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Emma Aichers utforkjøring i Beaver Creek",
+   "ingress": "Emma Aicher gjennomførte utforrennkonkurransen i Beaver Creek.",
+   "spik": "Emma Aicher forbedret seg fra Super-G-åpningen i Beaver Creek og leverte en god kjøring i utforrennet 12. desember 2026. Den tyske allroundkjøreren Aicher er en av Tysklands mest lovende fartskjørere og har gradvis etablert seg i verdenscupen i både utfor og super-G. Beaver Creek er en av sesongens første fartsuker og fungerer som en viktig målestokk for formen tidlig i sesongen.",
+   "utovere": [
+    "Emma Aicher"
+   ],
+   "land": [
+    "GER"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/die-abfahrt-von-emma-aicher-in-beaver-creek,abfahrt-frauen-beaver-creek-aicher-100.html"
+  },
   {
    "id": 379054,
    "publisert": "2026-12-12 19:34",
