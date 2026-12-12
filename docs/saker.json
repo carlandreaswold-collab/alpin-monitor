@@ -1,7 +1,31 @@
 {
- "oppdatert": "2026-12-12T22:45:15.675Z",
- "antall": 1156,
+ "oppdatert": "2026-12-12T23:00:24.719Z",
+ "antall": 1157,
  "saker": [
+  {
+   "id": 381980,
+   "publisert": "2026-12-12 23:45",
+   "publisert_iso": "2026-12-12T22:45:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Cuprankingen etter utforrennene i Beaver Creek: Huetter tar allerede ledelsen",
+   "ingress": "Etter to utforrenn i Beaver Creek ligger Goggia og Pirovano på henholdsvis 3. og 4. plass, mens Huetter allerede forsøker å rykke fra i cupcupen.",
+   "spik": "Etter to utforrenn i Beaver Creek leder østerrikske Cornelia Huetter cupcupen i utfor med en sterk start på sesongen. Huetter vant utfor-cupen allerede i 2024 og ser ut til å sikte mot en ny tittel. Italienske Sofia Goggia og Laura Pirovano ligger på henholdsvis 3. og 4. plass i utfor-cupen, mens Ester Ledecka er Huetters nærmeste rival. I den samlede verdenscupen topper Lara Colturi med 366 poeng, foran Emma Aicher og Camille Rast.",
+   "utovere": [
+    "Cornelia Hütter",
+    "Emma Aicher",
+    "Laura Pirovano",
+    "Sofia Goggia"
+   ],
+   "land": [
+    "AUT",
+    "GER",
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/le-classifiche-di-coppa-dopo-le-due-discese-di-beaver-creek-goggia-e-pirovano-al-3-e-4-posto-huetter-tenta-gia-la-fuga"
+  },
   {
    "id": 381646,
    "publisert": "2026-12-12 23:20",
