@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-12T19:15:30.119Z",
- "antall": 1142,
+ "oppdatert": "2026-12-12T19:30:22.229Z",
+ "antall": 1143,
  "saker": [
+  {
+   "id": 379601,
+   "publisert": "2026-12-12 20:25",
+   "publisert_iso": "2026-12-12T19:25:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Goggia på pallen igjen – Huetter tar nok en seier",
+   "ingress": "Sofia Goggia sikret Italias første pallplass denne sesongen. Østerrikske Huetter vant igjen, mens det var dramatikk rundt Mollin under rennet.",
+   "spik": "Cornelia Hütter tok sin andre strake seier i utfor på Birds of Prey-løypa i Beaver Creek, og viser et imponerende grep om dette spesifikke fjellet. Sofia Goggia sikret seg en tredjeplass og tok Italias første pallplass denne sesongen – det var hennes 70. pallplassering i verdenscupen totalt, noe som befester den bergamasketiske veteranens status som en av de mest stabile utøverne i utfor gjennom tidene. Tsjekkas Ester Ledecká tok andreplassen, mens det var dramatikk da Allison Mollin falt – heldigvis uten alvorlig skade.",
+   "utovere": [
+    "Cornelia Hütter",
+    "Sofia Goggia"
+   ],
+   "land": [
+    "AUT",
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/goggia-c-e-sempre-arriva-il-primo-podio-stagionale-per-l-italia-huetter-bis-da-campionessa-paura-per-mollin"
+  },
   {
    "id": 379561,
    "publisert": "2026-12-12 20:01",
