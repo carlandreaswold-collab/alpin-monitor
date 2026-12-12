@@ -1,7 +1,49 @@
 {
- "oppdatert": "2026-12-12T20:45:15.873Z",
- "antall": 1147,
+ "oppdatert": "2026-12-12T21:00:24.678Z",
+ "antall": 1149,
  "saker": [
+  {
+   "id": 380595,
+   "publisert": "2026-12-12 21:58",
+   "publisert_iso": "2026-12-12T20:58:39.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Hütter feide alle tre utforrenn i Beaver Creek",
+   "ingress": "Cornelia Hütter gjorde rent bord under Stifel Birds of Prey og vant alle tre utforrenn, i en imponerende dominerende opptreden.",
+   "spik": "Cornelia Hütter gjorde rent bord i Beaver Creek og vant alle tre utforrenn på «Birds of Prey»-løypa denne sesongen – noe som inkluderer seieren fra desember 2024 og to strake seire i desember 2026. Hütter, som kjører for HEAD, fullførte sveipet i det som skal være hennes siste sesong før karriereslutt, og slo Ester Ledecka med 0,22 sekunder og Sofia Goggia med 0,37. Medutøver Bella Wright oppsummerte det treffende: «Hun er dronningen av Beaver Creek.» Helgen ble likevel overskygget av et alvorlig høyfartskrasj for Allison Mollin.",
+   "utovere": [
+    "Cornelia Hütter"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/hutter-beaver-creek-downhill-sweep-2026/"
+  },
+  {
+   "id": 380631,
+   "publisert": "2026-12-12 21:50",
+   "publisert_iso": "2026-12-12T20:50:13.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Hütter vant også det andre utforrennet i Beaver Creek",
+   "ingress": "Cornelia Hütter sikret seg seieren i det andre utforrennet i Beaver Creek og fortsetter dermed sin sterke form denne sesongen.",
+   "spik": "Cornelia Hütter vant det andre utforrennet i Beaver Creek på «Birds of Prey»-løypa innen 24 timer etter sin første seier, og slo Ester Ledecka og Sofia Goggia. Østerrikeren viser strålende form og bekrefter sin sterke posisjon i utfor denne sesongen. Corinne Suter var beste sveitsiske løper på 6. plass.",
+   "utovere": [
+    "Cornelia Hütter",
+    "Ester Ledecka",
+    "Sofia Goggia"
+   ],
+   "land": [
+    "AUT",
+    "CZE",
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/video/2026/cornelia-huetter-gewinnt-abfahrt/"
+  },
   {
    "id": 379975,
    "publisert": "2026-12-12 20:55",
