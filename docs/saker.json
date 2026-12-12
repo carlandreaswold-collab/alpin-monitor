@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-12T18:00:25.319Z",
- "antall": 1138,
+ "oppdatert": "2026-12-12T18:15:24.965Z",
+ "antall": 1139,
  "saker": [
+  {
+   "id": 378791,
+   "publisert": "2026-12-12 19:04",
+   "publisert_iso": "2026-12-12T18:04:33.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Obmann miste vidt pallen i storslalåm i Cortina",
+   "ingress": "Obmann endte rett utenfor pallen i storslalåmrennet i Cortina.",
+   "spik": "Østerrikske Fabian Obmann havnet på fjerdeplass i storslalåm på snowboard-verdenscupen i Cortina d'Ampezzo, bare 0,23 sekunder bak italieneren Aaron March i kampen om bronseplassen. Seieren gikk til sørkoreanske Lee Sang-ho foran sloveneren Tim Mastnak. Obmann, som er 30 år gammel og fra Kärnten, er en erfaren verdenscupkjører som jevnlig konkurrerer i toppsjiktet av snowboard-storslalåm. For de øvrige østerrikerne ble det tyngre – Benjamin Karl og Alexander Payer røk begge ut i kvartfinalen.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166232/"
+  },
   {
    "id": 378096,
    "publisert": "2026-12-12 18:04",
