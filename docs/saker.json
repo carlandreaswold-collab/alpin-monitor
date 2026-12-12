@@ -1,7 +1,45 @@
 {
- "oppdatert": "2026-12-12T16:45:27.265Z",
- "antall": 1134,
+ "oppdatert": "2026-12-12T17:00:39.793Z",
+ "antall": 1136,
  "saker": [
+  {
+   "id": 377888,
+   "publisert": "2026-12-12 17:58",
+   "publisert_iso": "2026-12-12T16:58:13.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "VM-sesongen 2026/27 er over for Patrick Feurstein",
+   "ingress": "Patrick Feurstein må gi opp VM-sesongen 2026/27 på grunn av skade.",
+   "spik": "Østerrikske Patrick Feurstein er ferdig for sesongen etter at han pådro seg et fremre korsbåndsbrudd i venstre kne under det første omgangen av storslalåmrennet i Val d'Isère fredag. Undersøkelser i Innsbruck bekreftet skaden, og 30-åringen ble operert samme dag i Hochrum. For Feurstein, som representerer Vorarlberg og har vært en fast del av det østerrikske landslaget i tekniske disipliner, er det spesielt bittert ettersom VM i Crans-Montana i 2027 var et uttalt mål for vinteren.",
+   "utovere": [
+    "Patrick Feurstein"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/saison-patrick-feurstein/"
+  },
+  {
+   "id": 377928,
+   "publisert": "2026-12-12 17:56",
+   "publisert_iso": "2026-12-12T16:56:08.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Korsbåndskade setter stopper for Feursteins sesong",
+   "ingress": "Patrick Feurstein har pådratt seg et korsbåndsbrudd og er ferdig for sesongen.",
+   "spik": "Patrick Feurstein rev over det fremre korsbåndet i venstre kne da han falt i første omgang av storslalåmrennet i Val d'Isère, og sesongen er dermed over for 30-åringen fra Vorarlberg. Østerrikske skiforbund (ÖSV) bekreftet skaden etter undersøkelser i Innsbruck, og Feurstein ble operert allerede lørdag kveld. «Diagnosen er selvfølgelig bitter – jeg hadde store planer for denne vinteren, og skuffelsen er desto større», sa Feurstein i en uttalelse fra ÖSV. VM-sesongen 2026/27 er dermed slutt før den knapt har begynt for østerrikeren.",
+   "utovere": [
+    "Patrick Feurstein"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166227/"
+  },
   {
    "id": 377685,
    "publisert": "2026-12-12 17:40",
