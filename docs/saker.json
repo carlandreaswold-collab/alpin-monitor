@@ -1,7 +1,43 @@
 {
- "oppdatert": "2026-12-12T15:45:09.577Z",
- "antall": 1131,
+ "oppdatert": "2026-12-12T16:00:32.588Z",
+ "antall": 1133,
  "saker": [
+  {
+   "id": 377184,
+   "publisert": "2026-12-12 16:55",
+   "publisert_iso": "2026-12-12T15:55:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Pinheiro Braathen hylles av Odermatt etter ti storslalåmrenn på topp to",
+   "ingress": "Etter ti storslalåmrenn der han alltid endte på første- eller andreplass, fikk Pinheiro Braathen lovord fra Odermatt: «En ære – han er et forbilde.»",
+   "spik": "Lucas Pinheiro Braathen imponerte i storslalåmrennet på Face de Bellevarde i Val d'Isère og fikk honnør av rival Marco Odermatt, som kalte brasilianeren et forbilde. Braathen, som representerer Brasil etter å ha skiftet nasjonalitet fra Norge, har vunnet tre av fire storslalåmrenn denne sesongen og endte andreplass i det fjerde – en bemerkelsesverdig serie over ti renn på rad inne på topp to. Odermatt, som er regjerenede verdensmester og suverent verdenscupdominant de siste sesongene, erkjenner at Braathen for øyeblikket er den absolutte målestokken i storslalåm.",
+   "utovere": [
+    "Lucas Braathen",
+    "Marco Odermatt"
+   ],
+   "land": [
+    "BRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/pinheiro-braathen-e-i-complimenti-di-odermatt-dopo-10-giganti-da-1-o-2-un-onore-lui-e-un-modello"
+  },
+  {
+   "id": 377275,
+   "publisert": "2026-12-12 16:51",
+   "publisert_iso": "2026-12-12T15:51:59.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Utforskjørerne møter nok en prøvekjøring på rovfuglbakken",
+   "ingress": "Utøverne i utfor får en ny prøvekjøring på den krevende rovfuglbakken før selve rennene.",
+   "spik": "Utforskjørerne får en ny prøvekjøring på den krevende rovfuglbakken i Bormio før selve rennene. Prøvekjøringene er en viktig del av forberedelsene på denne teknisk krevende og raske strekningen, som er kjent for å være blant de tøffeste på World Cup-kalenderen. Bormio-utforen har lange tradisjoner i alpinsporten og har gjennom årene bydd på dramatikk og store prestasjoner.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/pred-smukacicami-se-druga-preizkusnja-na-progi-ptic-roparic/803107"
+  },
   {
    "id": 376666,
    "publisert": "2026-12-12 16:30",
