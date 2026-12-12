@@ -1,7 +1,31 @@
 {
- "oppdatert": "2026-12-12T18:30:19.760Z",
- "antall": 1140,
+ "oppdatert": "2026-12-12T18:45:18.868Z",
+ "antall": 1141,
  "saker": [
+  {
+   "id": 379054,
+   "publisert": "2026-12-12 19:34",
+   "publisert_iso": "2026-12-12T18:34:32.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Val d'Isère herreslag i slalåm 2026: Startliste og TV-info",
+   "ingress": "Her er startlisten til herres slalåm i Val d'Isère 2026, samt informasjon om hvordan du kan følge rennet.",
+   "spik": "Timon Haugan misser søndagens slalåm i Val d'Isère etter å ha krasjet i lørdagens storslalåm – foreløpige undersøkelser tyder på en mulig korsbåndskade i høyre kne. Haugan var ledende i slalåmcupen og forsvarende vinner av dette rennet, noe som åpner titelkampen betraktelig. Franskmannen Clément Noël ligger ni poeng bak, mens Lucas Pinheiro Braathen er 13 poeng unna – begge har nå en gyllen sjanse til å ta ledelsen. Henrik Kristoffersen, tredobbel Val d'Isère-vinner i slalåm, starter med startnummer 1.",
+   "utovere": [
+    "Clement Noel",
+    "Henrik Kristoffersen",
+    "Lucas Braathen",
+    "Timon Haugan"
+   ],
+   "land": [
+    "BRA",
+    "FRA",
+    "NOR"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/val-disere-mens-slalom-start-list-2026/"
+  },
   {
    "id": 378904,
    "publisert": "2026-12-12 19:25",
