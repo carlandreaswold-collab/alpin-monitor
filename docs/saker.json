@@ -1,7 +1,30 @@
 {
- "oppdatert": "2026-12-12T19:30:22.229Z",
- "antall": 1143,
+ "oppdatert": "2026-12-12T19:45:20.987Z",
+ "antall": 1144,
  "saker": [
+  {
+   "id": 379786,
+   "publisert": "2026-12-12 20:38",
+   "publisert_iso": "2026-12-12T19:38:20.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Hütter slo til igjen på Raubvogel-løypen",
+   "ingress": "Cornelia Hütter leverte nok en sterk prestasjon på Raubvogel-løypen og befestet sin posisjon i alpinsporten.",
+   "spik": "Cornelia Hütter vant nedfartsrennet i Beaver Creek for andre dag på rad på den krevende Raubvogel-løypen, og slo Ester Ledecka og Sofia Goggia. Den østerrikske nedfartsspesialisten har de siste sesongene etablert seg blant verdens beste i fart-grenene, og vant sammenlagt i nedkjøring i verdenscupen. Sveitsiske Corinne Suter var beste Swiss Ski-utøver på sjetteplass. At Hütter dominerer samme løype to dager på rad understreker hennes svært gode form tidlig i sesongen 2026/27.",
+   "utovere": [
+    "Cornelia Hütter",
+    "Ester Ledecka",
+    "Sofia Goggia"
+   ],
+   "land": [
+    "AUT",
+    "CZE",
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/cornelia-huetter-raubvogel/"
+  },
   {
    "id": 379601,
    "publisert": "2026-12-12 20:25",
