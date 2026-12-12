@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-12T15:36:17.749Z",
- "antall": 1119,
+ "oppdatert": "2026-12-12T15:39:41.434Z",
+ "antall": 1131,
  "saker": [
+  {
+   "id": 376666,
+   "publisert": "2026-12-12 16:30",
+   "publisert_iso": "2026-12-12T15:30:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Vinatzer om 10.-plassen på «Face»: – Sleit med å lese snøen",
+   "ingress": "Alex Vinatzer analyserte sin tiendeplass i Val d'Isère og innrømmet at snøforholdene var vanskelige å tolke. Talacci var fornøyd med poengplassen.",
+   "spik": "Alex Vinatzer endte på tiendeplass i storslalåmen i Val d'Isère og innrømmet at han slet med å lese snøen på Face de Bellevarde. For den teknisk sterke italieneren fra Gröden er resultatet et tegn på at formen er på vei, men ikke på topp. Simon Talacci tok sin andre poengplass i verdenscupen og markerte seg som et navn å følge for Italia, mens det ellers var en skuffende dag for det italienske tekniklaget med feil og svake prestasjoner fra flere.",
+   "utovere": [
+    "Alex Vinatzer"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/vinatzer-analizza-il-suo-10-posto-sulla-face-ho-faticato-a-capire-la-neve-talacci-a-punti-fa-parte-di-un-percorso"
+  },
   {
    "id": 376812,
    "publisert": "2026-12-12 16:05",
@@ -37,6 +56,31 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.skinews.ch/video/2026/pinheiro-braathen-meillard/"
+  },
+  {
+   "id": 376646,
+   "publisert": "2026-12-12 14:47",
+   "publisert_iso": "2026-12-12T13:47:11.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Braathen vinner storslalåm i Val d'Isère – Radamus på tredjeplass",
+   "ingress": "Lucas Pinheiro Braathen tok seieren i storslalåm i Val d'Isère, mens amerikanske River Radamus kjørte seg opp til en sterk tredjeplass.",
+   "spik": "Lucas Pinheiro Braathen tok sin tredje storslalåmseier denne sesongen i Val d'Isère og vant i tiden 2:06.66, 0.44 sekunder foran sveitsiske Loïc Meillard. Braathen hadde nesten ett sekund å gå på etter første omgang og holdt unna selv etter en tung passasje i finaleomgangen. Amerikanske River Radamus satte inn løpets raskeste andreetappe og klatret fra 11.-plass til tredjeplass – en sterk prestasjon fra en utøver som sjelden er med i pallkampen på dette nivået.",
+   "utovere": [
+    "Loïc Meillard",
+    "Lucas Braathen",
+    "River Radamus"
+   ],
+   "land": [
+    "BRA",
+    "SUI",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [
+    "ORF Sport"
+   ],
+   "url": "https://skiracing.com/lucas-pinheiro-braathen-wins-val-disere-gs-river-radamus-charges-to-third/"
   },
   {
    "id": 376813,
@@ -77,6 +121,29 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.skinews.ch/news/2026/pinheiro-braathen-saisonsieg/"
+  },
+  {
+   "id": 376671,
+   "publisert": "2026-12-12 14:15",
+   "publisert_iso": "2026-12-12T13:15:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Uslåelige Braathen vinner sin tredje storslalåm på rad i Val d'Isère",
+   "ingress": "Lucas Pinheiro Braathen tok sin tredje storslalåmseier denne sesongen i Val d'Isère. Meillard og Radamus kompletterte pallen.",
+   "spik": "Lucas Pinheiro Braathen tok sin tredje storslalåmseier denne sesongen i Val d'Isère og befester dermed sin posisjon som den dominerende storslalåmkjøreren i 2026/27-verdenscupen. Braathen, som kjører for Brasil etter å ha forlatt det norske landslaget, har utviklet seg til en av de mest komplette teknikkutøverne i feltet. Loïc Meillard og River Radamus kompletterte pallen.",
+   "utovere": [
+    "Loïc Meillard",
+    "Lucas Braathen",
+    "River Radamus"
+   ],
+   "land": [
+    "BRA",
+    "SUI",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/irresistibile-pinheiro-braathen-a-val-d-isere-e-tris-stagionale-in-gigante-sul-podio-anche-meillard-e-radamus"
   },
   {
    "id": 376814,
@@ -136,6 +203,46 @@
    "url": "https://sport.orf.at/stories/3166206/"
   },
   {
+   "id": 376674,
+   "publisert": "2026-12-12 12:25",
+   "publisert_iso": "2026-12-12T11:25:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Molteni triumferer i utfor i Santa Caterina etter strålende comeback",
+   "ingress": "Nicolò Molteni vendte tilbake til toppen med stil og vant utforrennet i Santa Caterina, etter å ha tatt en fjerdeplass i det første rennet.",
+   "spik": "Nicolò Molteni vant utforrennet i Santa Caterina og markerte et imponerende comeback til seierspallen. Rennet i Santa Caterina er en del av herrenes fartsprogram i verdenscupen og arrangeres tradisjonelt rundt julehøytiden i Italia. Molteni hadde tatt en fjerdeplass i det første rennet på samme sted, og fulgte opp med triumf i det andre – et tegn på at den italienske fartskjøreren er i god form.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/e-un-ritorno-splendido-quello-di-nicolo-molteni-4-nella-prima-gara-il-comasco-trionfa-in-discesa-a-s-caterina"
+  },
+  {
+   "id": 376647,
+   "publisert": "2026-12-12 12:04",
+   "publisert_iso": "2026-12-12T11:04:16.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Braathen imponerte med lynrask førstetomgang i Val d'Isère",
+   "ingress": "Lucas Pinheiro Braathen satte Val d'Isère i brann med en eksplosiv førstetomgang i storslalåmen og tok kommandoen i rennet.",
+   "spik": "Lucas Pinheiro Braathen satte tonen allerede fra startblokka i Val d'Isère og stoppa klokka på 1:02.56 i sin første omgang – 1.59 sekunder raskere enn Marco Odermatt, som gikk først. Braathen var tålmodig gjennom svingene og skapte sin egen fart på den krevende Face de Bellevarde, noe mange av rivalene mislyktes med. Bare tyske Fabian Gratz klarte å holde seg innenfor ett sekund på ledertavla etter første omgang.",
+   "utovere": [
+    "Fabian Gratz",
+    "Loïc Meillard",
+    "Lucas Braathen",
+    "River Radamus"
+   ],
+   "land": [
+    "BRA",
+    "GER",
+    "SUI",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/pinheiro-braathen-lights-up-val-disere-gs-with-blistering-first-run/"
+  },
+  {
    "id": 376745,
    "publisert": "2026-12-12 11:58",
    "publisert_iso": "2026-12-12T10:58:40.000Z",
@@ -155,6 +262,25 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.svt.se/sport/alpint/lucas-pinheiro-braathen-tagen-av-vannens-svara-krasch-valdigt-orolig"
+  },
+  {
+   "id": 376676,
+   "publisert": "2026-12-12 11:40",
+   "publisert_iso": "2026-12-12T10:40:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Krise for italiensk storslalåm – kun Vinatzer og Talacci videre i Val d'Isère",
+   "ingress": "Det italienske storslalåmlaget er i dyp krise etter at bare Vinatzer og Talacci tok seg videre til annen omgang i Val d'Isère.",
+   "spik": "Bare to italienere – Alex Vinatzer og Giovanni Talacci – tok seg videre til annen omgang i storslalåmrennet i Val d'Isère, noe som understreker den alvorlige krisen i det italienske storslalåmmiljøet. Italia har tradisjonelt vært en stormakt i tekniske alpine disipliner, men har slitt med å hevde seg i storslalåm de siste sesongene. Vinatzer er den klart sterkeste av de to, med en tredjeplass i slalåm-VM som sitt fremste internasjonale resultat, men heller ikke han er regnet blant de absolutte toppnavnene i storslalåm.",
+   "utovere": [
+    "Alex Vinatzer"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/la-crisi-del-gigante-azzurro-e-profondissima-a-val-d-isere-solo-vinatzer-e-talacci-dentro-la-2-manche-si-puo-fare-ancora-qualco"
   },
   {
    "id": 376733,
@@ -197,6 +323,46 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.skinews.ch/weltcup/2026/pinheiro-konkurrenz-richtiggehend/"
+  },
+  {
+   "id": 376677,
+   "publisert": "2026-12-12 10:45",
+   "publisert_iso": "2026-12-12T09:45:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Legendarisk førstetomgang av Braathen på «Face» i Val d'Isère",
+   "ingress": "Lucas Pinheiro Braathen kjørte en historisk førstetomgang på Face de Bellevarde og sjokkerte med enorme forsprang til konkurrentene.",
+   "spik": "Lucas Pinheiro Braathen imponerte stort i førstetomgangen av storslalåmrennet på den krevende Face de Bellevarde-traseen i Val d'Isère og sjokkerte konkurrentene med et betydelig forsprang. Braathen, som kjører for Brasil etter å ha skiftet nasjonalitet fra Norge i 2023, er en av de mest allsidige alpinistene i verdenscupen og har vunnet kuler i både storslalåm og slalåm under norsk flagg. Val d'Isère er en av de mest prestisjefylte åpningsstoppene i verdenscupkalenderen, og en sterk prestasjon her sender et tydelig signal til resten av feltet.",
+   "utovere": [
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/leggendaria-1-manche-sulla-face-di-lucas-pinheiro-braathen-gigante-da-sballo-del-brasiliano-i-distacchi-sono-folli"
+  },
+  {
+   "id": 376718,
+   "publisert": "2026-12-12 10:35",
+   "publisert_iso": "2026-12-12T09:35:12.000Z",
+   "kilde": "VG",
+   "kilde_land": "NOR",
+   "tittel": "Lucas Braathen til topps – Haugan falt stygt",
+   "ingress": "",
+   "spik": "Lucas Braathen vant storslalåmen i Val d'Isère lørdag, men seieren ble overskygget av at Timon Haugan falt stygt i første omgang og fløy inn i sikkerhetsnettet like før mål. Norges Skiforbund meldte kort tid etter at foreløpige undersøkelser tyder på korsbåndsskade i høyre kne. Det er et hardt slag for Haugan, som vant slalåmen i Val d'Isère i fjor og sesongens forrige slalåmrenn – og som hadde store ambisjoner foran søndagens slalåm på samme sted.",
+   "utovere": [
+    "Lucas Braathen",
+    "Timon Haugan"
+   ],
+   "land": [
+    "BRA",
+    "NOR"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.vg.no/sport/i/2vdLWv/stygt-fall-for-timon-haugan-i-frankrike?utm_medium=rss"
   },
   {
    "id": 376816,
@@ -250,6 +416,25 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.skinews.ch/video/2026/cornelia-huetter-startet/"
+  },
+  {
+   "id": 376649,
+   "publisert": "2026-12-11 21:27",
+   "publisert_iso": "2026-12-11T20:27:03.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Hütter vinner utfor i Beaver Creek – Mollin imponerte",
+   "ingress": "Cornelia Hütter tok seieren i damenesutfor under Stifel Birds of Prey i Beaver Creek, mens Allison Mollin skapte stor begeistring med sin kjøring.",
+   "spik": "Cornelia Hütter vant damenesutforen under Stifel Birds of Prey i Beaver Creek på tiden 1:06.82 og gjentok dermed sin seier fra desember 2024 på samme sted. Den store overraskelsen var amerikanske Allison Mollin, som tok sitt første verdenscuppall med en andreplass – bare 0.12 sekunder bak Hütter. Tsjekkiske Ester Ledecká, kjent for å kombinere alpint og snowboard på høyeste nivå, tok tredjeplassen 0.21 sekunder bak.",
+   "utovere": [
+    "Cornelia Hütter"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/allison-mollin-podium-beaver-creek-2026/"
   },
   {
    "id": 376817,
@@ -313,6 +498,28 @@
    "url": "https://www.skinews.ch/news/2026/cornelia-huetter-favoritin/"
   },
   {
+   "id": 376650,
+   "publisert": "2026-12-11 19:46",
+   "publisert_iso": "2026-12-11T18:46:37.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Startliste storslalåm Val d'Isère: Odermatt mot Braathen",
+   "ingress": "Her er startlisten til herrenes storslalåm i Val d'Isère, der duellen mellom Marco Odermatt og Lucas Pinheiro Braathen er høydepunktet.",
+   "spik": "Herrenes storslalåm i Val d'Isère ble satt opp som et direkte oppgjør mellom Marco Odermatt og Lucas Pinheiro Braathen, som til sammen hadde vunnet alle tre storslalåmene i 2026/27-sesongen – Braathen to og Odermatt én. De to favorittene fikk startnummer 1 og 2 og åpnet dermed rennet mot hverandre på den krevende Face de Bellevarde. I tillegg vendte åttetidels sammenlagtvinner Marcel Hirscher tilbake til konkurranse etter kneskaden som holdt ham ute i to år.",
+   "utovere": [
+    "Loïc Meillard",
+    "Lucas Braathen",
+    "Marco Odermatt"
+   ],
+   "land": [
+    "BRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/val-disere-mens-gs-start-list-odermatt-vs-pinheiro-braathen/"
+  },
+  {
    "id": 376796,
    "publisert": "2026-12-11 12:48",
    "publisert_iso": "2026-12-11T11:48:47.000Z",
@@ -330,6 +537,43 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/coupe-du-monde/la-legende-marcel-hirscher-tente-un-nouveau-retour-en-coupe-du-monde-de-ski-alpin-a-val-d-isere_8325060.html#xtor=RSS-3-%5Bsports%2Fsports-d-hiver%2Fski-alpin%5D"
+  },
+  {
+   "id": 376651,
+   "publisert": "2026-12-11 03:15",
+   "publisert_iso": "2026-12-11T02:15:44.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Mollin finner farten mellom portene",
+   "ingress": "Allison Mollin viser imponerende hastighet og teknikk mellom portene, og markerer seg som en utøver å følge med på i utforkjøringen.",
+   "spik": "Allison Mollin fra Palisades Tahoe gikk inn i Beaver Creek-helgen med et klart mål: avslutte svingene med mer besluttsomhet. Mollin er dannet av en oppvekst med mye frikjøring, og den lekkenheten med terrenget har gitt henne en naturlig evne til å finne fart mellom portene. I Zauchensee fjoråret fant hun et ekstra tidsvindu ved å slippe kantene mellom to store svinger på råd fra treneren – og endte på 14.-plass på en forkortet løype.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/allison-mollin-finds-speed-between-the-turns/"
+  },
+  {
+   "id": 376652,
+   "publisert": "2026-12-11 01:57",
+   "publisert_iso": "2026-12-11T00:57:16.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Startliste: Damenesutfor åpner fartsprogrammet i Beaver Creek",
+   "ingress": "Her er startlisten til damenesutforen under Stifel Birds of Prey i Beaver Creek, som åpner farrtshelgen.",
+   "spik": "Damenesutforen i Beaver Creek åpnet fartsprogrammet i 2026/27-sesongen under Stifel Birds of Prey, og alle tre olympiske utformedaljister stilte til start. Regjerende olympisk og verdensmester Breezy Johnson hadde en ekstra motivasjon på hjemmebane – til tross for de to mest prestisjetunge titlene i alpint mangler hun fortsatt en verdenscupseier. Italienske Laura Pirovano gikk inn i rennet som forsvarende verdenscupvinner i utfor, mens Lauren Macuga vendte tilbake etter over ett år ute med skade.",
+   "utovere": [
+    "Breezy Johnson",
+    "Laura Pirovano",
+    "Lauren Macuga"
+   ],
+   "land": [
+    "ITA",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/stifel-birds-of-prey-womens-downhill-start-list-speed-opener/"
   },
   {
    "id": 374984,
