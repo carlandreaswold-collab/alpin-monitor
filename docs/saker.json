@@ -1,7 +1,27 @@
 {
- "oppdatert": "2026-12-12T21:00:24.678Z",
- "antall": 1149,
+ "oppdatert": "2026-12-12T21:15:34.088Z",
+ "antall": 1151,
  "saker": [
+  {
+   "id": 380784,
+   "publisert": "2026-12-12 22:05",
+   "publisert_iso": "2026-12-12T21:05:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Goggia når 70 World Cup-pallplasser – på nivå med Tomba og Brignone",
+   "ingress": "Sofia Goggia har nådd 70 pallplasseringer i World Cup, og er nå blant de største i italiensk skisportshistorie ved siden av Alberto Tomba og Federica Brignone.",
+   "spik": "Sofia Goggia nådde 70 pallplasseringer i verdenscupen etter en tredjeplass i den andre utforrennet på Birds of Prey-løypen i Beaver Creek, og er dermed på nivå med de italienske legendene Alberto Tomba og Federica Brignone i italiensk skisportshistorie. Bergamasken er spesielt dominerende i utfor, der hele 40 av pallen er hentet – en imponerende statistikk. Goggia har vunnet tre verdenscuptitler i utfor og olympisk gull i utfor fra Pyeongchang 2018, og er regnet som den fremste utforspesialist i sin generasjon. Selv mener hun at det gjenstår mye arbeid, noe som lover godt for resten av sesongen.",
+   "utovere": [
+    "Federica Brignone",
+    "Sofia Goggia"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/goggia-fa-70-come-solo-tomba-e-brignone-nella-storia-dello-sci-azzurro-aaa"
+  },
   {
    "id": 380595,
    "publisert": "2026-12-12 21:58",
@@ -360,6 +380,25 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/pred-smukacicami-se-druga-preizkusnja-na-progi-ptic-roparic/803107"
+  },
+  {
+   "id": 380879,
+   "publisert": "2026-12-12 16:51",
+   "publisert_iso": "2026-12-12T15:51:59.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Cornelia Hütter tok sin andre strake seier på Kandahar-løypen",
+   "ingress": "Østerrikske Cornelia Hütter sikret seg sin andre seier på rad på den krevende Kandahar-løypen, kjent som rovfuglenes rute.",
+   "spik": "Østerrikske Cornelia Hütter tok sin andre strake seier på Kandahar-løypen i Beaver Creek, kjent som Birds of Prey. Hütter, som er 32 år gammel og fra Steiermark, har i lengre tid vært regnet som en av de sterkeste utøverne i utfor og super-G på verdenscuptouren. Hun har slitt med alvorlige skader gjennom karrieren, blant annet et alvorlig knetraume i 2016, men har kommet tilbake og befestet sin plass i verdenstoppen. En dobbeltseier på en av alpinens mest krevende og prestisjetunge løyper er et betydelig resultat.",
+   "utovere": [
+    "Cornelia Hütter"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/cornelia-huetter-do-druge-zaporedne-zmage-na-progi-ptic-roparic/803107"
   },
   {
    "id": 376666,
