@@ -1,7 +1,336 @@
 {
- "oppdatert": "2026-12-10T22:00:26.518Z",
- "antall": 1102,
+ "oppdatert": "2026-12-12T15:36:17.749Z",
+ "antall": 1119,
  "saker": [
+  {
+   "id": 376812,
+   "publisert": "2026-12-12 16:05",
+   "publisert_iso": "2026-12-12T15:05:30.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Storslalåm for menn i Val d'Isère – oppsummering",
+   "ingress": "Her er oppsummeringen av storslalåmrennet for menn i Val d'Isère.",
+   "spik": "Lucas Pinheiro Braathen vant storslalåmrennet for menn i Val d'Isère med tiden 2.06,66 minutter. Braathen, som er norskfødt men konkurrerer for Brasil, befestet sin posisjon som sesongens sterkeste storslalåmkjører. Loic Meillard fra Sveits ble nummer to, mens amerikaneren River Radamus tok tredjeplassen.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/der-riesenslalom-der-maenner-in-val-disere-zusammenfassung,video-zsfg-riesenslalom-maenner-100.html"
+  },
+  {
+   "id": 376683,
+   "publisert": "2026-12-12 15:51",
+   "publisert_iso": "2026-12-12T14:51:13.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Lucas Pinheiro Braathen slo Loic Meillard",
+   "ingress": "Lucas Pinheiro Braathen tok seieren foran Loic Meillard i en tett alpinkonkurranse.",
+   "spik": "Lucas Pinheiro Braathen tok seieren foran sveitseren Loic Meillard i alpinkonkurransen i Val d'Isère. Meillard er en av de mest allsidige alpinistene på touren og en jevnlig pallkandidat i tekniske disipliner, noe som gjør Braathens seier ekstra meritterende. Braathen, som kjører for Brasil etter å ha forlatt det norske landslaget, bekrefter med denne seieren sin posisjon som den fremste tekniske alpinisten denne sesongen.",
+   "utovere": [
+    "Loïc Meillard",
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/video/2026/pinheiro-braathen-meillard/"
+  },
+  {
+   "id": 376813,
+   "publisert": "2026-12-12 14:39",
+   "publisert_iso": "2026-12-12T13:39:57.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Gratz mistet pallplass",
+   "ingress": "Gratz var nær en pallplass, men greide ikke å holde på posisjonen og falt ut av topp tre.",
+   "spik": "Tyske Fabian Gratz lå på andreplass etter første omgang i storslalåmen i Val d'Isère, men en alvorlig feil i mellompartiet i andre omgang kostet ham dyrt og han falt til 14. plass. Seieren gikk til Lucas Pinheiro Braathen, som kjørte inn på 2.06,66 minutter og vant foran Meillard og Radamus. Det var Gratz sin beste sjanse til pallplass denne sesongen, og feilen markerer en bitter skuffelse for det tyske alpinlandslaget.",
+   "utovere": [
+    "Fabian Gratz",
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA",
+    "GER"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/gratz-gibt-podestplatz-aus-der-hand,riesenslalom-maenner-val-disere-100.html"
+  },
+  {
+   "id": 376684,
+   "publisert": "2026-12-12 14:22",
+   "publisert_iso": "2026-12-12T13:22:54.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Braathen danser til sin fjerde seier denne sesongen",
+   "ingress": "Lucas Pinheiro Braathen sikret sin fjerde seier i inneværende sesong med en imponerende prestasjon.",
+   "spik": "Lucas Pinheiro Braathen sikret sin fjerde seier i inneværende sesong og viser en dominans i tekniske disipliner som minner om de beste sesongene til legender som Ingemar Stenmark og Marcel Hirscher. Braathen forlot det norske landslaget i 2022 og byttet til Brasil, noe som skapte stor debatt i norsk alpinmiljø. Med fire seirer allerede inne er han i rute for å utfordre den samlede verdenscupen.",
+   "utovere": [
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/pinheiro-braathen-saisonsieg/"
+  },
+  {
+   "id": 376814,
+   "publisert": "2026-12-12 14:05",
+   "publisert_iso": "2026-12-12T13:05:32.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Marcel Hirscher: – Kult å være tilbake",
+   "ingress": "Marcel Hirscher er glad for comebacket og sier det er herlig å være tilbake i konkurransesirkuset.",
+   "spik": "Marcel Hirscher sier det er «kult å være tilbake» etter sitt andre comeback i verdenscupen, denne gangen i storslalåmen i Val d'Isère. Den 37-åringen kom tilbake etter to år ute med korsbåndskade, og stilte til start etter en lang rehabiliteringsperiode. Hirscher er tidenes mestvinnende utøver i alpint sammenlagt, med åtte verdenscupseire totalt og 67 individuelle verdenscupseiere i karrieren.",
+   "utovere": [
+    "Marcel Hirscher"
+   ],
+   "land": [
+    "NED"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/marcel-hirscher-cool-wieder-da-zu-sein,int-marcel-hirscher-100.html"
+  },
+  {
+   "id": 376685,
+   "publisert": "2026-12-12 13:43",
+   "publisert_iso": "2026-12-12T12:43:11.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "EC: Italienske Nicolò Molteni vinner «Bormio light» – Sandro Manser på pallen",
+   "ingress": "Italieneren Nicolò Molteni tok seieren i europacuprennet omtalt som «Bormio light», mens Sandro Manser sikret en pallplass.",
+   "spik": "Italieneren Nicolò Molteni vant europacuprennet i utfor som omtales som «Bormio light» – trolig et renn på en forkortet eller alternativ versjon av den klassiske Stelvio-traseen. Sandro Manser, som er fra Liechtenstein, sikret seg en pallplass. Europacupen er verdenscupens viktigste rekrutteringsarena, og resultater her brukes aktivt av utøvere for å kvalifisere seg til verdenscupen.",
+   "utovere": [
+    "Sandro Manser"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/italiener-molteni-gewinnt/"
+  },
+  {
+   "id": 376730,
+   "publisert": "2026-12-12 13:15",
+   "publisert_iso": "2026-12-12T12:15:00.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Hirscher «ganske fornøyd» med comeback",
+   "ingress": "Marcel Hirscher er fornøyd med sitt comeback og ga uttrykk for positive følelser etter rennet.",
+   "spik": "Marcel Hirscher var «ganske fornøyd» med sitt andre comeback i verdenscupen, til tross for at han endte på 38. plass i storslalåmen i Val d'Isère og dermed ikke avanserte til andre omgang. På den samme pisten, «Face de Bellevarde», feirer Hirscher mange av sine største øyeblikk — han vant her sin aller første verdenscupseier i 2009, og har fem storslalåmseire i Val d'Isère, noe som er rekord. Til topp 30 manglet han kun 0,36 sekunder etter to år borte med korsbåndskade.",
+   "utovere": [
+    "Marcel Hirscher"
+   ],
+   "land": [
+    "NED"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166206/"
+  },
+  {
+   "id": 376745,
+   "publisert": "2026-12-12 11:58",
+   "publisert_iso": "2026-12-12T10:58:40.000Z",
+   "kilde": "SVT Sport",
+   "kilde_land": "SWE",
+   "tittel": "Lucas Pinheiro Braathen preget av vennens alvorlige krasj: – Veldig bekymret",
+   "ingress": "Lucas Pinheiro Braathen er sterkt påvirket av at en nær venn ble involvert i et alvorlig crash.",
+   "spik": "Lucas Pinheiro Braathen var sterkt preget da hans nære venn Timon Haugan krasjet alvorlig i første omgang av storslalåmen i Val d'Isère — og sa at han var «veldig bekymret» etter å ha sett ulykken fra lederstolen. Haugan ble liggende lenge i nettet etter å ha fått et vridningsmoment mot kneet, og de første meldingene tydet på korsbåndskade. Braathen og Haugan er tidligere lagkamerater fra det norske landslaget, og de to har beholdt et nært vennskap etter at Braathen valgte å representere Brasil.",
+   "utovere": [
+    "Lucas Braathen",
+    "Timon Haugan"
+   ],
+   "land": [
+    "BRA",
+    "NOR"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.svt.se/sport/alpint/lucas-pinheiro-braathen-tagen-av-vannens-svara-krasch-valdigt-orolig"
+  },
+  {
+   "id": 376733,
+   "publisert": "2026-12-12 11:35",
+   "publisert_iso": "2026-12-12T10:35:06.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Hirscher utenfor topp 30 i comeback-rennet",
+   "ingress": "Marcel Hirscher klarte ikke å nå topp 30 i sitt etterlengtede comeback i verdenscupen.",
+   "spik": "Marcel Hirscher klarte ikke å kvalifisere seg til andre omgang i comeback-rennet i Val d'Isère, og endte på 38. plass med 3,89 sekunders underlegenhet mot ledende Lucas Pinheiro Braathen. Hirscher, som nå kjører for Nederland etter å ha vokst opp i Østerrike, kom tilbake etter et korsbåndbrudd som avsluttet hans første comeback. Han er rekordvinner i storslalåm i Val d'Isère med fem seirer, men kun 0,36 sekunder skilte ham fra avansement til finaleomgangen.",
+   "utovere": [
+    "Fabian Gratz",
+    "Lucas Braathen",
+    "Marcel Hirscher"
+   ],
+   "land": [
+    "BRA",
+    "GER",
+    "NED"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166199/"
+  },
+  {
+   "id": 376686,
+   "publisert": "2026-12-12 11:09",
+   "publisert_iso": "2026-12-12T10:09:05.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Braathen knuste konkurrentene",
+   "ingress": "Lucas Pinheiro Braathen dominerte fullstendig og etterlot konkurrentene langt bak seg.",
+   "spik": "Lucas Pinheiro Braathen leverte nok en dominerende prestasjon i Val d'Isère og viste igjen hvorfor han regnes som favoritt i tekniske disipliner denne sesongen. Den brasilianske alpinisten, oppvokst i Norge og Sveits med norsk far og brasiliansk mor, har brukt nasjonsbytte-striden til å motivere seg til toppresultater. Hans evne til å knuse konkurrentene konsekvent minner om Marcel Hirschers dominans i slalåm og storslalåm på 2010-tallet.",
+   "utovere": [
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/weltcup/2026/pinheiro-konkurrenz-richtiggehend/"
+  },
+  {
+   "id": 376816,
+   "publisert": "2026-12-12 09:38",
+   "publisert_iso": "2026-12-12T08:38:00.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Storslalåm menn i Val d'Isère – andre omgang i reprise",
+   "ingress": "Se andre omgang av storslalåmrennet for menn i Val d'Isère på nytt.",
+   "spik": "Andre omgang av storslalåmen for menn i Val d'Isère ble avgjort lørdag 12. desember 2026, med Lucas Pinheiro Braathen som overlegen vinner. Braathen hadde ledelsen etter første omgang og holdt unna for Loic Meillard og River Radamus i den avgjørende omgangen. Val d'Isère er en klassisk verdenscupskanse med lange tradisjoner i alpint.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/der-riesenslalom-der-maenner-in-val-disere-der-2-lauf-im-re-live,ski-alpin-riesenslalom-maenner-2-lauf-val-d-isere-re-live-100.html"
+  },
+  {
+   "id": 376783,
+   "publisert": "2026-12-12 07:55",
+   "publisert_iso": "2026-12-12T06:55:08.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Braathen vant i Val d'Isère til tross for store problemer i finalen",
+   "ingress": "Lucas Braathen sikret seieren i Val d'Isère til tross for flere utfordringer underveis i finalerunden.",
+   "spik": "Lucas Braathen vant slalåmrennet i Val d'Isère til tross for betydelige problemer i finalerunden. Braathen, som representerer Brasil etter å ha skiftet nasjonalitet fra Norge i 2023, har etablert seg som en av verdens beste tekniske alpinister og vant blant annet slalåmkula i 2021/22-sesongen. At han klarte å holde konkurrentene bak seg selv med feil i finalen, understreker den enorme marginen han for tiden har til resten av feltet.",
+   "utovere": [
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/braathen-v-val-d-iseru-zmagal-kljub-stevilnim-tezavam-v-finalu/803064"
+  },
+  {
+   "id": 376687,
+   "publisert": "2026-12-11 23:24",
+   "publisert_iso": "2026-12-11T22:24:40.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Cornelia Hütter innleder sesongen med seier i Beaver Creek",
+   "ingress": "Østerrikske Cornelia Hütter startet sesongen på beste vis med en triumf i Beaver Creek.",
+   "spik": "Østerrikske Cornelia Hütter innledet sesongen med seier i utforen på Birds of Prey-traseen i Beaver Creek, Colorado. Hütter er en av de mest meritterte fartskjørerne på kvinnesiden og har tidligere vunnet fartsdisiplinenes store krystallkule. Hun har imidlertid hatt perioder med skader som har bremset karrieren, og en slik sesongåpningsseier er et sterkt signal om at hun er tilbake på toppnivå.",
+   "utovere": [
+    "Cornelia Hütter"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/video/2026/cornelia-huetter-startet/"
+  },
+  {
+   "id": 376817,
+   "publisert": "2026-12-11 20:24",
+   "publisert_iso": "2026-12-11T19:24:31.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Utfor for kvinner i Beaver Creek – reprise",
+   "ingress": "Se utforrennet for kvinner i Beaver Creek på nytt.",
+   "spik": "Utforrennet for kvinner i Beaver Creek ble arrangert på den berømte «Birds of Prey»-løypen, med Cornelia Hütter og Allison Mollin på de to øverste pallplassene. Tyske Kira Weidle-Winkelmann og Emma Aicher deltok for DSV-laget, men ingen av dem nådde pallen. Beaver Creek er et av alpinsportens mest tradisjonsrike venue og markerer åpningen av fartssesongen i verdenscupen.",
+   "utovere": [
+    "Emma Aicher",
+    "Kira Weidle-Winkelmann"
+   ],
+   "land": [
+    "GER"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/abfahrt-der-frauen-in-beaver-creek-re-live,re-live-abfahrt-der-frauen-beaver-creek-100.html"
+  },
+  {
+   "id": 376818,
+   "publisert": "2026-12-11 20:14",
+   "publisert_iso": "2026-12-11T19:14:24.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Mollins magiske utfor på «Birds of Prey» – bare Hütter var raskere",
+   "ingress": "Mollin leverte en imponerende kjøring på «Birds of Prey»-løypen i Beaver Creek, men måtte se seg slått av Hütter.",
+   "spik": "Østerrikske Cornelia Hütter vant utforrennet for kvinner i Beaver Creek med tiden 1.06,82 minutter, mens amerikanske Allison Mollin overrasket med en sterk andreplass — hennes første pallplass i verdenscupen noensinne. Tsjekkiske Ester Ledecká tok tredjeplassen, 0,21 sekunder bak Hütter. For tyske Emma Aicher, som endte på 17. plass, var det en skuffende start på fartssesongen etter at hun sist sesong ble toer i utforklassementet.",
+   "utovere": [
+    "Cornelia Hütter",
+    "Emma Aicher",
+    "Kira Weidle-Winkelmann"
+   ],
+   "land": [
+    "AUT",
+    "GER"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/nur-huetter-besser-mollins-zauberfahrt-in-beaver-creek,beaver-creek-abfahrt-frauen-100.html"
+  },
+  {
+   "id": 376688,
+   "publisert": "2026-12-11 20:00",
+   "publisert_iso": "2026-12-11T19:00:57.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Hütter lever opp til favorittstempelet – seier i Beaver Creek",
+   "ingress": "Cornelia Hütter innfridde som favoritt og vant overbevisende i Beaver Creek.",
+   "spik": "Cornelia Hütter innfridde favorittstempelet og vant overbevisende i Beaver Creek, og markerte seg dermed som en av de store favorittene i fartsøvelsene denne sesongen. Den østerrikske alpinisten er kjent for sin aggressive kjørestil og tekniske presisjon i utfor og super-G. Beaver Creek er en klassisk åpningsarena for fartsalpinistene, og å vinne her er tradisjonelt sett på som et sterkt tegn på formen som vil prege resten av sesongen.",
+   "utovere": [
+    "Cornelia Hütter"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/cornelia-huetter-favoritin/"
+  },
+  {
+   "id": 376796,
+   "publisert": "2026-12-11 12:48",
+   "publisert_iso": "2026-12-11T11:48:47.000Z",
+   "kilde": "franceinfo",
+   "kilde_land": "FRA",
+   "tittel": "Legenden Marcel Hirscher forsøker nok et comeback i alpint",
+   "ingress": "Marcel Hirscher forsøker et nytt comeback i verdenscupen i alpint under rennet i Val d'Isère.",
+   "spik": "Marcel Hirscher forsøker nok et comeback i verdenscupen, denne gangen under storslalåmrennet i Val d'Isère. Den 37 år gamle østerrikeren, som nå konkurrerer for Nederland, avsluttet karrieren sin i 2019 etter å ha vunnet åtte sammenlagtseire i verdenscupen — en rekord ingen har slått. Hans første comeback ble avbrutt av et korsbåndbrudd under trening, og han har dermed vært borte i to år.",
+   "utovere": [
+    "Marcel Hirscher"
+   ],
+   "land": [
+    "NED"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/coupe-du-monde/la-legende-marcel-hirscher-tente-un-nouveau-retour-en-coupe-du-monde-de-ski-alpin-a-val-d-isere_8325060.html#xtor=RSS-3-%5Bsports%2Fsports-d-hiver%2Fski-alpin%5D"
+  },
   {
    "id": 374984,
    "publisert": "2026-12-10 20:45",
