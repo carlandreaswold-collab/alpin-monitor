@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-12T22:15:23.180Z",
- "antall": 1155,
+ "oppdatert": "2026-12-12T22:30:18.010Z",
+ "antall": 1156,
  "saker": [
+  {
+   "id": 381646,
+   "publisert": "2026-12-12 23:20",
+   "publisert_iso": "2026-12-12T22:20:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Haugan operert etter korsbåndskade",
+   "ingress": "Timon Haugan har gjennomgått operasjon etter å ha pådratt seg et korsbåndsbrudd. Det er en svært tøff beskjed å ta innover seg for den norske slalåmkjøreren.",
+   "spik": "Timon Haugan er operert etter å ha pådratt seg et korsbåndsbrudd i høyre kne under første omgang i storslalåm i Val d'Isère, og sesongen er over for den 30 år gamle slalåmkjøreren. Haugan hadde vist strålende form tidligere i vinter med en dubbel i Gurgl sammen med lagkamerat Solberg, og bar det røde startnummeret som leder i slalåmcupen. Fra sykehuset i Graz melder han at han allerede er motivert for å komme tilbake sterkere — men skaden betyr at han også går glipp av VM-sesongen han hadde sett frem til.",
+   "utovere": [
+    "Timon Haugan"
+   ],
+   "land": [
+    "NOR"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/haugan-e-un-verdetto-durissimo-da-accettare-timon-e-gia-stato-operato-per-la-rottura-del-crociato"
+  },
   {
    "id": 381515,
    "publisert": "2026-12-12 23:08",
