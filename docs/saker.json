@@ -1,7 +1,41 @@
 {
- "oppdatert": "2026-12-12T17:00:39.793Z",
- "antall": 1136,
+ "oppdatert": "2026-12-12T17:15:28.170Z",
+ "antall": 1138,
  "saker": [
+  {
+   "id": 378096,
+   "publisert": "2026-12-12 18:04",
+   "publisert_iso": "2026-12-12T17:04:34.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Austria binder trener Uhlig til langvarig kontrakt",
+   "ingress": "Det østerrikske alpinlandslaget sikrer seg trener Uhlig på en langsiktig avtale.",
+   "spik": "Dette handler ikke om alpint – artikkelen dreier seg om østerriksk fotball, nærmere bestemt Wiener Austria i Bundesliga. Treneren Max Uhlig, 33 år, har fått kontrakt til sommeren 2029 etter å ha stabilisert laget siden han tok over i slutten av oktober. Saken har ingen relevans for alpin ski og bør ikke brukes i en alpinsendig.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166224/"
+  },
+  {
+   "id": 378039,
+   "publisert": "2026-12-12 18:00",
+   "publisert_iso": "2026-12-12T17:00:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Hirschers comeback vekker oppsikt: – En tøff dag, men jeg er fornøyd",
+   "ingress": "Marcel Hirscher er tilbake og gjør seg klar for Gran Risa. Han beskriver comebacket som krevende, men er optimistisk.",
+   "spik": "Marcel Hirscher er tilbake i verdenscupen for andre gang etter at han opprinnelig la opp i 2019 – nå konkurrerer han for Nederland, landet til sin nederlandske mor. I storslalåmen i Val d'Isère, der han vant sitt aller første verdenscupløp for 17 år siden, gikk han glipp av finaleomgangen med kun 36 hundredeler. Om åtte dager er han ventet til Alta Badia, der han vant seks ganger på rad og dominerte som få andre. Hirscher har åtte verdenscupsesonger på rad med sammenlagttittelen på CV-en.",
+   "utovere": [
+    "Marcel Hirscher"
+   ],
+   "land": [
+    "NED"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/hirscher-e-il-nuovo-ritorno-che-fa-discutere-una-giornata-tosta-ma-sono-contento-ora-la-sua-gran-risa"
+  },
   {
    "id": 377888,
    "publisert": "2026-12-12 17:58",
