@@ -1,7 +1,27 @@
 {
- "oppdatert": "2026-12-13T21:00:52.177Z",
- "antall": 1205,
+ "oppdatert": "2026-12-13T21:15:26.095Z",
+ "antall": 1206,
  "saker": [
+  {
+   "id": 399372,
+   "publisert": "2026-12-13 22:10",
+   "publisert_iso": "2026-12-13T21:10:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Sofia og Marta feirer – Zenere: – Visste jeg tok en sjanse",
+   "ingress": "De italienske alpinistene jublet ved foten av Birds of Prey-løypen. Zenere innrømmet at hun tok en risiko, men tror hun kan prestere bedre.",
+   "spik": "Italia tok en imponerende 1-2 i super-G på Birds of Prey-løypen i Beaver Creek, der Sofia Goggia vant foran Marta Bassino. Laura Zenere, som feiret bursdag på løpsdagen, innrømmet at hun tok en taktisk sjanse, men at hun vet hun kan gjøre det bedre. Resultatet bekrefter Italias dominans i fartsdisiplinene denne sesongen, selv om Elena Curtoni kjørte ut og Laura Pirovano måtte nøye seg med en delt 12.-plass.",
+   "utovere": [
+    "Marta Bassino",
+    "Sofia Goggia"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/sofia-e-marta-ma-la-festa-e-di-tutte-le-azzurre-ai-piedi-della-birds-of-prey-zenere-so-che-posso-fare-di-piu-ma-oggi-l-ho-risch"
+  },
   {
    "id": 398799,
    "publisert": "2026-12-13 21:29",
