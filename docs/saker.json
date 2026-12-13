@@ -1,7 +1,30 @@
 {
- "oppdatert": "2026-12-13T10:00:25.945Z",
- "antall": 1166,
+ "oppdatert": "2026-12-13T10:15:23.721Z",
+ "antall": 1167,
  "saker": [
+  {
+   "id": 390420,
+   "publisert": "2026-12-13 11:02",
+   "publisert_iso": "2026-12-13T10:02:09.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Seiersduell i slalåm i Val d'Isère",
+   "ingress": "Det ventes en spennende duell om seieren i slalåmrennet i Val d'Isère.",
+   "spik": "I slalåmrennet i Val d'Isère leder sveitseren Loïc Meillard etter første omgang, med et forsprang på 0,24 sekunder til brasilianskfødte Lucas Pinheiro Braathen, mens norske Atle Lie McGrath ligger på tredjeplass, 0,77 sekunder bak. Val d'Isère er en av de mest tradisjonsrike alpinarenaene på verdenscupkalenderen, og løpet kjøres på den krevende Bellevarde-løypa. Østerrikernes beste etter første omgang er 25-årige Joshua Sturm på åttendeplass, som imponerte med startnummer 25 og sier han vil angripe enda mer i andre omgang.",
+   "utovere": [
+    "Atle Lie McGrath",
+    "Loïc Meillard",
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA",
+    "NOR",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166257/"
+  },
   {
    "id": 390323,
    "publisert": "2026-12-13 10:51",
