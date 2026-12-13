@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-13T07:30:11.652Z",
- "antall": 1160,
+ "oppdatert": "2026-12-13T07:45:22.038Z",
+ "antall": 1161,
  "saker": [
+  {
+   "id": 388634,
+   "publisert": "2026-12-13 08:10",
+   "publisert_iso": "2026-12-13T07:10:06.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Løypa Face de Bellevarde krevde sin pris",
+   "ingress": "Løypa Face de Bellevarde skapte store problemer og krevde en hard toll av utøverne.",
+   "spik": "Løypa Face de Bellevarde i Val d'Isère er en av de mest krevende nedfartene på verdenscupkalenderen, og skapte store problemer for utøverne under det siste rennet. Løypa er kjent for sin bratte og tekniske profil, med partier som stiller ekstreme krav til både teknikk og fysikk. Val d'Isère er en klassisk åpningsarena for alpinsesongen, og Face de Bellevarde har historisk sett ført til mange fall og utglidninger. Artikkelteksten gir få konkrete detaljer, men tittelen antyder at løypa påførte utøverne betydelige skader eller startnedfall.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/proga-face-de-bellevarde-terjala-hud-davek/803126"
+  },
   {
    "id": 388149,
    "publisert": "2026-12-13 08:10",
@@ -125,7 +140,9 @@
     "NOR"
    ],
    "kategori": "",
-   "flere_kilder": [],
+   "flere_kilder": [
+    "SkinEWS"
+   ],
    "url": "https://www.vg.no/sport/i/Lonv7x/sesongen-over-for-timon-haugan?utm_medium=rss"
   },
   {
