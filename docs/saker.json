@@ -1,7 +1,41 @@
 {
- "oppdatert": "2026-12-13T15:45:16.597Z",
- "antall": 1183,
+ "oppdatert": "2026-12-13T16:00:39.726Z",
+ "antall": 1185,
  "saker": [
+  {
+   "id": 394922,
+   "publisert": "2026-12-13 16:51",
+   "publisert_iso": "2026-12-13T15:51:50.000Z",
+   "kilde": "Expressen",
+   "kilde_land": "SWE",
+   "tittel": "Lindsey Vonn operert for hudkreft",
+   "ingress": "Alpin-legenden Lindsey Vonn har gjennomgått en operasjon etter å ha fått påvist hudkreft.",
+   "spik": "Lindsey Vonn har gjennomgått en operasjon etter å ha fått påvist hudkreft på øyelokket, noe hun selv delte på Instagram. 40-åringen skriver at en føflekk viste seg å inneholde kreftceller som måtte fjernes umiddelbart, og at hun nå er i bedring. Nyheten kommer etter et allerede tøft år for Vonn, som pådro seg et alvorlig kneskade og beinbrudd under årets vinter-OL. Amerikaneren, som har 84 verdenscupseire og er en av tidenes mest dekorerte alpinister, avslutter med at hun gleder seg til 2027 er over.",
+   "utovere": [
+    "Lindsey Vonn"
+   ],
+   "land": [
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.expressen.se/sport/alpint/lindsey-vonn-opererad-for-hudcancer/"
+  },
+  {
+   "id": 394829,
+   "publisert": "2026-12-13 16:50",
+   "publisert_iso": "2026-12-13T15:50:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Slalåm under lysene i Courchevel 22. desember bekreftet av FIS",
+   "ingress": "FIS bekrefter at slalåmrennet i Courchevel, som arrangeres ved Stade Emile-Allais under kunstig belysning, går som planlagt 22. desember.",
+   "spik": "FIS bekrefter at kveldenes slalåmrenn for kvinner i Courchevel går som planlagt 22. desember på Stade Emile-Allais, etter at snøkontrollen ble godkjent. Det blir årets fjerde slalåmrenn i verdenscupen for kvinner, og rennet arrangeres med kunstig belysning — innklemt mellom to andre nattlige herrearrangementer i Alta Badia og Madonna di Campiglio. Courchevel er en klassisk stopp for de beste slalåmkjørerne, og Mikaela Shiffrin har historisk sett dominert her, men det er ennå usikkert om hun stiller til start denne sesongen.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/courchevel-e-lo-slalom-sotto-le-luci-della-stade-emile-allais-tutto-confermato-dalla-fis-per-il-22-dicembre"
+  },
   {
    "id": 394451,
    "publisert": "2026-12-13 16:25",
