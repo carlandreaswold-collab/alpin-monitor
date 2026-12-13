@@ -1,7 +1,43 @@
 {
- "oppdatert": "2026-12-13T09:30:28.177Z",
- "antall": 1162,
+ "oppdatert": "2026-12-13T09:45:25.412Z",
+ "antall": 1164,
  "saker": [
+  {
+   "id": 390140,
+   "publisert": "2026-12-13 10:44",
+   "publisert_iso": "2026-12-13T09:44:18.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Herreslalåm i Val d'Isère – 1. omgang i re-live",
+   "ingress": "Se første omgang av herreslalåmen i Val d'Isère i re-live.",
+   "spik": "Herreslalåmen i Val d'Isère er tredje slalåmrenn i denne verdenscupsesongen. Val d'Isère er et av de mest tradisjonsrike alpinstedene på kalenderen, og Face de Bellevarde-løypa er kjent for å stille store krav til de tekniske utøverne. Re-livet ble sendt 13. desember 2026.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/slalom-der-maenner-in-val-disere-1-lauf-im-re-live,re-live-slalom-val-d-isere-durchgang-1-100.html"
+  },
+  {
+   "id": 389997,
+   "publisert": "2026-12-13 10:30",
+   "publisert_iso": "2026-12-13T09:30:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Meillard imponerer i Val d'Isère – jevnt duell i slalåmen, Vinatzer skuffer",
+   "ingress": "Loïc Meillard viste storklasse i Val d'Isère, men Pinheiro holder seg tett innpå. Vinatzer leverte under forventningene.",
+   "spik": "Loïc Meillard gikk til topps etter første omgang av slalåmen i Val d'Isère og ledet med 24 hundredeler foran Lucas Pinheiro Braathen, som dagen før vant storslalåmen. De to olympiske mesterne i de tekniske disiplinene dominerte en krevende og svingrik løype på Face de Bellevarde, mens italienske Alex Vinatzer skuffet med over to sekunders tap til Meillard. Henrik Kristoffersen og Clément Noël slet også, mens Atle Lie McGrath lå under ett sekund bak lederen.",
+   "utovere": [
+    "Alex Vinatzer",
+    "Loïc Meillard"
+   ],
+   "land": [
+    "ITA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/pure-class-meillard-a-val-d-isere-ma-pinheiro-e-sempre-li-che-duello-in-slalom-vinatzer-delude"
+  },
   {
    "id": 388634,
    "publisert": "2026-12-13 08:10",
