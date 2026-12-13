@@ -1,7 +1,93 @@
 {
- "oppdatert": "2026-12-13T19:30:41.741Z",
- "antall": 1196,
+ "oppdatert": "2026-12-13T19:45:42.369Z",
+ "antall": 1200,
  "saker": [
+  {
+   "id": 398282,
+   "publisert": "2026-12-13 20:40",
+   "publisert_iso": "2026-12-13T19:40:59.000Z",
+   "kilde": "VG",
+   "kilde_land": "NOR",
+   "tittel": "Fransk alpinprofil med stygt fall – Vickhoff Lie nær pallen",
+   "ingress": "",
+   "spik": "Den franske alpinstjernen Romane Miradoli pådro seg tilsynelatende en alvorlig kneskade etter et stygt fall i super-G i Beaver Creek, og ble fraktet ned på båre. 32-åringen tok sølv i super-G under OL tidligere i år og har fem pallplasser i verdenscupen. Kajsa Vickhoff Lie imponerte med 4.-plass i sitt comeback etter kneskade, bare 40 hundredeler bak Ariane Rädler på tredjeplass. Sofia Goggia vant rennet foran landskvinnen Marta Bassino.",
+   "utovere": [
+    "Kajsa Vickhoff Lie",
+    "Romane Miradoli"
+   ],
+   "land": [
+    "FRA",
+    "NOR"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.vg.no/sport/i/1v7PPX/fransk-alpinprofil-med-stygt-fall-vickhoff-lie-naer-pallen?utm_medium=rss"
+  },
+  {
+   "id": 398246,
+   "publisert": "2026-12-13 20:40",
+   "publisert_iso": "2026-12-13T19:40:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Vill super-G på Birds of Prey! Goggia feiler, redder seg og triumferer – Bassino nummer to",
+   "ingress": "Sofia Goggia vant et dramatisk super-G-renn på Birds of Prey til tross for en stor feil underveis, mens Marta Bassino fulgte opp med andreplass.",
+   "spik": "Sofia Goggia vant et kaotisk super-G på Birds of Prey i Beaver Creek og tok dermed sin 30. verdenscupseier i karrieren. Den italienske stjernen reddet seg etter en stor feil øverst i løypen og slo landsvinne Marta Bassino med 15 hundredeler. Rennet ble preget av flere utforkjøringer i samme sving øverst, blant annet Cornelia Hütter, Miradoli og Robinson, mens Italia plasserte hele fem utøvere blant de tolv beste.",
+   "utovere": [
+    "Alice Robinson",
+    "Cornelia Hütter",
+    "Emma Aicher",
+    "Marta Bassino",
+    "Romane Miradoli",
+    "Sofia Goggia"
+   ],
+   "land": [
+    "AUT",
+    "FRA",
+    "GER",
+    "ITA",
+    "NZL"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/super-g-pazzesco-sulla-birds-of-prey-goggia-sbaglia-si-salva-e-trionfa-aprendo-la-doppietta-con-bassino"
+  },
+  {
+   "id": 398397,
+   "publisert": "2026-12-13 20:37",
+   "publisert_iso": "2026-12-13T19:37:42.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Super-G for kvinner i Beaver Creek – re-live",
+   "ingress": "Se høydepunktene fra super-G-rennet for kvinner i Beaver Creek.",
+   "spik": "Beaver Creek arrangerte super-G for kvinner som avslutning på et fartshelg på den berømte Birds of Prey-løypen i Colorado. Rennet er en del av verdenscupkalenderen der de beste fartskvinnene møtes tidlig i sesongen. Beaver Creek har vært et fast innslag i verdenscupen i flere tiår og er kjent for teknisk krevende og raske løyper.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/super-g-der-frauen-in-beaver-creek-re-live,re-live-super-g-frauen-beaver-creek-100.html"
+  },
+  {
+   "id": 398302,
+   "publisert": "2026-12-13 20:35",
+   "publisert_iso": "2026-12-13T19:35:43.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Rädler på pallen etter Goggias super-G-seier",
+   "ingress": "Goggia tok seieren i super-G, mens Rädler sikret seg en pallplass i det samme rennet.",
+   "spik": "Østerrikske Ariane Rädler sikret tredjeplass i super-G i Beaver Creek, 0,19 sekunder bak vinneren Sofia Goggia. For 31-åringen var det kun hennes tredje pallplass i verdenscupen — begge de to foregående var også tredjepalasser, i Beaver Creek i 2024 og i Altenmarkt-Zauchensee i januar 2022. Rädler er lagskamerat med Katharina Huber og vant lag-OL-gull i Cortina 2026, men individuelle toppresultater har vært sjeldne.",
+   "utovere": [
+    "Cornelia Hütter",
+    "Marta Bassino",
+    "Sofia Goggia"
+   ],
+   "land": [
+    "AUT",
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166285/"
+  },
   {
    "id": 398149,
    "publisert": "2026-12-13 20:28",
