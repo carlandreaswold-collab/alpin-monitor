@@ -1,6 +1,6 @@
 {
- "oppdatert": "2026-12-13T14:15:14.366Z",
- "antall": 1181,
+ "oppdatert": "2026-12-13T14:30:36.938Z",
+ "antall": 1182,
  "saker": [
   {
    "id": 393132,
@@ -411,6 +411,25 @@
     "ORF Sport"
    ],
    "url": "https://www.rtvslo.si/sport/smola-meillarda-na-jubilejnem-slalomu-braathen-do-dvojcka-zmag-v-val-d-iseru/803126"
+  },
+  {
+   "id": 393811,
+   "publisert": "2026-12-13 08:10",
+   "publisert_iso": "2026-12-13T07:10:06.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Braathen tok unik dobbeltseier: – Skisport er showbusiness!",
+   "ingress": "Lucas Braathen sikret seg en unik dobbeltseier og fastslo etterpå at skisport handler om underholdning.",
+   "spik": "Lucas Braathen tok en unik dobbeltseier i alpint og uttalte etterpå at skisport handler om underholdning og showbusiness. Braathen, som byttet nasjonalitet fra Norge til Brasil, har etablert seg som en av verdens beste slalåm- og storslalåmkjørere og er kjent for sin fargerike personlighet og forkjærlighet for å underholde publikum. Han vant sitt første VM-gull for Brasil i 2025 og har konsekvent utfordret konvensjonene i alpinsporten både på og utenfor pisten.",
+   "utovere": [
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/braathen-do-edinstvenega-dvojcka-zmag-smucanje-je-sovbiznis/803126"
   },
   {
    "id": 388149,
