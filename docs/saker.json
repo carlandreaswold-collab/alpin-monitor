@@ -1,7 +1,31 @@
 {
- "oppdatert": "2026-12-13T15:15:14.422Z",
- "antall": 1182,
+ "oppdatert": "2026-12-13T15:30:21.713Z",
+ "antall": 1183,
  "saker": [
+  {
+   "id": 394451,
+   "publisert": "2026-12-13 16:25",
+   "publisert_iso": "2026-12-13T15:25:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Braathen i storform: «Jeg kan ikke tro det»",
+   "ingress": "Lucas Braathen imponerte stort og kunne knapt tro sitt eget resultat, til stor begeistring for tilskuerne.",
+   "spik": "Lucas Braathen vant slalåmrennet i Val d'Isère og kunne knapt tro sitt eget resultat etter en imponerende prestasjon på den krevende Face de Bellevarde-løypa. Seieren var hans andre strake i Val d'Isère denne helgen, og den øker forspranget hans til regjerende verdenscupkonge Marco Odermatt til 168 poeng i sammendraget. Braathen, som byttet nasjonalitet fra Norge til Brasil i 2023, er nå en av de mest skremmende utfordrerne i det tekniske disiplinene og har etablert seg som en reell sammenlagsfavoritt denne sesongen.",
+   "utovere": [
+    "Antoine Azzolin",
+    "Lucas Braathen",
+    "Marco Odermatt",
+    "Victor Muffat-Jeandet"
+   ],
+   "land": [
+    "BRA",
+    "FRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/un-braathen-cosi-e-da-impazzire-non-ci-posso-credere-azzolin-folle-che-bella-l-emozione-di-vmj"
+  },
   {
    "id": 393132,
    "publisert": "2026-12-13 14:50",
