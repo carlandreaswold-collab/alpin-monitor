@@ -1,6 +1,6 @@
 {
- "oppdatert": "2026-12-13T19:45:42.369Z",
- "antall": 1200,
+ "oppdatert": "2026-12-13T20:00:24.728Z",
+ "antall": 1201,
  "saker": [
   {
    "id": 398282,
@@ -273,6 +273,25 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/na-zahtevnem-superveleslalomu-trenutno-v-vodstvu-goggia/803169"
+  },
+  {
+   "id": 398553,
+   "publisert": "2026-12-13 17:29",
+   "publisert_iso": "2026-12-13T16:29:42.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Goggia bekreftet sin dominans i krevende super-G",
+   "ingress": "Sofia Goggia befestet sin posisjon fra fjorårssesongen med seier i en krevende super-G.",
+   "spik": "Sofia Goggia bekreftet sin dominerende form med seier i en krevende super-G. Den italienske alpinisten er en av de fremste utøverne i de raske grenene, og har vunnet verdenscupen i utfor tre ganger. Goggia er kjent for sin aggressive kjørestil og evne til å prestere på teknisk utfordrende løyper. Hun har også vunnet olympisk gull i utfor, i Pyeongchang 2018, og er regnet som en av de mest vindende alpinistene i sin generasjon.",
+   "utovere": [
+    "Sofia Goggia"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/na-zahtevnem-superveleslalomu-goggia-potrdila-primat-iz-lanske-sezone/803169"
   },
   {
    "id": 395243,
