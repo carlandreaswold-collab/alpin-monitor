@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-13T21:45:15.014Z",
- "antall": 1206,
+ "oppdatert": "2026-12-13T22:00:26.431Z",
+ "antall": 1207,
  "saker": [
+  {
+   "id": 399945,
+   "publisert": "2026-12-13 22:50",
+   "publisert_iso": "2026-12-13T21:50:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Ny skade: Miradoli har brukket leggen",
+   "ingress": "Romane Miradoli har pådratt seg et tibiabrudd i en ny skade. De neste stegene vil bli vurdert i Lyon.",
+   "spik": "Romane Miradoli har brukket leggen etter en stygg ulykke i super-G i Beaver Creek, og en første undersøkelse ved sykehuset i Vail antydet at sesongen kan være over. Den franske utøveren er regjerendeolympisk sølvmedaljevinner i super-G fra Beijing 2022, og en skade av denne typen er et hardt slag for et av Frankrikes største navn i tekniske og fartsdisipliner. En avgjørende spesialistvurdering hos dr. Sonnery-Cottet i Lyon vil gi svar på veien videre. Skaden kommer i en sesong som allerede har vært preget av et usedvanlig høyt antall alvorlige skader på Verdenscup-nivå.",
+   "utovere": [
+    "Romane Miradoli"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/infortuni-in-serie-siamo-stufi-per-romane-miradoli-c-e-la-frattura-della-tibia-a-lione-si-valuteranno-i-prossimi-passi"
+  },
   {
    "id": 399372,
    "publisert": "2026-12-13 22:10",
