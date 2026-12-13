@@ -1,7 +1,41 @@
 {
- "oppdatert": "2026-12-13T13:00:54.736Z",
- "antall": 1175,
+ "oppdatert": "2026-12-13T13:15:36.154Z",
+ "antall": 1177,
  "saker": [
+  {
+   "id": 392718,
+   "publisert": "2026-12-13 14:04",
+   "publisert_iso": "2026-12-13T13:04:10.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Straßer: – En vanskelig fase jeg er i",
+   "ingress": "Den østerrikske alpinisten Linus Straßer innrømmer at han befinner seg i en krevende periode i karrieren.",
+   "spik": "Linus Straßer innrømmer selv at han er inne i en vanskelig periode etter slalåmrennet i Val d'Isère. Den tyske alpinisten – ikke østerriksk som sammendraget antyder – er en av de mer etablerte slalåmkjørerne på verdenscupturen og har tidligere vunnet verdenscuprenn i disiplinen. Straßer har slitt med å gjenskape toppformen fra sine beste sesonger, og en slik åpen innrømmelse fra utøveren selv understreker alvoret i situasjonen.",
+   "utovere": [
+    "Linus Straßer"
+   ],
+   "land": [
+    "GER"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/video/strasser-schwierige-phase-in-der-ich-bin,video-ski-alpin-slalom-maenner-interview-strasser-100.html"
+  },
+  {
+   "id": 392719,
+   "publisert": "2026-12-13 14:03",
+   "publisert_iso": "2026-12-13T13:03:57.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Herrenes slalåm i Val d'Isère – 2. omgang i re-live",
+   "ingress": "Se andreomngang fra herrenes slalåmrenn i Val d'Isère på nytt i re-live.",
+   "spik": "Herrenes slalåm i Val d'Isère er en av de klassiske øvelsene på verdenscupkalenderen, kjørt på den tradisjonsrike Face de Bellevarde-løypen i de franske alpene. Val d'Isère har vært fast post på programmet i desember i årevis og markerer gjerne tidlig sesongtest for slalåmspesialistene. Rennet samler verdens beste slalåmkjørere og gir et tidlig bilde av formen og hierarkiet blant eliten i det som er en av alpinens mest tekniske og krevende disipliner.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/slalom-der-maenner-in-val-disere-2-lauf-im-re-live,re-live-slalom-val-d-isere-durchgang-2-100.html"
+  },
   {
    "id": 392514,
    "publisert": "2026-12-13 13:59",
