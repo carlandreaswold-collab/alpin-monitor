@@ -1,7 +1,31 @@
 {
- "oppdatert": "2026-12-13T13:30:38.146Z",
- "antall": 1179,
+ "oppdatert": "2026-12-13T13:45:24.767Z",
+ "antall": 1180,
  "saker": [
+  {
+   "id": 392925,
+   "publisert": "2026-12-13 14:32",
+   "publisert_iso": "2026-12-13T13:32:39.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Braathen feier med seg Val d'Isère – fransk dobbel på pallen",
+   "ingress": "Lucas Pinheiro Braathen vant begge rennene i Val d'Isère, mens Azzolin og Muffat-Jeandet sikret dobbel pallplass for Frankrike.",
+   "spik": "Lucas Pinheiro Braathen vant begge rennene i Val d'Isère denne helgen – lørdag i storslalåm og søndag i slalåm – og befester dermed posisjonen som en av verdens beste allround-teknikere. Braathen, som byttet nasjonalitet fra Norge til Brasil i 2023, har siden comeback-et i Alpincupen tatt seg raskt tilbake til toppen av verdenstoppen. På pallen i søndagens slalåm fulgte Antoine Azzolin, som slo seg frem fra 29. plass i første omgang, og 37 år gamle veteran Victor Muffat-Jeandet, som klatret fra 18. plass. Ledende etter første omgang, Loïc Meillard, kjørte ut i sikte av mål.",
+   "utovere": [
+    "Antoine Azzolin",
+    "Loïc Meillard",
+    "Lucas Braathen",
+    "Victor Muffat-Jeandet"
+   ],
+   "land": [
+    "BRA",
+    "FRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/lucas-pinheiro-braathen-sweeps-val-disere-azzolin-and-muffat-jeandet-podium-for-france/"
+  },
   {
    "id": 392828,
    "publisert": "2026-12-13 14:23",
