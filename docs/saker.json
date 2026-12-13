@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-13T11:15:28.569Z",
- "antall": 1168,
+ "oppdatert": "2026-12-13T11:30:20.873Z",
+ "antall": 1169,
  "saker": [
+  {
+   "id": 391278,
+   "publisert": "2026-12-13 12:25",
+   "publisert_iso": "2026-12-13T11:25:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Kastlunger åpner, Meillard avslutter foran Pinheiro Braathen i avgjørende omgang på Face de Bellevarde",
+   "ingress": "Den avgjørende omgangen på Face de Bellevarde startet klokken 13.00, med Kastlunger som åpner og Meillard som avslutter tett fulgt av Pinheiro Braathen.",
+   "spik": "Den avgjørende omgangen i slalåmen i Val d'Isère på Face de Bellevarde startet klokken 13.00, med italienske Tobias Kastlunger som åpner og sveitsiske Loïc Meillard som leder etter første omgang – tett fulgt av Lucas Pinheiro Braathen. Meillard leder foran Pinheiro Braathen med et visst forsprang, mens Atle Lie McGrath ligger som nummer tre, 77 hundredeler bak lederen. McGrath jakter sitt første pallplass denne sesongen, mens Meillard – olympisk mester – søker sin første verdenscupseier etter hele fire pallplasseringer.",
+   "utovere": [
+    "Loïc Meillard",
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/alle-1300-la-manche-decisiva-sulla-face-de-bellevarde-kastlunger-apre-meillard-chiude-tallonato-da-pinheiro-braathen"
+  },
   {
    "id": 390729,
    "publisert": "2026-12-13 11:35",
