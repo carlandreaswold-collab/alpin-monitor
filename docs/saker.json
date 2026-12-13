@@ -1,7 +1,37 @@
 {
- "oppdatert": "2026-12-13T16:30:20.644Z",
- "antall": 1186,
+ "oppdatert": "2026-12-13T16:45:32.210Z",
+ "antall": 1188,
  "saker": [
+  {
+   "id": 395489,
+   "publisert": "2026-12-13 17:33",
+   "publisert_iso": "2026-12-13T16:33:01.000Z",
+   "kilde": "Expressen",
+   "kilde_land": "SWE",
+   "tittel": "Gabriel Kohonen ble psyket opp midt i SVT-intervjuet",
+   "ingress": "Den svenske alpinisten Gabriel Kohonen lot seg psyke opp mens han ble intervjuet av SVT.",
+   "spik": "Dette handler ikke om alpint, men om innebandyspilleren Gabriel Kohonen og VM-finalen i innebandy. Artikkelen omhandler hvordan tsjekkiske fans forsøkte å psyke ut den svenske stjernen under et SVT-intervju rett foran den tsjekkiske supporterklakken. Kohonen, som er sønn av den finske innebandylegenden Mika Kohonen, beskrev selv situasjonen som «helt perfekt» og hadde i forkant forberedt seg mentalt på å bli en stor målskive under VM i Tammerfors.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.expressen.se/sport/innebandy/gabriel-kohonen-psykad-mitt-under-svt-intervjun/"
+  },
+  {
+   "id": 395509,
+   "publisert": "2026-12-13 17:29",
+   "publisert_iso": "2026-12-13T16:29:42.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Sesongens første super-G på programmet",
+   "ingress": "Alpinsesongen sparkes i gang med åpningens superfeleslalåm denne helgen.",
+   "spik": "Årets første super-G i verdenscupen sparker alpinsesongen i gang denne helgen. Super-G er en fartsdisiplin som kombinerer elementer fra utfor og storslalåm, og åpningsrennene setter gjerne tonen for hvilke utøvere som er i form tidlig i sesongen. Artikkelteksten er på slovensk og gir begrensede detaljer, men rennet ser ut til å være omtalt av RTV Slovenija, noe som kan tyde på slovensk interesse – muligens knyttet til utøvere som Ilka Štuhec eller andre slovenske fartskjørere.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/na-sporedu-uvodni-superveleslalom-sezone/803169"
+  },
   {
    "id": 395243,
    "publisert": "2026-12-13 17:07",
