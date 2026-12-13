@@ -1,7 +1,45 @@
 {
- "oppdatert": "2026-12-13T09:45:25.412Z",
- "antall": 1164,
+ "oppdatert": "2026-12-13T10:00:25.945Z",
+ "antall": 1166,
  "saker": [
+  {
+   "id": 390323,
+   "publisert": "2026-12-13 10:51",
+   "publisert_iso": "2026-12-13T09:51:09.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Oppsummering av kvinnenes utfor i Beaver Creek",
+   "ingress": "Her er oppsummeringen fra kvinnenes utforrennet i Beaver Creek.",
+   "spik": "Kvinner kjørte utfor i Beaver Creek som del av verdenscupkalenderen i desember 2026. Beaver Creek i Colorado er et av de mest tradisjonsrike utforstedene i verdenscupen og har vært fast vertskap for både damer og herrer i flere tiår. Løypen Birds of Prey for menn er verdens mest kjente, men dame-utforen på samme anlegg byr også på teknisk krevende terreng og høy fart.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/abfahrt-der-frauen-in-beaver-creek-die-zusammefassung,abfahrt-der-frauen-beaver-creek-zsfg-100.html"
+  },
+  {
+   "id": 390196,
+   "publisert": "2026-12-13 10:50",
+   "publisert_iso": "2026-12-13T09:50:57.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Meillard leder etter første omgang i Val d'Isère",
+   "ingress": "Loic Meillard gikk til pause som leder i Val d'Isère.",
+   "spik": "Sveitseren Loic Meillard ledet etter første omgang i verdenscupslalomen i Val d'Isère, 0,24 sekunder foran brasilianske Lucas Pinheiro Braathen, med norske Atle Lie McGrath på tredjeplass. Meillard, som er regjerande slalomverdensmester og olympisk mester, bekreftet dermed formen han viste i helgens storslalåm. Braathen, som leder totalverdenscupen, og McGrath utgjør tøff konkurranse, og de to var også de raskeste i lørdagens storslalåm – nå bare i omvendt rekkefølge.",
+   "utovere": [
+    "Atle Lie McGrath",
+    "Loïc Meillard",
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA",
+    "NOR",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/meillard-disere-mittagspause/"
+  },
   {
    "id": 390140,
    "publisert": "2026-12-13 10:44",
