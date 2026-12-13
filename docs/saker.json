@@ -1,7 +1,89 @@
 {
- "oppdatert": "2026-12-13T20:15:11.351Z",
- "antall": 1201,
+ "oppdatert": "2026-12-13T20:30:54.961Z",
+ "antall": 1205,
  "saker": [
+  {
+   "id": 398799,
+   "publisert": "2026-12-13 21:29",
+   "publisert_iso": "2026-12-13T20:29:08.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Goggia vant super-G i Birds of Prey – Hurt, Wiles og Shiffrin imponerte",
+   "ingress": "Sofia Goggia tok seieren i Stifel Birds of Prey super-G, mens amerikanske Hurt, Wiles og Shiffrin leverte sterke resultater.",
+   "spik": "Sofia Goggia vant åpningsrennet i damenes verdenscup super-G på Birds of Prey i Beaver Creek, med Marta Bassino på andreplass og østerrikske Ariane Rädler på tredje. Amerikanske A.J. Hurt overrasket med fjerdeplass iført startnummer 50, mens Jacqueline Wiles satte personlig rekord i super-G og Mikaela Shiffrin leverte en topp-10-plassering i det som markedsføres som hennes satsing på fartsdisiplinene. Hele seks utøvere fra det amerikanske landslaget hentet verdencuppoeng foran hjemmepublikum.",
+   "utovere": [
+    "AJ Hurt",
+    "Marta Bassino",
+    "Mikaela Shiffrin",
+    "Sofia Goggia"
+   ],
+   "land": [
+    "ITA",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/stifel-birds-of-prey-super-g-goggia-hurt-2026/"
+  },
+  {
+   "id": 398835,
+   "publisert": "2026-12-13 21:20",
+   "publisert_iso": "2026-12-13T20:20:21.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Goggia tok sin 30. verdenscupseier i Beaver Creek",
+   "ingress": "Sofia Goggia raste til sin 30. verdenscupseier i super-G i Beaver Creek.",
+   "spik": "Sofia Goggia tok sin 30. verdenscupseier i super-G på Birds of Prey-løypen i Beaver Creek, foran landslagskollega Marta Bassino og østerrikske Ariane Rädler. Den 34 år gamle italieneren er en av de mest dominerende fartskjørerne i moderne alpinhistorie, med olympisk gull i utfor fra Pyeongchang 2018. Seieren bekrefter at Goggia fortsatt er en kraft å regne med i verdenscupen, til tross for alderen og en rekke skader gjennom karrieren.",
+   "utovere": [
+    "Marta Bassino",
+    "Sofia Goggia"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/video/2026/goggia-beaver-weltcup/"
+  },
+  {
+   "id": 398819,
+   "publisert": "2026-12-13 21:20",
+   "publisert_iso": "2026-12-13T20:20:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Goggia etter super-G-seieren: – Trodde ikke jeg ville se grønt lys",
+   "ingress": "Sofia Goggia åpnet seg etter sin overraskende super-G-seier, mens Marta Bassino gledet seg over comebacket til pallen.",
+   "spik": "Sofia Goggia sa hun knapt hadde trodd hun ville se grønt lys etter det hun selv beskrev som et av de villeste rennene i hele sin verdenscupkarriere. Med startnummer 10 slo hun landslagskollega Marta Bassino med 0,15 sekunder og rundet opp til 30 verdenscupseirer totalt. Bassino på sin side gledet seg over comebacket til pallen etter tre år uten pallplass og en tøff periode med materialskifte og skade — et dobbelt italiensk gjennombrudd i Beaver Creek.",
+   "utovere": [
+    "Marta Bassino",
+    "Sofia Goggia"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/non-pensavo-proprio-di-vedere-la-luce-verde-parla-goggia-dopo-il-suo-pazzo-super-g-marta-sei-tornata-mi-hanno-ricordato-i-3-ann"
+  },
+  {
+   "id": 398893,
+   "publisert": "2026-12-13 21:15",
+   "publisert_iso": "2026-12-13T20:15:22.000Z",
+   "kilde": "SVT Sport",
+   "kilde_land": "SWE",
+   "tittel": "Skremmende bilder: Miradoli i voldsom krasj i super-G",
+   "ingress": "Franske Romane Miradoli var involvert i en dramatisk og voldsom krasj under damenes super-G.",
+   "spik": "Franske Romane Miradoli var involvert i en dramatisk krasj under damenes super-G i Beaver Creek, der hun med startnummer åtte smalt voldsomt inn i sikkerhetsnettene etter et feilskjær tidlig i rennet. 32-åringen lå urørlig og måtte fraktes ned løypen med akepulk, og rennet ble midlertidig stoppet. Miradoli har tidligere vist stor klasse i fartsdisiplinene, med VM-gull i kombinasjon fra Courchevel/Méribel i 2023, noe som gjør krasjen ekstra urovekkende for det franske alpinmiljøet.",
+   "utovere": [
+    "Romane Miradoli"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.svt.se/sport/alpint/otacka-bilder-i-damernas-super-g-romane-miradoli-i-valdsam-krasch"
+  },
   {
    "id": 398282,
    "publisert": "2026-12-13 20:40",
