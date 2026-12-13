@@ -1,7 +1,31 @@
 {
- "oppdatert": "2026-12-13T18:00:13.616Z",
- "antall": 1191,
+ "oppdatert": "2026-12-13T18:15:24.279Z",
+ "antall": 1192,
  "saker": [
+  {
+   "id": 396552,
+   "publisert": "2026-12-13 19:11",
+   "publisert_iso": "2026-12-13T18:11:45.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Braathen nøt godt av Meillards uhell",
+   "ingress": "Lucas Pinheiro Braathen dro fordel av Loic Meillards uflaks og styrket sin posisjon i konkurransen.",
+   "spik": "Lucas Pinheiro Braathen vant slalåmen i Val d'Isère etter at Loic Meillard falt like før mål da han var på vei mot seieren. Braathen, som representerer Brasil etter å ha skiftet nasjonalitet fra Norge i 2023, tok dermed en noe heldig, men likevel tellende Verdenscup-seier. Meillard fra Sveits er en av de sterkeste allround-kjørerne i alpint og hadde kontroll på løpet helt til ulykken skjedde. Antoine Azzolin og Victor Muffat-Jeandet fra Frankrike fullførte pallen.",
+   "utovere": [
+    "Antoine Azzolin",
+    "Loïc Meillard",
+    "Lucas Braathen",
+    "Victor Muffat-Jeandet"
+   ],
+   "land": [
+    "BRA",
+    "FRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/video/2026/pinheiro-profitiert-meillards/"
+  },
   {
    "id": 396156,
    "publisert": "2026-12-13 18:30",
