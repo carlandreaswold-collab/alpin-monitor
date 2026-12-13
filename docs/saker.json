@@ -1,6 +1,6 @@
 {
- "oppdatert": "2026-12-13T18:45:11.443Z",
- "antall": 1192,
+ "oppdatert": "2026-12-13T19:00:24.886Z",
+ "antall": 1193,
  "saker": [
   {
    "id": 396552,
@@ -108,6 +108,25 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/na-sporedu-uvodni-superveleslalom-sezone/803169"
+  },
+  {
+   "id": 397220,
+   "publisert": "2026-12-13 17:29",
+   "publisert_iso": "2026-12-13T16:29:42.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Goggia leder i krevende super-G",
+   "ingress": "Sofia Goggia leder an i en krevende super-G-konkurranse.",
+   "spik": "Sofia Goggia leder an i en krevende super-G-konkurranse. Den italienske alpinisten er en av verdens beste i de raske grenene og har vunnet verdenscupen i utfor tre ganger samt olympisk gull i utfor fra Pyeongchang 2018. Goggia er kjent for sin aggressive kjørestil og evne til å prestere på teknisk utfordrende løyper. Hun har i karrieren vunnet over 20 verdenscuprenn og regnes konsekvent blant favorittene i super-G og utfor.",
+   "utovere": [
+    "Sofia Goggia"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/na-zahtevnem-superveleslalomu-trenutno-v-vodstvu-goggia/803169"
   },
   {
    "id": 395243,
