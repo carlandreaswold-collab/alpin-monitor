@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-13T07:00:13.775Z",
- "antall": 1159,
+ "oppdatert": "2026-12-13T07:15:22.624Z",
+ "antall": 1160,
  "saker": [
+  {
+   "id": 388149,
+   "publisert": "2026-12-13 08:10",
+   "publisert_iso": "2026-12-13T07:10:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Slalomtid i Val d'Isère: Kristoffersen åpner første omgang klokken 10.00",
+   "ingress": "Slalomrennet i Val d'Isère starter klokken 10.00, med Henrik Kristoffersen tidlig i startfeltet. Vinatzer stiller med startnummer 10 og ingenting å tape.",
+   "spik": "Slalomrennet i Val d'Isère starter klokken 10.00, og Henrik Kristoffersen er tidlig ute i startfeltet. Rennet går uten Timon Haugan, som pådro seg et korsbåndbrudd under mandagens storslalåm og dermed er ute for sesongen — han skulle ellers ha kjørt med rødt startnummer som leder av slalåmcupen. Kristoffersen og Atle Lie McGrath tar over som Norges fremste kort i slalåmen, mens franske Clément Noël stiller med startnummer 3 og regnes som en av favorittene på Face de Bellevarde-løypa.",
+   "utovere": [
+    "Alex Vinatzer",
+    "Henrik Kristoffersen"
+   ],
+   "land": [
+    "ITA",
+    "NOR"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/tempo-di-slalom-a-val-d-isere-alle-1000-la-1-manche-subito-con-kristoffersen-vinatzer-con-il-10-senza-nulla-da-perdere"
+  },
   {
    "id": 387775,
    "publisert": "2026-12-13 07:30",
