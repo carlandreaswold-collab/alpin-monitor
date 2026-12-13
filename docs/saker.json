@@ -1,7 +1,31 @@
 {
- "oppdatert": "2026-12-13T06:30:10.816Z",
- "antall": 1158,
+ "oppdatert": "2026-12-13T06:45:19.625Z",
+ "antall": 1159,
  "saker": [
+  {
+   "id": 387775,
+   "publisert": "2026-12-13 07:30",
+   "publisert_iso": "2026-12-13T06:30:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Super-G med mange italienere – Bassino starter som nummer 2",
+   "ingress": "Marta Bassino starter som nummer 2 i super-G, mens Pirovano, Robinson og Curtoni åpner den første gruppen ifølge startlisten.",
+   "spik": "Marta Bassino starter som nummer 2 i årets første super-G på dametouren, som avvikles på Birds of Prey-løypen i Beaver Creek søndag kveld norsk tid. Italia stiller svært sterkt med hele syv løpere blant de første 22 startnumrene, og Sofia Goggia starter som nummer 10 etter å ha tatt tredjeplass i lørdagens utfor. Mikaela Shiffrin er ventet med startnummer 32, og starter dermed langt ut i feltet etter å ha vært ute med skade store deler av forrige sesong.",
+   "utovere": [
+    "Alice Robinson",
+    "Elena Curtoni",
+    "Laura Pirovano",
+    "Marta Bassino"
+   ],
+   "land": [
+    "ITA",
+    "NZL",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/un-super-g-con-tantissimo-azzurro-bassino-col-n-2-poi-pirovano-ad-aprire-il-primo-gruppo-robinson-e-curtoni-la-startlist"
+  },
   {
    "id": 384576,
    "publisert": "2026-12-13 03:22",
