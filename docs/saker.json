@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-13T13:15:36.154Z",
- "antall": 1177,
+ "oppdatert": "2026-12-13T13:30:38.146Z",
+ "antall": 1179,
  "saker": [
+  {
+   "id": 392828,
+   "publisert": "2026-12-13 14:23",
+   "publisert_iso": "2026-12-13T13:23:39.000Z",
+   "kilde": "SVT Sport",
+   "kilde_land": "SWE",
+   "tittel": "Fabian Ax Swartz holder toppformen – nok et sterkt resultat",
+   "ingress": "Svenske Fabian Ax Swartz fortsetter i fin form og leverte nok et toppresultat i alpint.",
+   "spik": "22 år gamle Fabian Ax Swartz leverte nok et toppresultat da han ble nummer ni i slalåmen i Val d'Isère, og det er hans tredje strake topp ti-plassering i verdenskvpen denne sesongen. For drøyt en måned siden tok han karrierens første topp ti-plassering med en fjerdeplass i Levi. Resultatet i Val d'Isère plasserer ham som nummer to i slalåmcupen sammenlagt, bak vinneren Lucas Pinheiro Braathen. De øvrige svenske slalåmkjørerne Kristoffer Jakobsen, Gustav Wissting og William Hansson røk alle ut i første omgang.",
+   "utovere": [
+    "Fabian Ax Swartz"
+   ],
+   "land": [
+    "SWE"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.svt.se/sport/alpint/fabian-ax-swartz-fina-form-haller-i-sig-nytt-toppresultat"
+  },
   {
    "id": 392718,
    "publisert": "2026-12-13 14:04",
@@ -326,6 +345,29 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/vodi-meillard-braathen-na-2-mestu-zaostaja-24-stotink/803126"
+  },
+  {
+   "id": 392871,
+   "publisert": "2026-12-13 08:10",
+   "publisert_iso": "2026-12-13T07:10:06.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Meillard uheldig i jubileumsslalåm – Braathen tok dobbel i Val d'Isère",
+   "ingress": "Loïc Meillard fikk en skuffende opplevelse i jubileumsslalåmen, mens Lucas Braathen sikret seg to strake seirer i Val d'Isère.",
+   "spik": "Lucas Pinheiro Braathen sikret seg sin andre strake seier i Val d'Isère og tok dermed en imponerende dobbel i jubileumsslalåmen. Braathen, som representerer Brasil etter å ha skiftet nasjonalitet fra Sveits, har tatt en sterk ledelse i slalåmcupen sammenlagt. Loïc Meillard, som normalt er en av de sterkeste slalåmkjørerne for Sveits, fikk en skuffende dag og mistet muligheten til å utfordre toppen av sammendraget.",
+   "utovere": [
+    "Loïc Meillard",
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [
+    "ORF Sport"
+   ],
+   "url": "https://www.rtvslo.si/sport/smola-meillarda-na-jubilejnem-slalomu-braathen-do-dvojcka-zmag-v-val-d-iseru/803126"
   },
   {
    "id": 388149,
