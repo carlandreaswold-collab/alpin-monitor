@@ -1,7 +1,123 @@
 {
- "oppdatert": "2026-12-13T12:45:13.919Z",
- "antall": 1169,
+ "oppdatert": "2026-12-13T13:00:54.736Z",
+ "antall": 1175,
  "saker": [
+  {
+   "id": 392514,
+   "publisert": "2026-12-13 13:59",
+   "publisert_iso": "2026-12-13T12:59:44.000Z",
+   "kilde": "franceinfo",
+   "kilde_land": "FRA",
+   "tittel": "Dobbelt fransk pallplass i Val d'Isère-slalåm",
+   "ingress": "Frankrike jublet over dobbelt pallplass i verdenscupslalåmen i Val d'Isère, med Antoine Azzolin på andreplass og Victor Muffat-Jeandet på tredjeplass.",
+   "spik": "Frankrike jublet over dobbelt pallplass i verdenscupslalåmen i Val d'Isère, der Antoine Azzolin tok andreplass og rutinerte Victor Muffat-Jeandet tok tredjeplass. Azzolin, 23 år gammel, leverte en formidabel andreomgang og klatret fra 29. til 2. plass – langt forbi sitt tidligere personlige beste på 16. plass. Muffat-Jeandet, som har vært på verdenscupturen i over et tiår, sto på pallen for første gang på seks år, til stor jubel fra hjemmepublikummet.",
+   "utovere": [
+    "Antoine Azzolin",
+    "Victor Muffat-Jeandet"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/double-podium-francais-sur-le-slalom-de-val-d-isere-en-coupe-du-monde-de-ski-alpin-avec-la-2e-place-d-antoine-azzolin-et-la-3e-place-de-victor-muffat-jeandet_8327694.html#xtor=RSS-3-%5Bsports%2Fsports-d-hiver%2Fski-alpin%5D"
+  },
+  {
+   "id": 392420,
+   "publisert": "2026-12-13 13:52",
+   "publisert_iso": "2026-12-13T12:52:26.000Z",
+   "kilde": "VG",
+   "kilde_land": "NOR",
+   "tittel": "Lucas Pinheiro Braathen vant slalåmen i Val d’Isère – andre seier for helgen",
+   "ingress": "",
+   "spik": "Lucas Pinheiro Braathen vant slalåmen i Val d'Isère og tok dermed sin andre seier på én helg, etter lørdagens storslalåmtriumf. Sveitsiske Loïc Meillard ledet etter første omgang og så ut til å ta seieren, men kjørte ut like før mål i finaleomgangen og overlot seieren til Braathen. Norske Atle Lie McGrath lå på tredjeplass etter første omgang, men en feil høyt i bakken kostet ham dyrt og han endte til slutt på femteplass.",
+   "utovere": [
+    "Atle Lie McGrath",
+    "Loïc Meillard",
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA",
+    "NOR",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.vg.no/sport/i/qOAKeo/lucas-pinheiro-braathen-vant-slalaamen-i-val-d-isere-andre-seier-for-helgen?utm_medium=rss"
+  },
+  {
+   "id": 392441,
+   "publisert": "2026-12-13 13:51",
+   "publisert_iso": "2026-12-13T12:51:34.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Pinheiro Braathen vinner slalåmen i Val d'Isère",
+   "ingress": "Lucas Pinheiro Braathen tok seieren i verdenscupslalåmen i Val d'Isère med en overlegen kjøring.",
+   "spik": "Lucas Pinheiro Braathen vant slalåmen i Val d'Isère og slo franske Antoine Azzolin og Victor Muffat-Jeandet, som tok henholdsvis andre- og tredjeplass. Azzolin, 23 år gammel og et relativt nytt navn i verdenscupen, lå på 29. plass etter første omgang med 3,16 sekunder opp til ledelsen, men leverte et fabelaktig andreløp og kapret sitt første verdenscuppall. Halbzeitleder Loïc Meillard fra Sveits kjørte dessverre ut i andreomgangen.",
+   "utovere": [
+    "Antoine Azzolin",
+    "Joshua Sturm",
+    "Loïc Meillard",
+    "Lucas Braathen",
+    "Victor Muffat-Jeandet"
+   ],
+   "land": [
+    "BRA",
+    "FRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166272/"
+  },
+  {
+   "id": 392400,
+   "publisert": "2026-12-13 13:51",
+   "publisert_iso": "2026-12-13T12:51:32.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Braathen fullførte Val d'Isère-dobbelen",
+   "ingress": "Lucas Pinheiro Braathen klarte kunststykket å vinne to renn i Val d'Isère og sikret seg dermed en imponerende dobbeltseier.",
+   "spik": "Lucas Pinheiro Braathen fullførte en historisk helgedobbel i Val d'Isère ved å vinne søndagens slalåm, dagen etter tredje storslalåmseier for sesongen. Seieren kom delvis som følge av at ledende Loïc Meillard kjørte ut like før mål i andreomgangen. Med seg på pallen hadde Braathen de to franske overraskelsene Antoine Azzolin og Victor Muffat-Jeandet, som begge leverte kanonløp i finaleomgangen foran hjemmepublikum.",
+   "utovere": [
+    "Antoine Azzolin",
+    "Loïc Meillard",
+    "Lucas Braathen",
+    "Victor Muffat-Jeandet"
+   ],
+   "land": [
+    "BRA",
+    "FRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/pinheiro-braathen-schafft/"
+  },
+  {
+   "id": 392384,
+   "publisert": "2026-12-13 13:45",
+   "publisert_iso": "2026-12-13T12:45:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Kaotisk 2. omgang i Val d'Isère – Braathen tok femte seier",
+   "ingress": "Til tross for en absurd andreomngang i Val d'Isère viste Lucas Pinheiro Braathen klassen og sikret seg sin femte verdenscupseier.",
+   "spik": "Lucas Pinheiro Braathen vant en kaotisk slalåm i Val d'Isère og sikret seg sin femte verdenscupseier totalt, til tross for at andreomgangen bød på drama og store omveltninger i resultatlisten. Franskmannen Antoine Azzolin klatret sensasjonelt fra 29. til 2. plass, mens Meillard kjørte ut på tampen da han ledet. Braathen, som kjører for Brasil men er norsk av opphav og fostersønn av alpinlegenden Petter Northug-familien, befester sin posisjon som en av verdens beste tekniske kjørere.",
+   "utovere": [
+    "Antoine Azzolin",
+    "Loïc Meillard",
+    "Lucas Braathen",
+    "Victor Muffat-Jeandet"
+   ],
+   "land": [
+    "BRA",
+    "FRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/assurda-2-manche-a-val-d-isere-ma-pinheiro-braathen-e-piu-forte-di-tutto-e-cala-la-cinquina"
+  },
   {
    "id": 391278,
    "publisert": "2026-12-13 12:25",
@@ -861,6 +977,27 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.sportschau.de/wintersport/ski-alpin/gratz-gibt-podestplatz-aus-der-hand,riesenslalom-maenner-val-disere-100.html"
+  },
+  {
+   "id": 392549,
+   "publisert": "2026-12-12 14:39",
+   "publisert_iso": "2026-12-12T13:39:57.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Braathen tok dobbeltseier – Azzolin sjokkerte",
+   "ingress": "Braathen sikret seg dobbeltseier i slalåmen, mens Antoine Azzolin overrasket stort med en sensasjonell prestasjon.",
+   "spik": "Lucas Pinheiro Braathen vant slalåmen i Val d'Isère og fullførte dermed en imponerende helgedobbel etter lørdagens storslalåmseier. Den store overraskelsen var franske Antoine Azzolin, som kjørte fra 29. plass etter første omgang helt opp til andreplass – en av de mest spektakulære comebackene i løpet. Braathen er ifølge Sportschau den første utøveren i historien som har vunnet både storslalåm og slalåm i Val d'Isère.",
+   "utovere": [
+    "Antoine Azzolin",
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA",
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/lucas-pinheiro-braathen-holt-val-disere-doppelsieg,slalom-maenner-val-disere-100.html"
   },
   {
    "id": 376684,
