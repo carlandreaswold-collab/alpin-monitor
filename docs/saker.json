@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-13T17:00:31.344Z",
- "antall": 1189,
+ "oppdatert": "2026-12-13T17:15:20.671Z",
+ "antall": 1190,
  "saker": [
+  {
+   "id": 395869,
+   "publisert": "2026-12-13 18:04",
+   "publisert_iso": "2026-12-13T17:04:47.000Z",
+   "kilde": "Expressen",
+   "kilde_land": "SWE",
+   "tittel": "Tsjekkia vinner historisk VM-gull",
+   "ingress": "Tsjekkia tok et historisk VM-gull i alpint.",
+   "spik": "Artikkelteksten handler ikke om alpint, men om innebandys VM-finale mellom Tsjekkia og Sverige i Tammerfors. Tsjekkia vant sitt første VM-gull i innebandy noensinne, etter å ha slått Sverige 2-1 i en dramatisk finale. Det var også første gang Tsjekkia noensinne slo Sverige i en VM-kamp i innebandy. Dette er ikke en alpinsak og har ingen relevans for NRK Sport alpint.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.expressen.se/sport/innebandy/tjeckien-vinner-historiskt-vm-guld/"
+  },
   {
    "id": 395586,
    "publisert": "2026-12-13 17:45",
