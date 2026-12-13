@@ -1,6 +1,6 @@
 {
- "oppdatert": "2026-12-13T09:15:15.743Z",
- "antall": 1161,
+ "oppdatert": "2026-12-13T09:30:28.177Z",
+ "antall": 1162,
  "saker": [
   {
    "id": 388634,
@@ -16,6 +16,27 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/proga-face-de-bellevarde-terjala-hud-davek/803126"
+  },
+  {
+   "id": 389922,
+   "publisert": "2026-12-13 08:10",
+   "publisert_iso": "2026-12-13T07:10:06.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Meillard leder – Braathen på 2. plass med 24 hundredeler",
+   "ingress": "Loïc Meillard topper resultatlisten, mens Lucas Braathen ligger på andreplass og er 24 hundredeler bak lederen.",
+   "spik": "Lucas Braathen ligger på andreplass etter første omgang i slalåm, 24 hundredeler bak ledende Loïc Meillard. Braathen, som nå representerer Brasil etter å ha skiftet nasjonalitet fra Norge i 2023, er en av de mest allsidige tekniske kjørerne i alpinverden med verdenscupseire i både slalåm og storslalåm. Meillard fra Sveits har de siste sesongene etablert seg som en toppkandidat i tekniske disipliner og vant storslalåmkula i 2023/24-sesongen. En omgang gjenstår.",
+   "utovere": [
+    "Loïc Meillard",
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/vodi-meillard-braathen-na-2-mestu-zaostaja-24-stotink/803126"
   },
   {
    "id": 388149,
