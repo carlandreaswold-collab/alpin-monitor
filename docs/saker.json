@@ -1,7 +1,46 @@
 {
- "oppdatert": "2026-12-13T22:30:22.026Z",
- "antall": 1208,
+ "oppdatert": "2026-12-13T22:45:40.513Z",
+ "antall": 1210,
  "saker": [
+  {
+   "id": 400518,
+   "publisert": "2026-12-13 23:40",
+   "publisert_iso": "2026-12-13T22:40:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Goggia fortsatt i rødt og leder sammenlagt med 219 poeng etter Beaver Creek",
+   "ingress": "Sofia Goggia befester sammenlagtledelsen med 219 poeng, mens Marta Bassino er i toppgruppen foran St. Moritz.",
+   "spik": "Sofia Goggia leder fartscupen og er nummer fem i sammendraget med 219 poeng etter at Beaver Creek-rennene er gjennomført, mens sammenlagtleder Lara Colturi har 366 poeng. Goggia er en av alpinhistoriens mest vindende utøvere i utforkjøring med over 20 verdenscupseire og OL-gull fra Pyeongchang 2018. Marta Bassino er plassert i første startgruppe foran Super-G-rennene i St. Moritz, til tross for å stå som nummer 15 i verdenscupstatistikken — noe som skyldes en rekke skader og tilbaketrekninger blant konkurrentene.",
+   "utovere": [
+    "Marta Bassino",
+    "Sofia Goggia"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/goggia-resta-in-rosso-e-in-chiave-overall-ha-gia-219-pt-per-bassino-e-1-gruppo-a-st-moritz-le-classifiche-dopo-beaver-creek"
+  },
+  {
+   "id": 400652,
+   "publisert": "2026-12-13 23:32",
+   "publisert_iso": "2026-12-13T22:32:11.000Z",
+   "kilde": "franceinfo",
+   "kilde_land": "FRA",
+   "tittel": "Franske Miradoli brakk leggen i Super-G i Beaver Creek",
+   "ingress": "Den franske alpinisten Romane Miradoli pådro seg et tibiabrudd etter et fall under Super-G-rennet i Beaver Creek.",
+   "spik": "Romane Miradoli brakk tibia etter et stygt fall under Super-G-rennet i Beaver Creek 13. desember 2026 og måtte fraktes ned løypa på båre. Miradoli er regnet som leder av den franske fartsgruppa og en av landets fremste utøvere i de raske grenene. Skaden kommer på et uheldig tidspunkt i sesongen, med viktige fartsstevner i St. Moritz rett rundt hjørnet. Skadeomfanget betyr trolig lang pause for 28-åringen.",
+   "utovere": [
+    "Romane Miradoli"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/coupe-du-monde/la-skieuse-francaise-romane-miradoli-victime-d-une-fracture-du-tibia-apres-une-chute-lors-du-super-g-de-beaver-creek_8328090.html#xtor=RSS-3-%5Bsports%2Fsports-d-hiver%2Fski-alpin%5D"
+  },
   {
    "id": 400327,
    "publisert": "2026-12-13 23:15",
