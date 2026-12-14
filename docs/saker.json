@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-14T17:25:30.864Z",
- "antall": 1232,
+ "oppdatert": "2026-12-14T17:30:17.296Z",
+ "antall": 1233,
  "saker": [
+  {
+   "id": 421074,
+   "publisert": "2026-12-14 18:28",
+   "publisert_iso": "2026-12-14T17:28:24.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Giovanni Franzoni må stå over rennene i Gröden",
+   "ingress": "Giovanni Franzoni er nødt til å melde forfall til rennene i Gröden.",
+   "spik": "Den italienske fartsspesialisten Giovanni Franzoni må stå over Verdenscup-rennene i Val Gardena (17.–19. desember) på grunn av en muskelskadet i venstre lår. Skaden ble pådratt under storslalåmen i Beaver Creek og har vist seg å være mer alvorlig enn først antatt. Franzoni, som er 24 år gammel, er blant sesongens store navn etter seier i Kitzbühel og en andreplass under OL. Det er ekstra bittert at han nå må melde forfall til hjemmebanearrangementet i Gröden.",
+   "utovere": [
+    "Giovanni Franzoni"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/giovanni-franzoni-verzichten/"
+  },
   {
    "id": 420921,
    "publisert": "2026-12-14 18:16",
