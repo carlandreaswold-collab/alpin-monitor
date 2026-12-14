@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-14T19:30:16.602Z",
- "antall": 1236,
+ "oppdatert": "2026-12-14T19:45:21.376Z",
+ "antall": 1237,
  "saker": [
+  {
+   "id": 423567,
+   "publisert": "2026-12-14 20:40",
+   "publisert_iso": "2026-12-14T19:40:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Startliste for 1. trening på Saslong (tirsdag kl. 12.00): Casse første italiener, Paris (nr. 7) før sveitserne",
+   "ingress": "Startlisten for første treningskjøring på Saslong er klar. Mattia Casse er første italiener ut, mens Dominik Paris starter som nummer 7, foran de sveitsiske utøverne.",
+   "spik": "Startlisten for første treningskjøring på Saslong i Val Gardena er klar, med norske Adrian Sejersted som åpner løypa. Dominik Paris, som har vunnet på Saslong hele fem ganger og er en av banens store mestere, starter som nummer 7, mens Marco Odermatt – som vant «sprint»-utgaven av rennet i fjor – kjører ut som nummer 11. Mattia Casse er første italiener på startlisten av elleve azzurri. Val Gardena er vertskap for et trippel av renn denne uken: utfortrening tirsdag og onsdag, utfor torsdag, super-G fredag og ny utfor lørdag.",
+   "utovere": [
+    "Dominik Paris"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/la-startlist-della-1-prova-sulla-saslong-martedi-ore-1200-casse-primo-azzurro-paris-n-7-anticipera-gli-svizzeri"
+  },
   {
    "id": 422602,
    "publisert": "2026-12-14 19:35",
