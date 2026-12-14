@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-14T08:15:21.767Z",
- "antall": 1211,
+ "oppdatert": "2026-12-14T08:30:21.830Z",
+ "antall": 1212,
  "saker": [
+  {
+   "id": 408062,
+   "publisert": "2026-12-14 09:20",
+   "publisert_iso": "2026-12-14T08:20:59.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Braathen følger i Stenmarks fotspor",
+   "ingress": "Lucas Braathen ser ut til å følge i legenden Ingemar Stenmarks fotspor innen alpint.",
+   "spik": "Lucas Braathen vant både storslalåm og slalåm i Val d'Isère samme helg – et historisk dobbel som ingen mannlig alpinist har klart i den franske klassikeren tidligere. Med seire i kun to disipliner holder 26-åringen konkurrentene på avstand i sammenlagtcupen, akkurat slik svenske Ingemar Stenmark dominerte på 1970- og 80-tallet uten å kjøre utforkjøring. Braathen leder verdenscupen med 168 poeng foran forsvarende mester Marco Odermatt og er leder i både storslalåm- og slalåmcupen samlet.",
+   "utovere": [
+    "Lucas Braathen",
+    "Marco Odermatt"
+   ],
+   "land": [
+    "BRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166295/"
+  },
   {
    "id": 407814,
    "publisert": "2026-12-14 09:05",
