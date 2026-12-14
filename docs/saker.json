@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-14T13:24:22.804Z",
- "antall": 1222,
+ "oppdatert": "2026-12-14T13:30:24.143Z",
+ "antall": 1223,
  "saker": [
+  {
+   "id": 415734,
+   "publisert": "2026-12-14 14:25",
+   "publisert_iso": "2026-12-14T13:25:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Hector hardt skadet: VM kan være i fare",
+   "ingress": "Sara Hector er ute med skade og frykter hun også vil misse januar. VM-deltakelsen er nå usikker.",
+   "spik": "Sara Hector er hardt skadet etter et fall under slalomtrening og frykter at hun også vil være ute gjennom hele januar. Skaden er muskulær, og hun skal opereres – først etter inngrepet vil man vite mer om hvor lang rehabiliteringen blir. For Hector, som aldri har vunnet verdenscupen sammenlagt i storslalåm til tross for en rekke pallplasser, er situasjonen dramatisk: VM i Crans-Montana i 2027 er nå det store målet hun sikter mot. Sverige rammes samtidig av et dobbelt uhell, ettersom Estelle Alphand nylig rev over korsbåndet.",
+   "utovere": [
+    "Sara Hector"
+   ],
+   "land": [
+    "SWE"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/hector-sfortuna-nera-i-mondiali-potrebbero-essere-a-rischio-le-parole-di-sara-penso-che-anche-per-gennaio-saro-out"
+  },
   {
    "id": 414190,
    "publisert": "2026-12-14 13:30",
