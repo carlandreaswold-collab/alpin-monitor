@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-14T22:00:12.393Z",
- "antall": 1239,
+ "oppdatert": "2026-12-14T22:15:21.568Z",
+ "antall": 1240,
  "saker": [
+  {
+   "id": 425553,
+   "publisert": "2026-12-14 23:10",
+   "publisert_iso": "2026-12-14T22:10:56.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Rodriguez må se seg slått av Smith",
+   "ingress": "Rodriguez tapte mot Smith i alpint og måtte innse nederlaget mot sin rival.",
+   "spik": "Dette er ikke en alpinsak – artikkelen handler om darts-VM i London, der østerrikeren Rusty-Jake Rodriguez tapte 1:3 mot engelskmannen Ross Smith i åpningsrunden i Alexandra Palace. Rodriguez, 25 år gammel og fra Wien, sikret seg VM-plassen via kvalifiseringsturneringen i Leicester og deltok i sitt tredje VM. Bare i november slo han Smith sensasjonelt 5:3 i Grand Slam of Darts, men klarte ikke å gjenta bragden i London.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166312/"
+  },
   {
    "id": 424146,
    "publisert": "2026-12-14 21:20",
