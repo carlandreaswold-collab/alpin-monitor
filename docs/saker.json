@@ -1,7 +1,71 @@
 {
- "oppdatert": "2026-12-14T14:30:21.717Z",
- "antall": 1223,
+ "oppdatert": "2026-12-14T14:44:20.721Z",
+ "antall": 1227,
  "saker": [
+  {
+   "id": 417487,
+   "publisert": "2026-12-14 15:33",
+   "publisert_iso": "2026-12-14T14:33:32.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Russere nær retur til verdenscupen etter fem år",
+   "ingress": "Russiske alpinister kan være på vei tilbake til verdenscupen etter fem års fravær.",
+   "spik": "Russiske alpinister kan være på vei tilbake til verdenscupen for første gang siden februar 2022, etter at Den internasjonale idrettsdomstolen CAS i desember 2025 opphevet FIS-utestengelsen som ble innført kort etter Russlands invasjon av Ukraina. Fem russiske utøvere er påmeldt til rennene i Engelberg denne helgen, og skal konkurrere under nøytral flagg uten nasjonalsymboler eller hymne. Sist russere deltok i verdenscupen var 27. februar 2022 i Lahti, der Jevgenij Klimov som eneste russer kvalifiserte seg til andre omgang med en 22.-plass.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166307/"
+  },
+  {
+   "id": 417294,
+   "publisert": "2026-12-14 15:28",
+   "publisert_iso": "2026-12-14T14:28:54.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Hütter vender styrket tilbake til Europa",
+   "ingress": "Cornelia Hütter returnerer til Europa med ny selvtillit etter sterke prestasjoner.",
+   "spik": "Den 34 år gamle østerrikske utfartsspesialisten Cornelia Hütter returnerer til Europa med ny selvtillit etter å ha vunnet begge utfartsrennene i Beaver Creek denne helgen. Hütter, som er fra Steiermark, har hatt en turbulent karriere preget av alvorlige skader, og denne sesongen er annonsert som hennes siste på toppnivå. Neste stopp er St. Moritz, der det venter to super-G-renn og en storslalåm – og Hütter lover å fullføre etter at hun kjørte ut i super-G-en i Beaver Creek.",
+   "utovere": [
+    "Cornelia Hütter"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166297/"
+  },
+  {
+   "id": 416309,
+   "publisert": "2026-12-14 14:50",
+   "publisert_iso": "2026-12-14T13:50:12.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "EC: Diego Orecchioni dominerer konkurransen på hjemmebane",
+   "ingress": "Diego Orecchioni viste storform og dominerte konkurransen i det som var et hjemmespill for den italienske alpinisten.",
+   "spik": "Franskmannen Diego Orecchioni vant det første av to europacuprenn i storslalåm i Val Cenis, foran norske Halvor Hilde Gunleiksrud og italieneren Simon Talacci. For Orecchioni var rennet nærmest et hjemmespill i den franske skistasjon, og seieren kom etter at han ikke hadde klart å fullføre andrerunden i Val d'Isère dagen i forveien. Orecchioni har tidligere hentet verdenspoeng i Copper Mountain og Beaver Creek denne sesongen, og viser med dette at han er i god form.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/orecchioni-dominiert-konkurrenz/"
+  },
+  {
+   "id": 416368,
+   "publisert": "2026-12-14 14:47",
+   "publisert_iso": "2026-12-14T13:47:22.000Z",
+   "kilde": "SVT Sport",
+   "kilde_land": "SWE",
+   "tittel": "Einar Hedegarts ærlige dom over svenske stjerner: – En svak toer",
+   "ingress": "Einar Hedegart gir en ærlig vurdering av de svenske alpinstjernene og karakteriserer prestasjonen som en svak andreplass.",
+   "spik": "Denne saken handler tilsynelatende om langrenns- og skiskytterprofilen Einar Hedegart, ikke om alpint – SVT Sport bad den norske 25-åringen gi sin ærlige vurdering av svenske herrprofiler innen vintersport. Hedegart er kjent for å være frittalende, og karakteriserte én av de svenske stjernene som \"en svak toer\" til tross for at vedkommende er regnet som en legende. Saken er ikke direkte relatert til alpint, og bør vurderes for relevans i en alpinsendt sammenheng.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.svt.se/sport/langdskidor/se-einar-hedegarts-arliga-omdome-om-svenska-stjarnorna-en-svag-tvaa"
+  },
   {
    "id": 415734,
    "publisert": "2026-12-14 14:25",
