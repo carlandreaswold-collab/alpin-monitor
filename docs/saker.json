@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-14T16:30:07.860Z",
- "antall": 1230,
+ "oppdatert": "2026-12-14T16:44:46.293Z",
+ "antall": 1231,
  "saker": [
+  {
+   "id": 419900,
+   "publisert": "2026-12-14 17:35",
+   "publisert_iso": "2026-12-14T16:35:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Stort tap for Italia på Saslong: Franzoni ikke klar",
+   "ingress": "Giovanni Franzoni rekker ikke Saslong-rennet. Italieneren er fortsatt ute med et ødem i låret som ikke har løst seg opp.",
+   "spik": "Giovanni Franzoni rekker ikke helgens utfor på Saslong i Val Gardena, etter at et ødem i låret han pådro seg under første omgang av storslalåmen i Beaver Creek fortsatt ikke har løst seg opp. Det er et stort tap for Italia, ettersom Franzoni er OL-sølvvinner i utfor fra Beijing 2022 og nettopp på Saslong tok sitt første verdenscuppall for et år siden, i super-G. Laget håper han er klar til rennene i Bormio før jul.",
+   "utovere": [
+    "Giovanni Franzoni"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/per-l-italjet-assenza-pesantissima-sulla-saslong-giovanni-franzoni-non-ce-la-fa-l-edema-alla-coscia-non-e-ancora-riassorbito"
+  },
   {
    "id": 419203,
    "publisert": "2026-12-14 16:50",
