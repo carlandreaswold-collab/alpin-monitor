@@ -1,7 +1,27 @@
 {
- "oppdatert": "2026-12-14T11:45:24.942Z",
- "antall": 1220,
+ "oppdatert": "2026-12-14T11:56:27.788Z",
+ "antall": 1221,
  "saker": [
+  {
+   "id": 413026,
+   "publisert": "2026-12-14 12:50",
+   "publisert_iso": "2026-12-14T11:50:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Svenske mareritt: Hector skadet i slalåm, Alphand med korsbåndsbrudd",
+   "ingress": "Sverige rammes av et dobbelt slag: Sara Hector er ute etter en skade i slalåm, mens Estelle Alphand har røket korsbåndet.",
+   "spik": "Sverige er rammet av et dobbelt skadesmell: Sara Hector pådro seg en muskelskade i høyre arm under slalåmtrening forrige uke og skal opereres, mens Estelle Alphand har røket korsbåndet i høyre kne under en utforkjøring i Europacupen i Sankt Moritz. Hector var i strålende form denne sesongen med blant annet en andreplass i slalåm i Gurgl, men må nå trolig stå over flere renn. For Alphand, datter av den franske alpinlegenden Luc Alphand, er skaden langt mer alvorlig og betyr i praksis at sesongen er over.",
+   "utovere": [
+    "Estelle Alphand",
+    "Sara Hector"
+   ],
+   "land": [
+    "SWE"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/incubo-svezia-doppio-crac-sara-hector-ai-box-per-un-incidente-in-slalom-estelle-alphand-si-e-rotta-il-crociato"
+  },
   {
    "id": 412848,
    "publisert": "2026-12-14 12:44",
