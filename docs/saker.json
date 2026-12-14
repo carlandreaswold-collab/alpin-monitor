@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-14T15:45:15.216Z",
- "antall": 1229,
+ "oppdatert": "2026-12-14T16:00:28.920Z",
+ "antall": 1230,
  "saker": [
+  {
+   "id": 419203,
+   "publisert": "2026-12-14 16:50",
+   "publisert_iso": "2026-12-14T15:50:57.000Z",
+   "kilde": "SVT Sport",
+   "kilde_land": "SWE",
+   "tittel": "Wiberg om Hectors skade: – Går litt over grensen",
+   "ingress": "Pernilla Wiberg kommenterer Hectors skade og mener utøveren har gått litt over sine egne grenser.",
+   "spik": "Sara Hector må operere en brystmuskelskade og risikerer å misse hele sesongen, inkludert VM i februar. SVT-ekspert og tidligere olympisk mester Pernilla Wiberg mener skaden er typisk for en utøver i toppform – man går litt over grensen nettopp fordi kroppen kjennes sterk. Hector, som er 34 år, hadde en strålende sesongstart og var en av favorittene denne vinteren. VM avholdes i februar, og rehabiliteringsforløpet vil avgjøre om hun rekker det.",
+   "utovere": [
+    "Sara Hector"
+   ],
+   "land": [
+    "SWE"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.svt.se/sport/alpint/wiberg-om-hectors-skada-gar-lite-over-gransen"
+  },
   {
    "id": 418239,
    "publisert": "2026-12-14 16:00",
