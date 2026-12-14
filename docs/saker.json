@@ -1,7 +1,61 @@
 {
- "oppdatert": "2026-12-14T10:02:57.448Z",
- "antall": 1213,
+ "oppdatert": "2026-12-14T10:15:32.475Z",
+ "antall": 1216,
  "saker": [
+  {
+   "id": 410560,
+   "publisert": "2026-12-14 11:07",
+   "publisert_iso": "2026-12-14T10:07:28.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Baumschlager utsetter karriereslutten",
+   "ingress": "Den østerrikske alpinisten Baumschlager har besluttet å utsette sin karriereslutt og fortsetter å konkurrere.",
+   "spik": "Dette handler faktisk ikke om alpint, men om rally: den 67 år gamle østerrikske rallykjøreren Raimund Baumschlager har ombestemt seg og fortsetter karrieren inn i sin 45. rallyseason. Han vant årets høstrally og lot seg overbevise av venner og familie om å ikke gi opp sporten han elsker. Baumschlager er 14-dobbbelt østerriksk statsmeister i rally og fortsetter med Thomas Zeltner som kartleser.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166299/"
+  },
+  {
+   "id": 410580,
+   "publisert": "2026-12-14 11:04",
+   "publisert_iso": "2026-12-14T10:04:29.000Z",
+   "kilde": "SVT Sport",
+   "kilde_land": "SWE",
+   "tittel": "Sara Hector skadet – VM i fare",
+   "ingress": "Svenske Sara Hector er skadet, og deltakelsen i VM er nå usikker.",
+   "spik": "Svenske Sara Hector pådro seg en skade i høyre brystmuskel etter et fall under slalomtrening forrige tirsdag, og VM i Sveits denne vinteren er nå i fare. Den 34-årige storslalomkjøreren tok OL-gull i storslalom under Beijing-lekene i 2022 og regnes som Sveriges største alpinstjerne. Svensk ekspert Tobias Hellman kaller skaden et tungt tilbakeslag. I tillegg er Estelle Alphand ute for sesongen etter et korsbåndbrudd under Europacup-rennet i St. Moritz.",
+   "utovere": [
+    "Anna Swenn-Larsson",
+    "Sara Hector"
+   ],
+   "land": [
+    "SWE"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.svt.se/sport/vintersport/sara-hector-skadad-vm-i-fara"
+  },
+  {
+   "id": 410600,
+   "publisert": "2026-12-14 11:03",
+   "publisert_iso": "2026-12-14T10:03:52.000Z",
+   "kilde": "Expressen",
+   "kilde_land": "SWE",
+   "tittel": "Sesongfrykt for Sara Hector etter skade",
+   "ingress": "Sara Hectors sesong er i fare etter at den svenske alpinisten har pådratt seg en skade.",
+   "spik": "Sara Hectors sesong er i fare etter at den 34-årige svenske storslalomkjøreren skadet høyre brystmuskel under trening forrige tirsdag. Hector lå på fjerdeplass i den samlede verdenscupen og var regnet som en klar medaljekandidat foran VM i Sveits. Det er fortsatt usikkert hvor lang rehabiliteringstid skaden krever. Situasjonen forverres ytterligere av at lagkollegaen Estelle Alphand er ute for resten av sesongen med korsbåndskade etter et fall i Europacupen i St. Moritz.",
+   "utovere": [
+    "Sara Hector"
+   ],
+   "land": [
+    "SWE"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.expressen.se/sport/alpint/sasongen-i-fara-for-sara-hector-svenskan-skadat-/"
+  },
   {
    "id": 409734,
    "publisert": "2026-12-14 10:40",
