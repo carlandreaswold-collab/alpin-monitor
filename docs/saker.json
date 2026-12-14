@@ -1,7 +1,49 @@
 {
- "oppdatert": "2026-12-14T11:22:57.010Z",
- "antall": 1216,
+ "oppdatert": "2026-12-14T11:30:30.001Z",
+ "antall": 1218,
  "saker": [
+  {
+   "id": 412500,
+   "publisert": "2026-12-14 12:29",
+   "publisert_iso": "2026-12-14T11:29:24.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "OL-sølvvinner Miradoli pådro seg skinnebensbrudd",
+   "ingress": "Den franske alpinisten Romane Miradoli, som tok OL-sølv, har brukket skinnebenet og er ute av konkurranse.",
+   "spik": "Romane Miradoli pådro seg et skinnebensbrudd i høyre ben etter et stygt fall i super-G-rennet i Beaver Creek søndag, og sesongen 2026/27 er over for den franske alpinisten. 32-åringen tok OL-sølv i super-G og er en av Frankrikes fremste fartskjørere. Skaden kom i et helg som var spesielt tung for alpinsporten: Patrick Feurstein fra Østerrike og norske Timon Haugan pådro seg begge korsbåndskader under storslalåmrennet i Val d'Isère lørdag.",
+   "utovere": [
+    "Patrick Feurstein",
+    "Romane Miradoli",
+    "Timon Haugan"
+   ],
+   "land": [
+    "AUT",
+    "FRA",
+    "NOR"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166303/"
+  },
+  {
+   "id": 412460,
+   "publisert": "2026-12-14 12:23",
+   "publisert_iso": "2026-12-14T11:23:44.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Skinnebensbrudd holder Romane Miradoli lenge borte",
+   "ingress": "Franske Romane Miradoli har brukket skinnebenet og vil være utilgjengelig i lengre tid fremover.",
+   "spik": "Romane Miradoli er ute resten av sesongen etter at hun onsdag fikk bekreftet en uforskjøvet brudd i høyre skinneben, som følge av fallet i super-G-rennet på \"Birds of Prey\"-løypen i Beaver Creek søndag. Den 32 år gamle franskvinnen er en av verdens beste fartskjørere og vant OL-sølv i super-G. Diagnosen ble stilt etter undersøkelse ved sykehuset i Vail, og skaden setter en brå stopper for det som hadde vært en lovende sesongstart for Miradoli.",
+   "utovere": [
+    "Romane Miradoli"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/schienbein-gebrochen-miradoli/"
+  },
   {
    "id": 410560,
    "publisert": "2026-12-14 11:07",
