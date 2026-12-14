@@ -1,7 +1,45 @@
 {
- "oppdatert": "2026-12-14T11:40:15.486Z",
- "antall": 1218,
+ "oppdatert": "2026-12-14T11:45:24.942Z",
+ "antall": 1220,
  "saker": [
+  {
+   "id": 412848,
+   "publisert": "2026-12-14 12:44",
+   "publisert_iso": "2026-12-14T11:44:56.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "To svenske alpinister ute med skader",
+   "ingress": "To svenske kvinnelige alpinister er ute av konkurranser på grunn av skader.",
+   "spik": "Både Estelle Alphand og Sara Hector er ute av konkurranse med skader tidlig i sesongen 2026/27. Alphand, 31 år, er en allrounder som har etablert seg i verdenscupen de siste årene, og hun ser ut til å være ute lengst av de to. Hector, 34 år og spesialist i tekniske disipliner, forventes å returnere raskere. Sverige mister dermed to viktige brikker i kvinnelaget i en periode med mange konkurranser.",
+   "utovere": [
+    "Sara Hector"
+   ],
+   "land": [
+    "SWE"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/schwedische-rennfahrerinnen-verletzt/"
+  },
+  {
+   "id": 412754,
+   "publisert": "2026-12-14 12:36",
+   "publisert_iso": "2026-12-14T11:36:44.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Sesongslutt for Romane Miradoli",
+   "ingress": "Den franske alpinistinnen Romane Miradoli er ferdig for sesongen.",
+   "spik": "Franske Romane Miradoli er ferdig for sesongen etter en skade. Miradoli er primært en fartsspesialist og har opp gjennom karrieren markert seg i utfor og super-G på verdenscupnivå. Hun vant utfor-løpet i Crans-Montana i 2022 og har vært en del av det franske landslagets kjernetropp. Et tidlig sesongavslutning er et hardt slag for 29-åringen og det franske alpinlandslaget.",
+   "utovere": [
+    "Romane Miradoli"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/konec-sezone-za-romane-miradoli/803220"
+  },
   {
    "id": 412500,
    "publisert": "2026-12-14 12:29",
