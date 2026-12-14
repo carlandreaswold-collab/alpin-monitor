@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-14T17:15:11.338Z",
- "antall": 1231,
+ "oppdatert": "2026-12-14T17:25:30.864Z",
+ "antall": 1232,
  "saker": [
+  {
+   "id": 420921,
+   "publisert": "2026-12-14 18:16",
+   "publisert_iso": "2026-12-14T17:16:05.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Franzoni må stå over renn i Gröden",
+   "ingress": "Franzoni er nødt til å melde forfall til rennet i Gröden.",
+   "spik": "Den italienske alpinisten Giovanni Franzoni må stå over de tre verdenscuprennnene i Gröden etter å ha pådratt seg en muskelskade i venstre lår under storslalåmrennet i Beaver Creek. Skaden viste seg å være mer alvorlig enn først antatt, og MR-undersøkelser bekrefter at hevelsen ennå ikke har lagt seg. Det er spesielt uheldig for 25-åringen ettersom det var nettopp på Saslong i Gröden han i forrige sesong tok sin første pallplass i verdenscupen. Franzoni er også OL-sølvvinner i utfor.",
+   "utovere": [
+    "Giovanni Franzoni"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166311/"
+  },
   {
    "id": 419900,
    "publisert": "2026-12-14 17:35",
