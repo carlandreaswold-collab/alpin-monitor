@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-14T15:00:22.305Z",
- "antall": 1228,
+ "oppdatert": "2026-12-14T15:09:32.451Z",
+ "antall": 1229,
  "saker": [
+  {
+   "id": 418239,
+   "publisert": "2026-12-14 16:00",
+   "publisert_iso": "2026-12-14T15:00:31.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "RTL-stjerne Hector i tvil om VM-start",
+   "ingress": "Alpinstjernen Hector er usikker på om hun rekker å stille til start i VM etter skade eller sykdom.",
+   "spik": "Svenske Sara Hector er usikker på om hun rekker VM i alpint i Crans-Montana (1.–14. februar) etter at hun pådro seg en muskelskade i overkroppen under slalomtrening tirsdag i forrige uke. 34-åringen skal opereres, og er ifølge egne opplysninger ute i desember og så godt som sikkert også i januar. Hector er en av verdens beste storslalåmkjørere og vant OL-gull i disiplinen i Beijing 2022. Hun ligger for øyeblikket på fjerdeplass i verdenscupen sammenlagt.",
+   "utovere": [
+    "Sara Hector"
+   ],
+   "land": [
+    "SWE"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166308/"
+  },
   {
    "id": 417817,
    "publisert": "2026-12-14 15:55",
