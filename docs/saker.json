@@ -1,7 +1,27 @@
 {
- "oppdatert": "2026-12-14T20:00:07.424Z",
- "antall": 1237,
+ "oppdatert": "2026-12-14T20:15:18.072Z",
+ "antall": 1238,
  "saker": [
+  {
+   "id": 423933,
+   "publisert": "2026-12-14 21:03",
+   "publisert_iso": "2026-12-14T20:03:34.000Z",
+   "kilde": "Ski Racing",
+   "kilde_land": "INT",
+   "tittel": "Hurt vant tre renn i NorAm Cup på Copper Mountain",
+   "ingress": "Hurt dominerte Stifel Success NorAm Cup på Copper Mountain med tre seirer, mens Sunshine returnerte til toppen.",
+   "spik": "AJ Hurt dominerte NorAm Cup-stevnet på Copper Mountain i Colorado med tre seirer av fire mulige i kvinnenes renn, som bestod av to utfor og to super-G. Hurt vant begge utforrennene med klare marginer og tok deretter også den andre super-G-en. Amerikaneren er primært kjent som tekniker på World Cup-nivå, men viste imponerende fart på Copper Mountain. Ava Sunshine markerte seg med tre pallplasser i sin comeback etter over tre år borte fra toppen av sporten.",
+   "utovere": [
+    "AJ Hurt",
+    "Ava Sunshine"
+   ],
+   "land": [
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://skiracing.com/copper-mountain-noram-2026-results/"
+  },
   {
    "id": 423567,
    "publisert": "2026-12-14 20:40",
