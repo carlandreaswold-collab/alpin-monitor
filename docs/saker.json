@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-14T18:10:18.887Z",
- "antall": 1233,
+ "oppdatert": "2026-12-14T18:15:19.514Z",
+ "antall": 1234,
  "saker": [
+  {
+   "id": 422023,
+   "publisert": "2026-12-14 19:10",
+   "publisert_iso": "2026-12-14T18:10:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Franzoni trekker seg fra Gardena-rennene: «Beinet gjør fortsatt veldig vondt»",
+   "ingress": "Alex Franzoni måtte melde avbud til rennene i Gardena på grunn av vedvarende smerter i beinet, og uttrykker stor skuffelse etter å ha prøvd alt for å bli klar.",
+   "spik": "Giovanni Franzoni melder avbud til rennene på Saslong i Val Gardena på grunn av vedvarende muskelsmerter i venstre lår, åtte dager etter at han pådro seg skaden i første omgang av storslalåmen. Den unge italieneren var høyt motivert for rennene etter en sterk fjerdeplass i utforkjøringen på Birds of Prey i Beaver Creek, samme bakke der han i fjor tok sin første pallplass i verdenscupen. Franzoni er en av Italias store håp i fartsøvelsene, og trekker seg med stor skuffelse fordi han hadde håpet å kjempe om sin første pallplass denne sesongen.",
+   "utovere": [
+    "Giovanni Franzoni"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/la-gamba-mi-fa-ancora-molto-male-le-ho-provate-tutte-l-amarezza-di-franzoni-dopo-il-forfait-per-le-sfide-gardenesi"
+  },
   {
    "id": 421074,
    "publisert": "2026-12-14 18:28",
