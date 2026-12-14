@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-14T12:30:13.567Z",
- "antall": 1221,
+ "oppdatert": "2026-12-14T12:40:42.206Z",
+ "antall": 1222,
  "saker": [
+  {
+   "id": 414190,
+   "publisert": "2026-12-14 13:30",
+   "publisert_iso": "2026-12-14T12:30:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Talacci med podiumopptur i Val Cenis – Orecchioni vant",
+   "ingress": "Orecchioni triumferte i Val Cenis, mens Talacci kjempet seg opp til en pallplass. Kastlunger måtte nøye seg med topp ti, og Saccardi brøt.",
+   "spik": "Den franske hjemmekjøreren Orecchioni vant storslalåmrennet i Val Cenis i Europa Cup, mens italienske Simon Talacci klatret hele 11 plasser i andreomgang og endte på tredjeplass. Talacci fra Livigno hadde nylig scoret verdenscuppoeng i Val d'Isère, og viser dermed god form på begge nivåer. Norgees Gunleiksrud tok andreplass, mens Kastlunger berget seg inn blant de ti beste. Italia-håpet Saccardi måtte bryte rennet.",
+   "utovere": [
+    "Tobias Kastlunger"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/rimonta-da-podio-per-talacci-a-val-cenis-dove-trionfa-orecchioni-kastlunger-si-accontenta-della-top-ten-saccardi-e-out"
+  },
   {
    "id": 413026,
    "publisert": "2026-12-14 12:50",
