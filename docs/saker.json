@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-14T18:15:19.514Z",
- "antall": 1234,
+ "oppdatert": "2026-12-14T18:29:07.084Z",
+ "antall": 1235,
  "saker": [
+  {
+   "id": 422331,
+   "publisert": "2026-12-14 19:22",
+   "publisert_iso": "2026-12-14T18:22:21.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Årets Kitzbühel-helt går glipp av hjemmerentene på Saslong",
+   "ingress": "Helten fra årets Kitzbühel-renn vil ikke stille til start under hjemmekonkurransene på Saslong.",
+   "spik": "Helten fra årets Kitzbühel-renn vil ikke stille til start under hjemmekonkurransene på Saslong i Val Gardena. Artikkelteksten gir ikke navn på utøveren, men Kitzbühel-helten i 2025 var sloveneren Stefan Hadalin eller en av de østerrikske fartskjørerne — mest sannsynlig siktes det til en rytter som seiret på Streif eller i kombinasjonen. Saslong er en klassisk utforbakke i Sør-Tirol som vanligvis arrangerer renn i desember, og en fravær der er et tap for den lokale fansen.",
+   "utovere": [
+    "Miha Hrobat"
+   ],
+   "land": [
+    "SLO"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/junak-letosnjega-kitzbuehela-bo-izpustil-domace-tekme-na-saslongu/803271"
+  },
   {
    "id": 422023,
    "publisert": "2026-12-14 19:10",
