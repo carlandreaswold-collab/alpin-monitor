@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-19T13:12:39.487Z",
- "antall": 1275,
+ "oppdatert": "2026-12-19T13:16:53.529Z",
+ "antall": 1286,
  "saker": [
+  {
+   "id": 425822,
+   "publisert": "2026-12-19 14:05",
+   "publisert_iso": "2026-12-19T13:05:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Braekken vant klassikeren i Val di Fassa – Saccardi ble nummer fire",
+   "ingress": "Theodor Braekken tok seieren på Aloch-løypa i Val di Fassa, mens italienske Tommy Saccardi endte på en fjerdeplass i den prestisjetunge klassikeren.",
+   "spik": "Theodor Braekken vant slalåmklassikeren på Aloch-løypa i Val di Fassa på Europa Cup, hans fjerde karriereseier på dette nivået og tredje i slalåm. Den norske 2004-modellen har hatt en krevende sesongstart etter en hjernerystelse pådratt under trening, men klatret tre plasser i andreomgangen og slo finske Pohjolainen, som vant dagen før i Obereggen. Italienske Tommy Saccardi, som tok andreplassen i Val di Fassa for ett år siden, endte på fjerdeplass – 45 hundredeler bak i første omgang og akkurat utenfor pallen i finalen.",
+   "utovere": [
+    "Pietro Pizzato",
+    "Theodor Braekken"
+   ],
+   "land": [
+    "ITA",
+    "NOR"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/tommy-saccardi-chiude-4-sulla-aloch-la-classicissima-in-val-di-fassa-e-di-un-super-theodor-braekken"
+  },
   {
    "id": 425762,
    "publisert": "2026-12-19 13:47",
@@ -20,6 +41,25 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/kaja-kajzer-zabkar-zmagovalka-mastersa-v-tadzikistanu/803793"
+  },
+  {
+   "id": 425670,
+   "publisert": "2026-12-19 13:30",
+   "publisert_iso": "2026-12-19T12:30:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "De italienske jentene sikter mot storslalåm – Agnelli erstatter Zenere. Pirovano: «Underlaget virket bedre enn i går, men...»",
+   "ingress": "Det italienske kvinnelaget retter nå fokus mot storslalåm, der Agnelli tar plassen til Zenere. Pirovano kommenterte forholdene på løypa.",
+   "spik": "Det italienske kvinnelaget retter fokus mot storslalåm i St. Moritz søndag, der Benedetta Agnelli tar plassen til Asja Zenere som sliter med ryggsmerter. Det er Agnellis tredje verdenscupstart. Super-G-rennet lørdag ble avlyst på grunn av tåke og svak snø på Corviglia-løypa, og været er fortsatt usikkert foran søndagens slalåm. Marta Bassino, Sofia Goggia og Laura Pirovano er blant dem som uttalte seg etter den lange ventetiden om morgen.",
+   "utovere": [
+    "Laura Pirovano"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/le-azzurre-ora-pensano-al-gigante-agnelli-al-posto-di-zenere-pirovano-il-fondo-sembrava-anche-migliore-di-ieri-poi"
   },
   {
    "id": 425708,
@@ -82,6 +122,21 @@
    "url": "https://sport.orf.at/stories/3166467/"
   },
   {
+   "id": 425671,
+   "publisert": "2026-12-19 13:00",
+   "publisert_iso": "2026-12-19T12:00:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Offisielt: Val Gardena mister nok et renn – utforrenn avlyst",
+   "ingress": "Val Gardena må gi opp enda et renn denne sesongen, etter at utforrennet offisielt er avlyst. Skuffelsen er stor i arrangørleiren.",
+   "spik": "Val Gardena mister nok et renn denne sesongen etter at tåken over Saslong-løypa ikke lettet, og lørdagens utforrenn ble offisielt avlyst like etter klokken 13. Det var allerede kjørt en forkortet utgave av utforrenn torsdag, vunnet av Dominik Paris foran Odermatt og Casse, og super-G-rennet fredag ble også avlyst. Med tre mislykkede hastighetsprøver på herresiden er det nå svært krevende å finne plass til alle erstatningsrennene i en allerede tett kalender.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/amarezza-pura-la-val-gardena-deve-rinunciare-ad-un-altra-gara-e-ufficiale-la-cancellazione-della-discesa"
+  },
+  {
    "id": 425729,
    "publisert": "2026-12-19 12:50",
    "publisert_iso": "2026-12-19T11:50:37.000Z",
@@ -97,6 +152,21 @@
    "url": "https://sport.orf.at/stories/3166466/"
   },
   {
+   "id": 425672,
+   "publisert": "2026-12-19 12:35",
+   "publisert_iso": "2026-12-19T11:35:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Bagnis nær historisk hattrick i Cortina – kun ett hundredels sekund fra tredje strake pall",
+   "ingress": "Den italienske stjernen Bagnis leverte et imponerende renn i Cortina og miste tredje strake pallplass med kun ett hundredels sekund.",
+   "spik": "Dette bakgrunnsnotatet gjelder skjeletonsport, ikke alpint: Amedeo Bagnis var ett hundredels sekund fra en tredje strake pallplass på skeleton-verdenscupen i Cortina, der sørkoreanske Seunggi Jung vant. Bagnis tok sin åttende verdenscuppall og klatret forbi tyske Felix Keisinger i sammendraget. Ettersom saken ikke omhandler alpint, men skeleton, er det begrenset alpin kontekst å tilføre.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/skeleton/news/bagnis-non-scende-piu-dal-podio-finale-clamoroso-a-cortina-l-asso-azzurro-a-1-centesimo-dal-tris-in-fila"
+  },
+  {
    "id": 425731,
    "publisert": "2026-12-19 12:22",
    "publisert_iso": "2026-12-19T11:22:02.000Z",
@@ -110,6 +180,21 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://sport.orf.at/stories/3166464/"
+  },
+  {
+   "id": 425673,
+   "publisert": "2026-12-19 12:15",
+   "publisert_iso": "2026-12-19T11:15:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Gerdol forklarer avlysningen på Corviglia: «Snøunderlagets kollaps veide tyngre enn tåken»",
+   "ingress": "Gerdol forklarer at svikten i snødekket var den viktigste årsaken til avlysningen på Corviglia, og kommenterer utsiktene for søndagens renn.",
+   "spik": "Teknisk direktør Peter Gerdol forklarte til RAI Sport at kollapsen i snødekket på Corviglia veide like tungt som tåken da det andre super-G-rennet i St. Moritz ble avlyst lørdag. Gerdol pekte på at mange dager med fuktighet og nysnø hadde tæret på underlaget, selv om sikten faktisk var marginalt bedre enn fredag da rennet ble gjennomført etter lange avbrudd. Muligheten for søndagens storslalåm er fortsatt til stede, men vær- og løypeforholdene er krevende.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/gerdol-spiega-la-cancellazione-sulla-corviglia-il-cedimento-del-manto-ha-inciso-piu-della-nebbia-per-domenica"
   },
   {
    "id": 425732,
@@ -145,6 +230,25 @@
    "url": "https://www.skinews.ch/news/2026/frauen-moritz-stattfinden/"
   },
   {
+   "id": 425675,
+   "publisert": "2026-12-19 11:20",
+   "publisert_iso": "2026-12-19T10:20:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Super-G nummer to i St. Moritz avlyst – tåke og forsinkelser setter kalenderen under press",
+   "ingress": "Tåke og gjentatte utsettelser tvang arrangørene til å avlyse det andre super-G-rennet i St. Moritz, noe som skaper utfordringer for den videre rennkalenderen.",
+   "spik": "Det andre super-G-rennet på Corviglia i St. Moritz ble avlyst lørdag morgen etter gjentatte utsettelser grunnet tåke, og er den første avlyste hastighetsgrennet på damesiden denne sesongen. Avlysningen kompliserer en allerede presset kalender, ettersom ett storslalåm fra Mont-Tremblant også mangler erstatningsdato – ett av dem er tildelt San Vigilio di Marebbe. Sofia Goggia beholder ledertroien foran Marta Bassino i super-G-sammendraget uten at det ble kjørt renn.",
+   "utovere": [
+    "Sofia Goggia"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/niente-da-fare-cancellato-il-super-g-bis-a-sankt-moritz-tra-nebbia-e-posticipi-e-ora-il-calendario"
+  },
+  {
    "id": 425764,
    "publisert": "2026-12-19 11:00",
    "publisert_iso": "2026-12-19T10:00:18.000Z",
@@ -158,6 +262,36 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/sobotni-smuk-v-val-gardeni-dokoncno-odpovedan/803774"
+  },
+  {
+   "id": 425676,
+   "publisert": "2026-12-19 11:00",
+   "publisert_iso": "2026-12-19T10:00:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Åpen slalåmkamp i Val di Fassa: Svenskene leder, Saccardi 45 hundredeler bak",
+   "ingress": "Slalåmrennet på «Aloch»-løypa i Val di Fassa er svært jevnt, med Sverige i tet og Italias Saccardi 45 hundredeler bak etter første omgang.",
+   "spik": "Svenske William Hansson ledet etter første omgang på Aloch-løypa i Val di Fassa på Europa Cup, kun fem hundredeler foran landsmann Jakobsen, mens regjerende Obereggen-vinner Jesper Pohjolainen lå tredje. Italienske Tommy Saccardi befant seg på sjuendeplass, 45 hundredeler bak, men hadde fortsatt muligheten til å kapre sin sjette verdenscuppall på dette nivået. Aloch-rennet var det fjerde slalåmrennet på Europa Cup for herrer denne sesongen, og løypa er kjent for sin tekniske krevende karakter.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/in-val-di-fassa-e-sfida-apertissima-per-lo-slalom-sulla-aloch-guidano-gli-svedesi-saccardi-a-45-centesimi"
+  },
+  {
+   "id": 425677,
+   "publisert": "2026-12-19 10:10",
+   "publisert_iso": "2026-12-19T09:10:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Gosau klar for sin aller første verdenscuprenn – snøkontroll godkjent til 28.–29. desember",
+   "ingress": "Gosau i Øvre Østerrike er klar til å arrangere sine første tekniske verdenscuprenn 28. og 29. desember, etter at snøkontroll er godkjent.",
+   "spik": "Østerrikske Gosau i Dachstein-West-regionen skal for første gang arrangere verdenscuprenn, med storslalåm og slalåm for kvinner 28. og 29. desember. Stedet erstatter den tradisjonelle vekslingen mellom Semmering og Lienz, der Lienz falt ut på grunn av økonomiske problemer og Semmering ventes tilbake neste sesong. Snøkontrollen er godkjent, og de østerrikske utøverne har fordelen av å ha trent på løypa, som er ny for samtlige konkurrenter.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/gosau-pronta-per-la-sua-prima-volta-controllo-neve-ok-il-28-29-dicembre-in-alta-austria-le-prove-tecniche-di-fine-anno"
   },
   {
    "id": 425736,
@@ -175,6 +309,21 @@
    "url": "https://sport.orf.at/stories/3166457/"
   },
   {
+   "id": 425678,
+   "publisert": "2026-12-19 09:30",
+   "publisert_iso": "2026-12-19T08:30:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Zenere ikke i form – trekker seg fra dagens super-G. Rulfi: «Enormt arbeid for å stille til start»",
+   "ingress": "Asja Zenere er ikke i toppform og har trukket seg fra super-G-rennet. Trener Rulfi sier det krevde et enormt arbeid bare å vurdere deltagelse.",
+   "spik": "Asja Zenere, som endte på 17.-plass i fredagens super-G i St. Moritz, trakk seg fra lørdagens renn på grunn av ryggsmerter og vil heller ikke stille til start i søndagens storslalåm. Teknisk direktør Rulfi beskrev det store arbeidet løypepersonalet hadde lagt ned for å gjøre banen klar etter snøfall natt til lørdag, og stilte spørsmål ved om rennet kunne gjennomføres under like vilkår for alle kjørere på grunn av varierende sikt. Zenere er en av Italias lovende fartskjørere og har fått begrenset uttelling denne sesongen.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/asja-zenere-non-e-al-meglio-arriva-la-rinuncia-al-super-g-odierno-rulfi-dopo-la-ricognizione-lavoro-enorme-per-farcela"
+  },
+  {
    "id": 425689,
    "publisert": "2026-12-19 09:17",
    "publisert_iso": "2026-12-19T08:17:33.000Z",
@@ -190,6 +339,21 @@
    "url": "https://www.skinews.ch/video/2026/europacup-slalom-maenner-fassa/"
   },
   {
+   "id": 425679,
+   "publisert": "2026-12-19 09:15",
+   "publisert_iso": "2026-12-19T08:15:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Ny snø i Val Gardena tvinger startstreken ned – ingen fullversjon av Saslong i år",
+   "ingress": "Ytterligere snøfall i Val Gardena fører til at startstreken senkes igjen, og den komplette Saslong-løypa vil ikke bli kjørt denne sesongen.",
+   "spik": "Nytt snøfall natt til lørdag tvang arrangørene i Val Gardena til å senke startstreken på Saslong-løypa for andre gang denne helgen, noe som betyr at den fullstendige klassiske Saslong-utforruten ikke vil bli kjørt i det hele tatt denne sesongen. Dominik Paris ledet startfeltet med startnummer 7 foran den forkortede løypen, der også Marcel Hirscher-erstatter Marco Odermatt med det røde sammenlagtledertrøyen og formsterke Vincent Kriechmayr var blant favorittene. Saslong er en av de mest tradisjonsrike utforløypene i verdenscupen og pleier å by på noen av sesongens mest spektakulære renn.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/altra-neve-in-val-gardena-start-di-nuovo-abbassato-quest-anno-non-avremo-la-discesa-completa-della-saslong"
+  },
+  {
    "id": 425767,
    "publisert": "2026-12-19 08:36",
    "publisert_iso": "2026-12-19T07:36:04.000Z",
@@ -203,6 +367,26 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/drugi-zenski-superveleslalom-v-st-moritzu-odpovedan/803762"
+  },
+  {
+   "id": 425681,
+   "publisert": "2026-12-19 07:55",
+   "publisert_iso": "2026-12-19T06:55:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Super-G nummer to i St. Moritz starter 10.30 – Zenere åpner for Italia foran Curtoni, Goggia og Bassino",
+   "ingress": "Det andre super-G-rennet i St. Moritz starter klokken 10.30 under skiftende værforhold, med Zenere som første italiener etterfulgt av Curtoni, Goggia og Bassino.",
+   "spik": "Det andre super-G-rennet i St. Moritz starter klokken 11.00 etter at starten ble utsatt en halvtime på grunn av nysnø og tåke på Corviglia-løypa. Italia møter til start med store ambisjoner: Sofia Goggia og Marta Bassino topper verdenscupstatistikken i super-G denne sesongen og starter med startnummer 9 og 10. Det første super-G-rennet fredag ble vunnet av amerikanske Lauren Macuga, mens Goggia tok en ny pallplass og bekreftet sin sterke form i farten denne vinteren.",
+   "utovere": [
+    "Marta Bassino",
+    "Sofia Goggia"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/alle-1030-il-via-del-super-g-bis-a-st-moritz-meteo-in-evoluzione-zenere-apre-la-lista-azzurra-poi-curtoni-goggia-e-bassino"
   },
   {
    "id": 425782,
