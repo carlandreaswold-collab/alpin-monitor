@@ -1,7 +1,37 @@
 {
- "oppdatert": "2026-12-19T17:45:16.776Z",
- "antall": 1296,
+ "oppdatert": "2026-12-19T18:00:30.039Z",
+ "antall": 1298,
  "saker": [
+  {
+   "id": 428797,
+   "publisert": "2026-12-19 18:59",
+   "publisert_iso": "2026-12-19T17:59:13.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Auner på pallen i parallelslalåm i Davos",
+   "ingress": "Auner kapret en pallplass i parallelslalåmen i Davos.",
+   "spik": "Den 29 år gamle østerrikske snowboardkjøreren Arvid Auner tok tredjeplass i parallelslalåmen under verdenscupen i Davos lørdag, etter å ha slått amerikanske Walker Overstake i bronsefinalen. I semifinalen møtte han kanadiske Arnaud Gaudet, som til slutt vant hele konkurransen. Auner er en erfaren verdenscupkjører i parallelslalåm og representerer et østerriksk lag med bred deltakelse i Davos, der også Dominik Burgstaller, Matthäus Pink, Christoph Karner og Werner Pietsch stilte til start.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166482/"
+  },
+  {
+   "id": 428741,
+   "publisert": "2026-12-19 18:55",
+   "publisert_iso": "2026-12-19T17:55:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Lucia Dalmasso strålte i Davos: Åttende verdenscupseier med drømme-PSL",
+   "ingress": "Lucia Dalmasso leverte en drømmeprestasjón i parallelslalåmen i Davos og sikret seg sin åttende verdenscupseier.",
+   "spik": "Italienske Lucia Dalmasso fra Belluno vant parallelslalåmen i Davos og sikret seg sin åttende verdenscupseier, den andre denne sesongen. I finalen slo hun unge russiske Mariia Travinicheva, som i semifinalen overraskende hadde slått serieleder Sofija Nadyrshina. Dalmasso er OL-bronsevinner i parallelstorslalåm og en av de fremste navnene i internasjonal parallelsnowboard — seieren kom etter det hun selv beskrev som en nær perfekt gjennomføring, og stilnet eventuelle tvil etter en skuffende kvalifisering i Carezza tidligere denne sesongen.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/snowboard/news/la-notte-di-davos-e-tutta-di-lucia-super-dalmasso-ecco-l-ottavo-centro-in-coppa-con-un-psl-da-sogno"
+  },
   {
    "id": 428276,
    "publisert": "2026-12-19 18:10",
