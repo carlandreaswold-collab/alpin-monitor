@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-19T14:45:27.364Z",
- "antall": 1292,
+ "oppdatert": "2026-12-19T15:00:23.441Z",
+ "antall": 1293,
  "saker": [
+  {
+   "id": 427003,
+   "publisert": "2026-12-19 15:49",
+   "publisert_iso": "2026-12-19T14:49:10.000Z",
+   "kilde": "franceinfo",
+   "kilde_land": "FRA",
+   "tittel": "Sarrazin hopper over Bormio – stedet der han ble alvorlig skadet",
+   "ingress": "Cyprien Sarrazin velger å stå over verdenscuprennet i Bormio, samme sted der han pådro seg en alvorlig skade for to år siden.",
+   "spik": "Franske Cyprien Sarrazin velger å stå over verdenscuprennet i Bormio, stedet der han pådro seg en alvorlig skade under treningskjøring i desember 2024 og var ute av sirkuset i to år. Sarrazin er en av de mest eksplosive utforkjørerne i verden og vant flere verdenscuprenn i 2023–24-sesongen, blant annet i Bormio og Wengen. At han nå velger å hoppe over nettopp dette rennet, tyder på at de mentale og fysiske ettervirkningene etter ulykken fortsatt preger ham.",
+   "utovere": [
+    "Cyprien Sarrazin"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/cyprien-sarrazin-fait-l-impasse-sur-l-etape-de-coupe-du-monde-de-ski-a-bormio-lieu-de-sa-grave-blessure-il-y-a-deux-ans_8336583.html#xtor=RSS-3-%5Bsports%2Fsports-d-hiver%2Fski-alpin%5D"
+  },
   {
    "id": 426869,
    "publisert": "2026-12-19 15:44",
