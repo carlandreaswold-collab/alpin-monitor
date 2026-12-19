@@ -1,7 +1,610 @@
 {
- "oppdatert": "2026-12-14T22:15:21.568Z",
- "antall": 1240,
+ "oppdatert": "2026-12-19T13:12:39.487Z",
+ "antall": 1275,
  "saker": [
+  {
+   "id": 425762,
+   "publisert": "2026-12-19 13:47",
+   "publisert_iso": "2026-12-19T12:47:11.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Kaja Kajzer Žabkar vant master-renn i Tadsjikistan",
+   "ingress": "Den slovenske alpinisten Kaja Kajzer Žabkar tok seieren i master-rennet i Tadsjikistan.",
+   "spik": "Den slovenske alpinisten Kaja Kajzer Žabkar tok seieren i master-rennet i Tadsjikistan, en uvanlig arena for internasjonal alpinsport. Kajzer Žabkar er primært kjent som slalomkjører på Verdenscup-nivå og har representert Slovenia i en rekke sesonger. Slovenia har en stolt alpintradisjon med utøvere som Tina Maze og Ilka Štuhec, og investerer jevnlig i utvikling av nye talenter.",
+   "utovere": [
+    "Kaja Kajzer Žabkar"
+   ],
+   "land": [
+    "SLO"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/kaja-kajzer-zabkar-zmagovalka-mastersa-v-tadzikistanu/803793"
+  },
+  {
+   "id": 425708,
+   "publisert": "2026-12-19 13:23",
+   "publisert_iso": "2026-12-19T12:23:18.000Z",
+   "kilde": "VG",
+   "kilde_land": "NOR",
+   "tittel": "Værtrøbbel i alpinsporten – to verdenscuprenn avlyst",
+   "ingress": "",
+   "spik": "To verdenscuprenn er avlyst på grunn av værproblemer, noe som ikke er uvanlig i alpinskisirkuset der både snø, vind og temperatursvingninger stadig skaper utfordringer for arrangørene. Avlysninger får store konsekvenser for sammenlagtjaget i verdenscupen, siden poeng uteblir og planlagte reiseplaner for utøvere og lag veltes. De siste årene har klimaendringer gjort det stadig vanskeligere å gjennomføre renn i lavereliggende alpinanlegg.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.vg.no/sport/i/kM3BGA/vaertroebbel-i-alpinsporten-to-verdenscuprenn-avlyst?utm_medium=rss"
+  },
+  {
+   "id": 425686,
+   "publisert": "2026-12-19 13:06",
+   "publisert_iso": "2026-12-19T12:06:29.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Også herrenesutfarten i Val Gardena avlyst",
+   "ingress": "Herrenesutfarten i Val Gardena blir ikke gjennomført, og følger dermed i kjølvannet av andre avlysninger i helgen.",
+   "spik": "Også herrenesutfarten i Val Gardena ble avlyst i løpet av helgen, noe som betyr at flere fartsdisipliner i alpint ble strøket fra programmet i samme periode. Val Gardena, også kjent som Gröden, er et av alpinsportens mest tradisjonsrike arenaer, og Saslong-løypen er høyt verdsatt av utøverne. Avlysningen kom etter en helg preget av vanskelige værforhold med nysnø og tåke over de alpinske toppene.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/maenner-abfahrt-gardena/"
+  },
+  {
+   "id": 425726,
+   "publisert": "2026-12-19 13:05",
+   "publisert_iso": "2026-12-19T12:05:05.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Maier på sjetteplass i verdenscupen i Cortina",
+   "ingress": "Østerrikeren Maier endte på en sjetteplass under verdenscuprennet i Cortina d'Ampezzo.",
+   "spik": "Den østerrikske skeleton-utøveren Samuel Maier endte på sjetteplass under verdenscuprennet i Cortina d'Ampezzo, 0,38 sekunder bak vinneren Jung Seunggi fra Sør-Korea. Rennet gikk i den olympiske iskanalen i Cortina, og seieren til Jung kom foran italienske Amedeo Bagnis — som tok ledelsen i verdenscupen — og tyske Felix Keisinger. Den 27 år gamle tiroleren Maier kan likevel se tilbake på en god sesong, med to pallplasseringer allerede bak seg.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166468/"
+  },
+  {
+   "id": 425727,
+   "publisert": "2026-12-19 13:04",
+   "publisert_iso": "2026-12-19T12:04:28.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Herrenesutfor i Gröden også avlyst",
+   "ingress": "Også herrenesutforen i Gröden er avlyst, etter at forholdene ikke tillot gjennomføring av rennet.",
+   "spik": "Herrenesutforen i Gröden lørdag ble avlyst på grunn av nysnø og tett tåke over Saslong-løypen, samme årsak som stoppet super-G-en for damer dagen før. Rennjuryen forsøkte flere utsettelser, men ga opp klokken 13.00. Gröden er normalt en av høydepunktene i den alpine verdenscupkalenderen i desember, og løypen er kjent for sin tekniske og krevende terreng som setter store krav til fartskjørerne.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166467/"
+  },
+  {
+   "id": 425729,
+   "publisert": "2026-12-19 12:50",
+   "publisert_iso": "2026-12-19T11:50:37.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Herrenesutfor i Gröden i fare",
+   "ingress": "Herrenesutforen i Gröden står i fare for å bli avlyst på grunn av dårlige forhold på løypen.",
+   "spik": "Herrenesutforen i Gröden stod i fare for avlysning lørdag etter nysnøfall om natten og tett tåke over Saslong-løypen. Seneste mulige starttidspunkt ble satt til 13.30, og rennet ville i så fall ha gått fra reservestart — samme løsning som ble brukt torsdagens utfor. Saslong er en av alpinsportens mest tradisjonsrike løyper, og det hadde allerede vært avlysning av super-G-en fredag.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166466/"
+  },
+  {
+   "id": 425731,
+   "publisert": "2026-12-19 12:22",
+   "publisert_iso": "2026-12-19T11:22:02.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Grønt lys for verdenscuppremiere i Gosau",
+   "ingress": "Det er klart for verdenscupens første renn noensinne i Gosau etter at arrangementet fikk endelig godkjenning.",
+   "spik": "FIS ga grønt lys for verdenscupens aller første renn i Gosau i Øvre Østerrike, etter positiv snøkontroll lørdag. Rennene — et storslalåm og et slalåm for kvinner — er planlagt 28. og 29. desember, og gjør Gosau til den 27. østerrikske arenaen i alpinverdenscupens historie. Det er første gang på seks år at verdenscupen besøker Øvre Østerrike, og østerrikske Katharina Truppe har allerede trent i Gosau for å bli kjent med forholdene.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166464/"
+  },
+  {
+   "id": 425732,
+   "publisert": "2026-12-19 11:49",
+   "publisert_iso": "2026-12-19T10:49:41.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Fartsdisiplinene for damer og herrer avlyst",
+   "ingress": "Fartsdisiplinene for både damer og herrer er avlyst, og rennene vil ikke bli gjennomført som planlagt.",
+   "spik": "Lørdag ble samtlige fartsdisipliner i alpint avlyst — super-G for kvinner i St. Moritz og herrenesutforen i Gröden — på grunn av snøfall, dårlige piste-forhold og tåke. I Gröden hadde kun torsdagens utfor latt seg gjennomføre i løpet av helgen, og det med Dominik Paris som vinner foran hjemmepublikum. FIS-renndirektør Peter Gerdol understreket at sikkerheten var øverste prioritet, og at det kom mer snø enn ventet.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166461/"
+  },
+  {
+   "id": 425688,
+   "publisert": "2026-12-19 11:24",
+   "publisert_iso": "2026-12-19T10:24:45.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Super-G for kvinner i St. Moritz avlyst",
+   "ingress": "Super-G-rennet for kvinner i St. Moritz kan ikke gjennomføres og er derfor avlyst.",
+   "spik": "Super-G-rennet for kvinner i St. Moritz er avlyst og kan ikke gjennomføres. St. Moritz er en av de mest tradisjonsrike alpinarenaene i Sveits og har vært fast på verdenscupkalenderen i en årrekke. Avlysninger i fartsdisiplinene skjer oftest på grunn av vind eller dårlige snøforhold, og slike situasjoner skaper utfordringer for rennledelsen når alternative datoer skal vurderes.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [
+    "ORF Sport",
+    "Sportschau"
+   ],
+   "url": "https://www.skinews.ch/news/2026/frauen-moritz-stattfinden/"
+  },
+  {
+   "id": 425764,
+   "publisert": "2026-12-19 11:00",
+   "publisert_iso": "2026-12-19T10:00:18.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Lørdagens utfor i Val Gardena endelig avlyst",
+   "ingress": "Utforrennet i Val Gardena lørdag ble endelig avlyst etter usikkerhet om gjennomføringen.",
+   "spik": "Utforrennet for herrer i Val Gardena lørdag ble endelig avlyst etter langvarig usikkerhet om gjennomføringen. Saslong-løypen i Gröden er en av alpinsportens mest tradisjonsrike nedfarter, og rennet her inngår normalt som en fast del av verdenscupkalenderen i desember. Nysnø og tåke skapte store problemer for piste-arbeiderne, og rennjuryen forsøkte flere utsettelser før avlysningen ble et faktum.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/sobotni-smuk-v-val-gardeni-dokoncno-odpovedan/803774"
+  },
+  {
+   "id": 425736,
+   "publisert": "2026-12-19 09:54",
+   "publisert_iso": "2026-12-19T08:54:09.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Konkurranser i Gröden og St. Moritz utsatt",
+   "ingress": "Planlagte alpinrenn i Gröden og St. Moritz er blitt forskjøvet til nye tidspunkter.",
+   "spik": "Rennene i St. Moritz og Gröden ble gjentatte ganger utsatt lørdag morgen på grunn av snøfall og krevende piste-forhold. Super-G-en for kvinner i St. Moritz ble først skjøvet 30 minutter til klokken 12.00, mens herrenesutforen i Gröden ble flyttet fra 12.00 til 13.00 — med 13.30 som absolutt siste starttidspunkt. Begge rennene ble til slutt avlyst da forholdene ikke bedret seg tilstrekkelig.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166457/"
+  },
+  {
+   "id": 425689,
+   "publisert": "2026-12-19 09:17",
+   "publisert_iso": "2026-12-19T08:17:33.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Europacup-slalåm for menn i Val di Fassa – direkte fra kl. 13.30 (2. omgang)",
+   "ingress": "Andre omgang av europacup-slalåmen for menn i Val di Fassa sendes direkte fra klokken 13.30.",
+   "spik": "Andre omgang av europacup-slalåmen for menn i Val di Fassa sendes direkte fra klokken 13.30. Val di Fassa i Dolomittene er et kjent alpinsenter i Italia og er en etablert arena for europacuprennet, som fungerer som det nest høyeste nivået i alpint under verdenscupen. Europacupen er en viktig rekrutteringsarena der unge løpere kjemper om å hevde seg og ta steget opp til verdenscupsirkuset.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/video/2026/europacup-slalom-maenner-fassa/"
+  },
+  {
+   "id": 425767,
+   "publisert": "2026-12-19 08:36",
+   "publisert_iso": "2026-12-19T07:36:04.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Andre kvinnenes super-G i St. Moritz avlyst",
+   "ingress": "Det andre super-G-rennet for kvinner i St. Moritz ble avlyst.",
+   "spik": "Det andre super-G-rennet for kvinner i St. Moritz ble avlyst lørdag, etter at uværet som herjet i alpene skapte uoverkommelige problemer for arrangørene. St. Moritz er et av alpinsportens mest prestisjetunge arenaer og har vært fast vertsby for verdenscuprenn i årevis, blant annet som arrangør av VM. Rennjuryen forsøkte gjentatte utsettelser, men snøfall og dårlig priste-tilstand gjorde det umulig å garantere sikker gjennomføring.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/drugi-zenski-superveleslalom-v-st-moritzu-odpovedan/803762"
+  },
+  {
+   "id": 425782,
+   "publisert": "2026-12-18 17:49",
+   "publisert_iso": "2026-12-18T16:49:05.000Z",
+   "kilde": "franceinfo",
+   "kilde_land": "FRA",
+   "tittel": "Sarrazins mirakuløse comeback – to år etter å ha sett døden i øynene",
+   "ingress": "Cyprien Sarrazin er tilbake på alpinski-sirkuset to år etter at han nesten mistet livet i en alvorlig ulykke.",
+   "spik": "Cyprien Sarrazin er tilbake på alpinski-sirkuset to år etter at han nesten mistet livet i en alvorlig ulykke. Den franske fartsspesialisten skadet seg kritisk i utfortreningen i Bormio i desember 2024, og ble lenge liggende i koma med alvorlige hodeskader. Sarrazin hadde i forkant av ulykken markert seg som en av verdens beste utforkjørere med seirer i blant annet Wengen og Kitzbühel i sesongen 2023/24.",
+   "utovere": [
+    "Cyprien Sarrazin"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/ski-alpin-le-retour-en-piste-miraculeux-de-cyprien-sarrazin-deux-ans-apres-avoir-frole-la-mort_8335356.html#xtor=RSS-3-%5Bsports%2Fsports-d-hiver%2Fski-alpin%5D"
+  },
+  {
+   "id": 425758,
+   "publisert": "2026-12-18 16:31",
+   "publisert_iso": "2026-12-18T15:31:43.000Z",
+   "kilde": "SVT Sport",
+   "kilde_land": "SWE",
+   "tittel": "Første pallplass i verdenscupen for Ellen Westerlund: «Veldig deilig»",
+   "ingress": "Ellen Westerlund tok sin første pallplass i verdenscupen og beskriver bragden som en stor lettelse.",
+   "spik": "Svenske Ellen Westerlund tok sin aller første pallplass i verdenscupen og beskrev bragden som «veldig deilig». Westerlund tilhører en ny generasjon svenske alpinister som jobber seg opp mot verdenstoppen i teknikkdisiplinene. En pallplass i verdenscupen er et gjennombrudd for den unge utøveren og sender et tydelig signal om at svensk alpint er på vei tilbake etter flere magre år.",
+   "utovere": [
+    "Ellen Westerlund"
+   ],
+   "land": [
+    "SWE"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.svt.se/sport/parasport/forsta-pallplatsen-i-varldscupen-for-ellen-westerlund-valdigt-skont"
+  },
+  {
+   "id": 425691,
+   "publisert": "2026-12-18 15:50",
+   "publisert_iso": "2026-12-18T14:50:37.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Kronplatz overtar den avlyste storslalåmen fra Tremblant",
+   "ingress": "Etter avlysningen i Tremblant overtar Kronplatz som arrangør for storslalåmrennet.",
+   "spik": "Kronplatz i Sør-Tirol overtar som arrangør for storslalåmrennet som opprinnelig skulle vært kjørt i Tremblant i Canada. Avlysninger i Tremblant er ikke uvanlig – den canadiske destinasjonen sliter tidvis med ustabile værforhold tidlig i sesongen. Kronplatz er en av de faste alpinstadionene for kvinner i verdenscupen og arrangerer jevnlig storslalåm på sin krevende og populære Erta-løype.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/uebernimmt-abgesagten-riesenslalom/"
+  },
+  {
+   "id": 425804,
+   "publisert": "2026-12-18 15:36",
+   "publisert_iso": "2026-12-18T14:36:52.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Skuffelse for Aicher og Weidle-Winkelmann i super-G i St. Moritz",
+   "ingress": "Det ble en nedtur for de tyske utøverne Aicher og Weidle-Winkelmann under super-G-rennet i St. Moritz.",
+   "spik": "Det ble en tøff dag for de tyske fartskjørerne Emma Aicher og Kira Weidle-Winkelmann i super-G-rennet i St. Moritz fredag. Aicher kjørte ut etter gode mellomtider, mens Weidle-Winkelmann var blant de tre utøverne som måtte ut i tett tåke under en lang rennpause og beskriver forholdene som ekstremt vanskelige. Rennet ble vunnet av amerikaneren Lauren Macuga, som returnerte fra en alvorlig skade og slo ut Cornelia Hütter og Sofia Goggia.",
+   "utovere": [
+    "Cornelia Hütter",
+    "Emma Aicher",
+    "Kira Weidle-Winkelmann",
+    "Lauren Macuga",
+    "Sofia Goggia"
+   ],
+   "land": [
+    "AUT",
+    "GER",
+    "ITA",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/dsv-duo-hat-pech-in-st-moritz-macuga-gewinnt,ski-alpin-superg-stmoritz-freitag-100.html"
+  },
+  {
+   "id": 425692,
+   "publisert": "2026-12-18 15:21",
+   "publisert_iso": "2026-12-18T14:21:41.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "EC: Ramon Zenhäusern – først rådvill, deretter på pallen",
+   "ingress": "Ramon Zenhäusern startet europacuprennet usikkert, men endte til slutt på pallen etter en sterk innsats.",
+   "spik": "Sveitsiske Ramon Zenhäusern startet europacuprennet usikkert, men kjempet seg likevel opp på pallen. Zenhäusern er best kjent fra verdenscupen, der han har tatt flere seirer i slalåm og lagreiser – blant annet OL-gull i lagkonkurransen i 2018 og en rekke pallplasseringer i individuell slalåm. At han stiller i europacup tyder på at han er i en fase der han jobber seg tilbake til toppform, noe pallplassen i Val di Fassa tyder på at han er i ferd med å lykkes med.",
+   "utovere": [
+    "Ramon Zenhäusern"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/ec-ramon-zenhaeusern-erst-ratlos-dann-auf-dem-podest/"
+  },
+  {
+   "id": 425693,
+   "publisert": "2026-12-18 14:21",
+   "publisert_iso": "2026-12-18T13:21:07.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Lauren Macuga vinner Super-G i St. Moritz",
+   "ingress": "Amerikanske Lauren Macuga tok seieren i Super-G-rennet i St. Moritz.",
+   "spik": "Amerikanske Lauren Macuga vant Super-G-rennet i St. Moritz og befester seg dermed som et av de store fartstalentene i det amerikanske alpinlandslaget. Macuga er en ung utøver som har imponert i fartsdisiplinene og representerer en ny generasjon amerikanske alpinister som utfordrer de etablerte europeiske dominansene i disse øvelsene. Seieren er et viktig gjennombrudd for 23-åringen, som har vist jevn utvikling gjennom de siste sesongene.",
+   "utovere": [
+    "Lauren Macuga"
+   ],
+   "land": [
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/video/2026/lauren-macuga-gewinnt/"
+  },
+  {
+   "id": 425806,
+   "publisert": "2026-12-18 13:05",
+   "publisert_iso": "2026-12-18T12:05:46.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Se om igjen: Kvinnenes super-G i St. Moritz",
+   "ingress": "Se reprisen fra kvinnenes super-G-renn i St. Moritz.",
+   "spik": "Kvinnenes super-G i St. Moritz 18. desember 2026 ble et dramatisk renn preget av tett tåke og en lang værbetinget avbrudd. Rennet ble likevel gjennomført og endte med seier til amerikanske Lauren Macuga, som returnerte fra skade i storform. St. Moritz er et av alpinsportens klassiske arenaer og arrangerer jevnlig Verdenscuprenn for kvinner.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/super-g-der-frauen-in-st-moritz-re-live,re-live-super-g-frauen-st-moritz-100.html"
+  },
+  {
+   "id": 425694,
+   "publisert": "2026-12-18 12:44",
+   "publisert_iso": "2026-12-18T11:44:45.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Avlyst – ingen Super-G i Val Gardena fredag",
+   "ingress": "Super-G-rennet i Val Gardena fredag er avlyst og vil ikke bli gjennomført.",
+   "spik": "Super-G-rennet for menn i Val Gardena fredag er avlyst og vil ikke bli kjørt. Val Gardena, med den ikoniske Saslong-løypa, er en av alpinsportens mest prestisjefylte nedfarter og et fast innslag i verdenscupkalenderen hver desember. Avlysninger der er sjeldne, men skjer ved sterk vind eller vanskelige siktsforhold i det kupert terrenget i Dolomittene.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/abgesagt-super-gardena/"
+  },
+  {
+   "id": 425695,
+   "publisert": "2026-12-18 12:39",
+   "publisert_iso": "2026-12-18T11:39:53.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Lauren Macuga vinner sitt andre verdenscuprenn – løpet avbrutt",
+   "ingress": "Lauren Macuga sikret seg sin andre verdenscupseier, men rennet ble avbrutt før alle løperne hadde fullført.",
+   "spik": "Lauren Macuga vant sitt andre verdenscuprenn i karrieren, men rennet i St. Moritz ble avbrutt før alle løperne hadde kommet i mål. Avbrutte verdenscuprenn er relativt sjeldent og skjer vanligvis ved skader på banen, ulykker eller plutselige værforskyvninger som gjør fortsettelse uforsvarlig. At resultatet likevel ble stående, er i tråd med FIS-reglementet, som gir mulighet for å godkjenne resultater etter at et minimumsantall løpere har fullført.",
+   "utovere": [
+    "Lauren Macuga"
+   ],
+   "land": [
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/lauren-zweiten-weltcup/"
+  },
+  {
+   "id": 425696,
+   "publisert": "2026-12-18 12:28",
+   "publisert_iso": "2026-12-18T11:28:20.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Matthias Iten må avslutte sesongen 2026/27 tidlig",
+   "ingress": "Sveitsiske Matthias Iten er tvunget til å bryte sesongen 2026/27 på grunn av skade.",
+   "spik": "Sveitsiske Matthias Iten er tvunget til å avslutte sesongen 2026/27 tidlig på grunn av skade. Iten er en del av det sterke sveitsiske herrekorpset i alpint, men har aldri helt etablert seg i den absolutte verdenstoppen. Tidlige sesongavslutninger er dessverre en gjenganger i alpint, der belastningsskader og kneskader kan sette utøvere ut av spill i lange perioder.",
+   "utovere": [
+    "Matthias Iten"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/matthias-saison-abbrechen/"
+  },
+  {
+   "id": 425807,
+   "publisert": "2026-12-18 11:48",
+   "publisert_iso": "2026-12-18T10:48:39.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Tysk alpinsjef Maier: – Svært urettferdig overfor de første",
+   "ingress": "DSVs alpindirektør Wolfgang Maier reagerer på forholdene i St. Moritz og mener situasjonen var svært urettferdig for utøverne som kjørte tidlig.",
+   "spik": "Tysklands alpindirektør Wolfgang Maier gikk hardt ut mot forholdene under super-G-rennet i St. Moritz og kalte situasjonen svært urettferdig overfor de utøverne som kjørte tidligst. Rennet ble avbrutt over lang tid på grunn av tett tåke, noe som betød at en håndfull kjørere måtte fullføre løpet under langt dårligere siktforhold enn de øvrige. Maier, som har ledet DSVs alpinsatsing i mange år, er kjent for å tale klart om regelspørsmål og konkurranseforhold.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/dsv-alpindirektor-maier-sehr-unfair-gegenueber-ersten,video-int-wolfgang-maier-st-moritz-100.html"
+  },
+  {
+   "id": 425808,
+   "publisert": "2026-12-18 11:28",
+   "publisert_iso": "2026-12-18T10:28:23.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Weidle-Winkelmann: – Det var som å kjøre i blinde",
+   "ingress": "Tyske Kira Weidle-Winkelmann beskriver vanskelige siktforhold under super-G-rennet i St. Moritz.",
+   "spik": "Kira Weidle-Winkelmann beskriver forholdene under super-G-rennet i St. Moritz som å kjøre i blinde, etter at hun var blant kun tre kjørere som fullførte løpet før den lange værstansen. Den tyske fartsspesialisten har tidligere vunnet VM-sølv i utfor og er en av Tysklands mest meritterte alpinister, men opplevde fredag at tåken gjorde det nærmest umulig å se traseen ordentlig.",
+   "utovere": [
+    "Kira Weidle-Winkelmann"
+   ],
+   "land": [
+    "GER"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/kira-weidle-winkelmann-ist-ein-blindflug-gewesen,video-int-kira-weidle-winkelmann-st-moritz-100.html"
+  },
+  {
+   "id": 425783,
+   "publisert": "2026-12-18 10:51",
+   "publisert_iso": "2026-12-18T09:51:50.000Z",
+   "kilde": "franceinfo",
+   "kilde_land": "FRA",
+   "tittel": "To år etter livstruende ulykke: Sarrazin tilbake i konkurranse",
+   "ingress": "Den franske alpinisten Cyprien Sarrazin gjør comeback i konkurranseskiing to år etter at han holdt på å miste livet.",
+   "spik": "Cyprien Sarrazin gjør comeback i alpint to år etter at han holdt på å miste livet i en treningsulykke i Bormio i desember 2024. Den franske fartsspesialisten pådro seg alvorlige hodeskader og lå lenge i koma, og veien tilbake har vært lang og krevende. Sarrazin var på toppen av sin karriere da ulykken inntraff, med fire verdensupseirer den foregående sesongen, inkludert den prestisjetunge utforen i Kitzbühel.",
+   "utovere": [
+    "Cyprien Sarrazin"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/deux-ans-apres-avoir-frole-la-mort-le-skieur-cyprien-sarrazin-de-retour-a-la-competition_8334759.html#xtor=RSS-3-%5Bsports%2Fsports-d-hiver%2Fski-alpin%5D"
+  },
+  {
+   "id": 425697,
+   "publisert": "2026-12-18 09:42",
+   "publisert_iso": "2026-12-18T08:42:13.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "NorAm: Juliette Fournier på pallen i Canada",
+   "ingress": "Juliette Fournier tok en pallplass under NorAm-rennet i Canada med en sterk prestasjon.",
+   "spik": "Juliette Fournier tok en pallplass under NorAm-rennet i Canada og viser god form i den nordamerikanske cupen. NorAm-cupen er det nordamerikanske mellomleddet mellom nasjonal- og verdenscupnivå, og fungerer som en viktig scene for unge kanadiske og amerikanske alpinister som ønsker å avansere i systemet. En pallplass der er et viktig steg på veien mot en eventuell verdenscupdebut.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/juliette-fournier-faehrt/"
+  },
+  {
+   "id": 425698,
+   "publisert": "2026-12-17 15:44",
+   "publisert_iso": "2026-12-17T14:44:28.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Dominik Paris slo Marco Odermatt og tok seieren",
+   "ingress": "Dominik Paris kapret seieren foran Marco Odermatt i et dramatisk renn der sveitseren måtte se seg slått.",
+   "spik": "Italienske Dominik Paris slo Marco Odermatt og vant rennet i en duell mellom to av fartsalpinets aller største navn. Paris er en av de mest dekorerte utøverne i utfor og Super-G gjennom det siste tiåret, med over 20 verdenscupseirer og VM-gull på merittlisten. Odermatt er på sin side den dominerende skikkelsen i alpinsporten de siste sesongene, og det er sjelden han må se seg slått – noe som gjør Paris' seier ekstra meritterende.",
+   "utovere": [
+    "Dominik Paris",
+    "Marco Odermatt"
+   ],
+   "land": [
+    "ITA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/video/2026/dominik-schnappt-odermatt/"
+  },
+  {
+   "id": 425820,
+   "publisert": "2026-12-17 13:48",
+   "publisert_iso": "2026-12-17T12:48:57.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Paris overrasker i Val Gardena – tre tyskere henter poeng",
+   "ingress": "Det ble overraskelse i Val Gardena da Paris slo til, mens tre tyske utøvere sikret seg verdifull verdenscuppoeng.",
+   "spik": "Dominik Paris sørget for en stor overraskelse i utforrennet i Val Gardena 17. desember 2026, da han slo Marco Odermatt med 0,16 sekunder og avsluttet sveitsernes seiersrekke på Saslong. Paris, en rutinert italiensk fartsspesialist med en rekke Verdenscupseirer bak seg, klarte å sette bestid i tre av fem sektorer og tok sin første seier på lenge. Odermatt hadde vunnet de to foregående utgavene av rennet og var regnet som soleklar favoritt.",
+   "utovere": [
+    "Dominik Paris",
+    "Marco Odermatt"
+   ],
+   "land": [
+    "ITA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/paris-siegt-groeden-husarenritt-odermatt-geschlagen-dsv-starter-ueberzeugen,ski-alpin-groeden-abfahrt-donnerstag-100.html"
+  },
+  {
+   "id": 425810,
+   "publisert": "2026-12-17 13:27",
+   "publisert_iso": "2026-12-17T12:27:17.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Se om igjen: Herrenes utfor i Val Gardena",
+   "ingress": "Her er reprisen fra herrenes utforrenn i Val Gardena.",
+   "spik": "Herrenes utforrenn i Val Gardena 17. desember 2026 fungerte som erstatningsrenn for utforen i Beaver Creek, som tidligere ble avlyst på grunn av vær. Saslong i Val Gardena er en av de mest tradisjonsrike og krevende utforbakkene på Verdenscup-sirkuset, med lange glidepartier og tekniske utfordringer som setter fart og presisjon på prøve. Rennet endte med en overraskende seier til Dominik Paris.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/abfahrt-der-maenner-in-groeden-re-live,video-re-live-abfahrt-groeden-100.html"
+  },
+  {
+   "id": 425700,
+   "publisert": "2026-12-17 12:59",
+   "publisert_iso": "2026-12-17T11:59:43.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Dominik Paris vinner sin 21. verdenscuputfor",
+   "ingress": "Italienske Dominik Paris tok sin 21. verdenscupseier i utfor og befester sin status som en av tidenes beste utforkjørere.",
+   "spik": "Dominik Paris tok sin 21. verdenscupseier i utfor og befester dermed sin plass blant tidenes beste i den farten. 38-åringen fra Sør-Tirol har dominert utforkjøringen i over et tiår og er en av få alpinister som har vunnet i alle de klassiske utforbakkene, deriblant Saslong, Kitzbühel og Bormio. Med 21 utforseire nærmer han seg rekorden til Franz Klammer og Pirmin Zurbriggen i denne grenen.",
+   "utovere": [
+    "Dominik Paris"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/dominik-abfahrtssieg-weltcup/"
+  },
+  {
+   "id": 425701,
+   "publisert": "2026-12-17 10:37",
+   "publisert_iso": "2026-12-17T09:37:26.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Gino Caviezel avbryter sesongen 2026/27",
+   "ingress": "Sveitsiske Gino Caviezel er ferdig for sesongen 2026/27 og må avslutte sin kampanje tidligere enn planlagt.",
+   "spik": "Sveitsiske Gino Caviezel avbryter sesongen 2026/27 og er ferdig for resten av kampanjen. Caviezel er primært en slalåm- og storslalåmkjører fra Graubünden-kantonen og har slitt med skader store deler av karrieren, noe som har hindret ham i å befeste en fast plass i verdenseliten. Årsaken til det tidlige sesongslutt er foreløpig ikke kjent i detalj.",
+   "utovere": [
+    "Gino Caviezel"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/caviezel-bricht-saison/"
+  },
+  {
+   "id": 425702,
+   "publisert": "2026-12-16 15:22",
+   "publisert_iso": "2026-12-16T14:22:44.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Kriechmayr raskest i trening i Val Gardena – første renn torsdag",
+   "ingress": "Vincent Kriechmayr satte raskeste treningstid i Val Gardena foran det første rennet, som går av stabelen torsdag.",
+   "spik": "Vincent Kriechmayr satte raskeste treningstid i Val Gardena foran det første utforrennet torsdag på den klassiske Saslong-løypen. Østerrikeren er todobbelt verdensmester fra Cortina 2021, der han vant både utfor og super-G, og regnes som en av de mest allsidige fartskjørerne i verdenscupen. Val Gardena er en av sesongens mest prestisjetunge utforldestemasjoner, og Kriechmayr har tidligere vist gode resultater i denne bakken.",
+   "utovere": [
+    "Vincent Kriechmayr"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/kriechmayr-trainingsschnellster-donnerstag/"
+  },
+  {
+   "id": 425703,
+   "publisert": "2026-12-16 15:01",
+   "publisert_iso": "2026-12-16T14:01:14.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Tysk ungdomshåp ute med beinskade",
+   "ingress": "En av Tysklands store alpinhåp er skadet og må stå over renn etter å ha pådradd seg en skade i beinet.",
+   "spik": "Et av Tysklands store alpinhåp er ute av verdenscupen etter å ha pådradd seg en beinskade. Tyskland har tradisjonelt hatt få stjerner i alpinsporten de siste tiårene, men har investert tungt i utvikling av unge kjørere for å bygge opp en ny generasjon. En slik skade er et alvorlig tilbakeslag, særlig for en ung utøver midt i den viktigste fasen av karriereutviklingen.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/deutsche-nachwuchs-beinverletzung/"
+  },
+  {
+   "id": 425821,
+   "publisert": "2026-12-15 15:14",
+   "publisert_iso": "2026-12-15T14:14:50.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Palamaras gir det tyske skiteamet håp – tok verdenscuppoeng på omveier",
+   "ingress": "Nickco Palamaras har tatt en uvanlig vei til verdenscupen og gir det tyske alpinlandslaget fornyet optimisme.",
+   "spik": "22-årige Nickco Palamaras fra SC Garmisch overrasket stort da han ved sitt tredje Verdenscup-slalomstart kjørte inn til 20. plass i Val d'Isère og sikret sitt første slalompoeng i Verdenscupen. Palamaras har tatt en uvanlig vei til toppidrett, med forbundsskifte og et alvorlig korsbåndskade underveis, men har på kort tid markert seg med poeng også i riesenslalom. ARD-ekspert Felix Neureuther roste ham stort, men DSV-sjef Wolfgang Maier ber om at forventningene dempes.",
+   "utovere": [
+    "Nickco Palamaras"
+   ],
+   "land": [
+    "GER"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/nickco-palamaras-auf-umwegen-zu-weltcup-punkten,ski-alpin-potraet-nickco-palamaras-100.html"
+  },
   {
    "id": 425553,
    "publisert": "2026-12-14 23:10",
