@@ -1,6 +1,6 @@
 {
- "oppdatert": "2026-12-19T15:00:23.441Z",
- "antall": 1293,
+ "oppdatert": "2026-12-19T15:15:34.187Z",
+ "antall": 1294,
  "saker": [
   {
    "id": 427003,
@@ -38,7 +38,7 @@
     "BRA",
     "SUI"
    ],
-   "kategori": "",
+   "kategori": "sportslig",
    "flere_kilder": [],
    "url": "https://www.sportschau.de/wintersport/ski-alpin/warum-die-absagen-von-groeden-odermatt-unter-druck-setzen,ski-alpin-gesamtweltcup-groeden-marco-odermatt-lucas-pinheiro-braathen-100.html"
   },
@@ -168,6 +168,21 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/kaja-kajzer-zabkar-zmagovalka-mastersa-v-tadzikistanu/803793"
+  },
+  {
+   "id": 427141,
+   "publisert": "2026-12-19 13:45",
+   "publisert_iso": "2026-12-19T12:45:04.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Herrekonkurranse i gang i Engelberg",
+   "ingress": "Herrerenn er i gang i Engelberg i det som lover å bli en spennende konkurranse.",
+   "spik": "Herrerennene er i gang i Engelberg i Sveits, et klassisk alpinsted som huser verdenscuprenn hvert år i desember. Bakken på Titlis-massivet byr typisk på utfordrende forhold og er spesielt kjent for utfor- og superG-konkurranser. Engelberg har gjennom årene vært arena for mange dramatiske oppgjør og markerer gjerne overgangen til juleoppholdet i verdenscupen.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/v-englebergu-se-zacenja-se-moska-tekma/803789"
   },
   {
    "id": 425670,
