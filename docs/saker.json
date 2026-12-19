@@ -1,7 +1,32 @@
 {
- "oppdatert": "2026-12-19T21:45:05.014Z",
- "antall": 1301,
+ "oppdatert": "2026-12-19T22:00:20.262Z",
+ "antall": 1302,
  "saker": [
+  {
+   "id": 431257,
+   "publisert": "2026-12-19 22:57",
+   "publisert_iso": "2026-12-19T21:57:45.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Alta Badia inviterer til klassiker",
+   "ingress": "Det ikoniske alpinrennet i Alta Badia er klart for en ny utgave av den tradisjonsrike klassikeren på gigantslalåmbanen.",
+   "spik": "Gigantslalåmrennet i Alta Badia, kalt «moren til alle gigantslalåm», er klar for ny utgave på den berømte Gran Risa-banen. Marco Schwarz stiller som titelforsvarer etter sin seier der i fjor — hans første verdenscupseier etter et alvorlig korsbåndbrudd i slutten av 2023. Marcel Hirscher er også påmeldt, han har vunnet rennet seks ganger tidligere. I tillegg venter et nytt oppgjør om verdenscupledelsen mellom Marco Odermatt og Lucas Pinheiro Braathen.",
+   "utovere": [
+    "Lucas Braathen",
+    "Marcel Hirscher",
+    "Marco Odermatt",
+    "Marco Schwarz"
+   ],
+   "land": [
+    "AUT",
+    "BRA",
+    "NED",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166473/"
+  },
   {
    "id": 429670,
    "publisert": "2026-12-19 20:25",
