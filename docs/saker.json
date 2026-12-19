@@ -1,7 +1,26 @@
 {
- "oppdatert": "2026-12-19T14:15:33.868Z",
- "antall": 1290,
+ "oppdatert": "2026-12-19T14:30:19.725Z",
+ "antall": 1291,
  "saker": [
+  {
+   "id": 426583,
+   "publisert": "2026-12-19 15:15",
+   "publisert_iso": "2026-12-19T14:15:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Italienske alpinister klare for Bormio – Franzoni usikker",
+   "ingress": "De italienske alpinistene retter nå blikket mot Bormio, men det er usikkert om Franzoni stiller. Schieder kommenterer at vinteren endelig har ankommet.",
+   "spik": "Det italienske alpinlandslaget reiser til Bormio etter en blandet uke i Val Gardena, der bare én av tre planlagte renn ble gjennomført. I den kortere utforrennet torsdag tok Dominik Paris seier, mens Mattia Casse ble nummer tre – begge seirer bidro til tre pallplasser totalt for Italia i Val Gardena 2025. Det er usikkert om Giovanni Franzoni rekker å delta i Bormio, han som tok sin første verdenscuppall nettopp på Saslong for ett år siden. Paris leder nå kampen om utforkula, men har 67 poeng opp til ledende Marco Odermatt.",
+   "utovere": [
+    "Giovanni Franzoni"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/jet-azzurri-ora-c-e-bormio-col-dubbio-franzoni-schieder-almeno-e-arrivato-l-inverno"
+  },
   {
    "id": 426446,
    "publisert": "2026-12-19 15:09",
@@ -11,8 +30,12 @@
    "tittel": "Korsbåndskade – nå har det også rammet den andre Bocock-søsteren",
    "ingress": "Den andre Bocock-søsteren har pådratt seg et korsbåndsbrudd, og deler dermed samme skjebne som søsteren.",
    "spik": "Den andre Bocock-søsteren har pådratt seg et korsbåndsbrudd, og deler dermed den samme tunge skjebnen som søsteren. Korsbåndsskader er en av de mest fryktede i alpinsporten og krever gjerne 9–12 måneder rehabilitering. At begge søstrene i samme familie rammes av den samme alvorlige skaden, er en særlig trist situasjon — og dessverre ikke uvanlig i en idrett der risikoen for kneskader er høy.",
-   "utovere": [],
-   "land": [],
+   "utovere": [
+    "Mary Bocock"
+   ],
+   "land": [
+    "USA"
+   ],
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.skinews.ch/news/2026/kreuzbandriss-schwester-erwischt/"
