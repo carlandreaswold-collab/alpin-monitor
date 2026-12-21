@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-21T21:16:36.399Z",
- "antall": 1355,
+ "oppdatert": "2026-12-21T21:30:19.443Z",
+ "antall": 1356,
  "saker": [
+  {
+   "id": 437616,
+   "publisert": "2026-12-21 22:26",
+   "publisert_iso": "2026-12-21T21:26:36.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Meillard vinner nattslalåmen, Straßer skuffer",
+   "ingress": "Loïc Meillard tok seieren i nattslalåmen, mens tyske Linus Straßer endte med en skuffende prestasjon.",
+   "spik": "Loïc Meillard vant nattslalåmen i Alta Badia og tok dermed sin første Verdenscupseier. Sveitseren satte tonen allerede med startnummer én i første omgang, og holdt unna i et jevnt finalethriller foran Clément Noël og finske Eduard Hallberg. Tyske Linus Straßer slet tungt med kraftig snøfall og måtte tørke brillene tre ganger underveis i første omgang – han endte sist og var hele 2,77 sekunder bak vinneren. Meillard har lenge vært regnet som et av alpinsportens største talenter, og seieren kom etter mange pallplasseringer uten triumf.",
+   "utovere": [
+    "Linus Straßer",
+    "Loïc Meillard"
+   ],
+   "land": [
+    "GER",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/regional/br/br-slalom-in-alta-badia-meillard-triumphiert-strasser-enttaeuscht-102.html"
+  },
   {
    "id": 437195,
    "publisert": "2026-12-21 22:07",
