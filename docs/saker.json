@@ -1,7 +1,49 @@
 {
- "oppdatert": "2026-12-21T21:00:35.174Z",
- "antall": 1353,
+ "oppdatert": "2026-12-21T21:15:32.730Z",
+ "antall": 1355,
  "saker": [
+  {
+   "id": 437195,
+   "publisert": "2026-12-21 22:07",
+   "publisert_iso": "2026-12-21T21:07:46.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Meillard vinner i Alta Badia – sikrer første seier denne sesongen",
+   "ingress": "Sveitsiske Loïc Meillard tok sin første sesongseier med en overbevisende prestasjon i Alta Badia.",
+   "spik": "Sveitsiske Loïc Meillard vant nattslalåmen i Alta Badia og sikret seg dermed sin første sesongsseier i Verdenscupen 2026/27. Meillard, som er regjererende OL-mester og verdensmester i slalåm, fullførte seieren foran Clément Noël og Eduard Hallberg. Det er verdt å merke seg at Meillard sto på pallen i samme renn i 2024 og 2025 — henholdsvis som nummer to og tre — og endelig klatret til topps på tredje forsøk. Den 30 år gamle neuenburgeren er en av de mest allsidige alpinistene i Sveits og konkurrerer jevnlig i både tekniske og fartsdisipliner.",
+   "utovere": [
+    "Clement Noel",
+    "Loïc Meillard"
+   ],
+   "land": [
+    "FRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/alta-badia-sl-b/"
+  },
+  {
+   "id": 437291,
+   "publisert": "2026-12-21 22:03",
+   "publisert_iso": "2026-12-21T21:03:28.000Z",
+   "kilde": "franceinfo",
+   "kilde_land": "FRA",
+   "tittel": "Clément Noël tar andreplass i Alta Badia-slalåmen – slått av Meillard",
+   "ingress": "Franske Clément Noël endte på andreplass i slalåmen i Alta Badia, kun slått av sveitsiske Loïc Meillard.",
+   "spik": "Clément Noël tok andreplass i nattslalåmen i Alta Badia, kun slått av sveitseren Loïc Meillard. Podieplasen var den 35. i Noëls karriere og viser at franskmannen fortsatt er blant verdens beste slalåmkjørere. Noël, som vant OL-gull i slalåm i Beijing i 2022, har i mange sesonger vært en av de mest konsistente utøverne i disiplinen. Rennet ble gjennomført om natten og under krevende forhold på den kjente Gran Risa-løypa i De dolomittiske Alper.",
+   "utovere": [
+    "Clement Noel",
+    "Loïc Meillard"
+   ],
+   "land": [
+    "FRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/coupe-du-monde/le-francais-clement-noel-s-empare-de-la-2e-place-sur-le-slalom-d-alta-badia-simplement-battu-par-le-suisse-loic-meillard_8339153.html#xtor=RSS-3-%5Bsports%2Fsports-d-hiver%2Fski-alpin%5D"
+  },
   {
    "id": 437083,
    "publisert": "2026-12-21 21:56",
