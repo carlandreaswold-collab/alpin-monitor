@@ -1,7 +1,75 @@
 {
- "oppdatert": "2026-12-21T20:45:05.585Z",
- "antall": 1350,
+ "oppdatert": "2026-12-21T21:00:35.174Z",
+ "antall": 1353,
  "saker": [
+  {
+   "id": 437083,
+   "publisert": "2026-12-21 21:56",
+   "publisert_iso": "2026-12-21T20:56:45.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Meillard vinner slalåm i Alta Badia",
+   "ingress": "Loïc Meillard tok seieren i slalåmrennet i Alta Badia.",
+   "spik": "Loïc Meillard vant slalåmrennet i Alta Badia og feiret sin tiende seier i verdenscupen totalt. Sveitseren slo Clément Noel med 0,48 sekunder, mens finske Eduard Hallberg tok tredjeplassen. Meillard er en av de mest allsidige alpinistene på touren og har vunnet renn i flere disipliner. Beste østerrikere var Michael Matt på 14. plass.",
+   "utovere": [
+    "Adrian Pertl",
+    "Clement Noel",
+    "Joshua Sturm",
+    "Loïc Meillard"
+   ],
+   "land": [
+    "AUT",
+    "FRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166564/"
+  },
+  {
+   "id": 437099,
+   "publisert": "2026-12-21 21:54",
+   "publisert_iso": "2026-12-21T20:54:56.000Z",
+   "kilde": "SVT Sport",
+   "kilde_land": "SWE",
+   "tittel": "Gustav Wissting med karrierebeste i Alta Badia",
+   "ingress": "Svenske Gustav Wissting leverte sitt beste karriereresultat i Alta Badia-rennet.",
+   "spik": "21 år gamle Gustav Wissting leverte karrierens beste verdenscupresultat med en åttendeplass i slalåmen i Alta Badia. Svensken lå på 28. plass etter første omgang, men satte den raskeste andrekjøringen av alle og ledet lenge resultatlisten. For bare drøyt en måned siden satte han sin daværende personlige rekord med 17. plass i Levi – nå har han forbedret den kraftig. Wissting er ett av de mest lovende navnene i svensk slalåm.",
+   "utovere": [
+    "Gustav Wissting"
+   ],
+   "land": [
+    "SWE"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.svt.se/sport/alpint/gustav-wisstings-succe-karriarsbasta-i-alta-badia"
+  },
+  {
+   "id": 437027,
+   "publisert": "2026-12-21 21:50",
+   "publisert_iso": "2026-12-21T20:50:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Meillard slo tilbake Noel og vant på Gran Risa – Braathen bommet",
+   "ingress": "Loïc Meillard avviste utfordringen fra Clément Noel og vant på Gran Risa, mens Lucas Pinheiro Braathen skuffet med en feil underveis.",
+   "spik": "Loïc Meillard avviste utfordringen fra OL-mester Clément Noel og vant nattslalåmen på Gran Risa i Alta Badia. Lucas Pinheiro Braathen, som ledet den samlede verdenscupstillingen og hadde et strålende andreomdrag underveis, bommet i sluttpartiet og måtte nøye seg med sjuendeplass. Braathen konkurrerer for Brasil etter å ha representert Norge tidligere i karrieren, og er en av favoritene i slalåmcupen denne sesongen. Meillard sikret dermed sin første seier i slalåm denne sesongen.",
+   "utovere": [
+    "Clement Noel",
+    "Henrik Kristoffersen",
+    "Loïc Meillard",
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA",
+    "FRA",
+    "NOR",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/pinheiro-braathen-sbaglia-meillard-respinge-noel-e-si-sblocca-sulla-gran-risa-italia-nulla-o-quasi"
+  },
   {
    "id": 436801,
    "publisert": "2026-12-21 21:24",
