@@ -1,7 +1,30 @@
 {
- "oppdatert": "2026-12-21T16:30:18.477Z",
- "antall": 1337,
+ "oppdatert": "2026-12-21T16:45:19.530Z",
+ "antall": 1338,
  "saker": [
+  {
+   "id": 434338,
+   "publisert": "2026-12-21 17:30",
+   "publisert_iso": "2026-12-21T16:30:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Uten Shiffrin: Hvem tar kommandoen i Courchevel?",
+   "ingress": "Med Shiffrin fraværende er det åpent hvem som vil dominere i Courchevel. Aicher starter som nummer 1, Colturi som nummer 7.",
+   "spik": "Mikaela Shiffrin er fraværende i Courchevel, der hun i fjor dominerte fullstendig, og det skaper et åpent felt i det som er sesongensfjerde slalomrenn for kvinner. Lena Colturi, piemontesisk-albanske tenåringen som stiller med albansk lisens, leder sammenlagt og i slalomcupen, men ble slått av Camille Rast i Killington – og Rast er bare 91 poeng bak. Emma Aicher åpner rennet med startnummer 1, mens Zrinka Ljutic, som starter som nummer 15, regnes blant de store favorittene. Fra Italia er Della Mea det store håpet med startnummer 10.",
+   "utovere": [
+    "Emma Aicher",
+    "Lara Colturi",
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "ALB",
+    "GER",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/senza-shiffrin-chi-sara-la-regina-della-notte-di-courchevel-la-startlist-n-1-per-aicher-il-7-per-colturi"
+  },
   {
    "id": 434204,
    "publisert": "2026-12-21 17:18",
