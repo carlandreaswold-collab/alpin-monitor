@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-21T14:45:16.815Z",
- "antall": 1334,
+ "oppdatert": "2026-12-21T15:00:20.084Z",
+ "antall": 1335,
  "saker": [
+  {
+   "id": 433140,
+   "publisert": "2026-12-21 15:55",
+   "publisert_iso": "2026-12-21T14:55:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Giada D'Antonio tilbake etter 310 dager – tok 4.-plass i FIS-renn vunnet av Pohjolainen",
+   "ingress": "Giada D'Antonio returnerte til konkurransescenen i Val Pusteria etter 310 dagers fravær og tok en 4.-plass, mens Rosa Pohjolainen vant FIS-rennet.",
+   "spik": "Den italienske slalomtalentet Giada D'Antonio returnerte til konkurransescenen i Val Pusteria etter 310 dagers fravær, og tok en sterk 4.-plass i et FIS-renn vunnet av finske Rosa Pohjolainen. 17-åringen fra San Sebastiano al Vesuvio pådro seg et alvorlig korsbåndskade i høyre kne under trening i Dobbiaco 14. februar – midt under det som skulle vært hennes første OL. D'Antonio lå på 2.-plass bare ett hundredels sekund bak Pohjolainen etter første omgang, men falt tilbake til 4.-plass i finalen. Neste steg er trolig Europacupen i januar.",
+   "utovere": [
+    "Giada D'Antonio",
+    "Rosa Pohjolainen"
+   ],
+   "land": [
+    "FIN",
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/in-val-pusteria-lo-stop-e-ora-il-ritorno-310-giorni-dopo-giada-d-antonio-e-tornata-con-un-4-posto-nella-fis-vinta-da-rosa-pohjo"
+  },
   {
    "id": 432842,
    "publisert": "2026-12-21 15:25",
