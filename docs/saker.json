@@ -1,7 +1,30 @@
 {
- "oppdatert": "2026-12-21T17:45:36.866Z",
- "antall": 1343,
+ "oppdatert": "2026-12-21T18:00:19.882Z",
+ "antall": 1344,
  "saker": [
+  {
+   "id": 435144,
+   "publisert": "2026-12-21 18:45",
+   "publisert_iso": "2026-12-21T17:45:26.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Meillard leder i tett snøvær",
+   "ingress": "Loïc Meillard tok ledelsen under vanskelige forhold med tett snøfall.",
+   "spik": "Loïc Meillard leder slalåmrennet i Alta Badia etter første omgang med 0,21 sekunder foran Lucas Pinheiro Braathen, mens fjorårets vinner Atle Lie McGrath ligger på tredjeplass med 0,50 sekunder opp. Rennet ble preget av tett snøfall og vanskelige siktforhold, noe som særlig gikk utover de østerrikske løperne. Meillard er en av de mest allsidige alpinistene på verdenscirkusen og har vunnet i både tekniske og fartsdisipliner. Den 30 år gamle sveitseren har vært en fast topp-ti-løper i slalåm og storslalåm gjennom flere sesonger.",
+   "utovere": [
+    "Atle Lie McGrath",
+    "Loïc Meillard",
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA",
+    "NOR",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166556/"
+  },
   {
    "id": 434938,
    "publisert": "2026-12-21 18:40",
