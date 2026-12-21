@@ -1,7 +1,37 @@
 {
- "oppdatert": "2026-12-21T15:15:06.324Z",
- "antall": 1335,
+ "oppdatert": "2026-12-21T15:30:21.653Z",
+ "antall": 1337,
  "saker": [
+  {
+   "id": 433494,
+   "publisert": "2026-12-21 16:25",
+   "publisert_iso": "2026-12-21T15:25:15.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Robin Peter ny utfortrener",
+   "ingress": "Robin Peter er utnevnt til ny trener for utforkjørerne.",
+   "spik": "Artikkelteksten handler om fotballtreneren Robin Peter som blir ny trener for Sturm Graz i den østerrikske Bundesliga – ikke om alpint. Det er trolig en feilkobling i kildematerialet. Basert på tittelen «Robin Peter ny utfortrener» kan det dreie seg om en trenerrolle i alpint, men det finnes ikke grunnlag i den tilgjengelige teksten til å skrive et presist bakgrunnsnotat om dette.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166545/"
+  },
+  {
+   "id": 433438,
+   "publisert": "2026-12-21 16:25",
+   "publisert_iso": "2026-12-21T15:25:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Nysnø og ny utfordring: Slalåm på Gran Risa starter 17.45",
+   "ingress": "Etter et fint snøfall er scenen satt for en tøff slalåmkonkurranse på Gran Risa, med start klokken 17.45.",
+   "spik": "Alta Badia-slalåmen på Gran Risa-bakken er for første gang arrangert under kunstig belysning, med start klokken 17.45. Lucas Pinheiro Braathen er regnet som favoritt med startnummer 7, mens Loïc Meillard åpner løypen og jakter sin første seier denne sesongen. Gran Risa er en av de mest tradisjonsrike bakkene på World Cup-kalenderen, og Italia-duoen med Alex Vinatzer på startnummer 11 leder an for hjemmepublikummet. Henrik Kristoffersen-utfordreren Atle Lie McGrath er forsvarende vinner av nettopp dette rennet.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/tanta-umidita-e-un-altra-sfida-tosta-alle-1745-si-comincia-1-manche-sulla-gran-risa-per-uno-slalom-da-samba"
+  },
   {
    "id": 433140,
    "publisert": "2026-12-21 15:55",
