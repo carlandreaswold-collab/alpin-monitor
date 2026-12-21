@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-21T18:15:20.188Z",
- "antall": 1345,
+ "oppdatert": "2026-12-21T18:30:18.291Z",
+ "antall": 1346,
  "saker": [
+  {
+   "id": 435388,
+   "publisert": "2026-12-21 19:25",
+   "publisert_iso": "2026-12-21T18:25:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Vinatzer eneste som tok seg videre på Gran Risa – Pizio og Saccardi skuffet",
+   "ingress": "Vinatzer var den eneste som avanserte til 2. omgang på Gran Risa. Pizio viste mot, men det holdt ikke, mens Saccardi skuffet stort. «Man kunne nesten ikke se noe», sa utøverne.",
+   "spik": "Alex Vinatzer var den eneste italienske utøveren som tok seg videre til 2. omgang i slalåmen på Gran Risa i Alta Badia, med 15.-plass og 2,04 sekunder opp til ledende Meillard. Forholdene var krevende, særlig for de første startende, og Vinatzer selv beskrev det slik at «man kunne nesten ikke se noe». Debutanten Alessandro Pizio viste mot, men uten å kvalifisere seg, mens Saccardi skuffet. Italia sliter tungt i de tekniske grenene og er i stor grad avhengig av Vinatzer, den 27 år gamle gardinaseren fra Ortisei.",
+   "utovere": [
+    "Alessandro Pizio",
+    "Alex Vinatzer"
+   ],
+   "land": [
+    "ITA",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/il-coraggio-di-pizio-non-basta-delude-saccardi-il-solo-vinatzer-dentro-alla-2-manche-sulla-gran-risa-non-si-vedeva-quasi-nulla"
+  },
   {
    "id": 435328,
    "publisert": "2026-12-21 18:53",
