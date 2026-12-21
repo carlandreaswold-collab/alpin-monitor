@@ -1,7 +1,47 @@
 {
- "oppdatert": "2026-12-21T12:45:05.710Z",
- "antall": 1329,
+ "oppdatert": "2026-12-21T13:00:25.775Z",
+ "antall": 1331,
  "saker": [
+  {
+   "id": 432059,
+   "publisert": "2026-12-21 13:52",
+   "publisert_iso": "2026-12-21T12:52:51.000Z",
+   "kilde": "franceinfo",
+   "kilde_land": "FRA",
+   "tittel": "Forklarer hvorfor slalåmkjører Antoine Azzolin ba om sin egen diskvalifikasjon etter andreplass i Val d'Isère",
+   "ingress": "Antoine Azzolin valgte selv å be om diskvalifikasjon etter å ha kommet på andreplass i slalåmrennet i Val d'Isère.",
+   "spik": "Den franske slalåmkjøreren Antoine Azzolin ba selv om å bli diskvalifisert etter å ha kommet på andreplass i verdenscuprennet i Val d'Isère 13. desember – det beste resultatet i karrieren hans. Diskvalifiseringen ble godkjent av Det internasjonale skiforbundet (FIS) søndag 21. desember. Azzolin er en ung franskmann som fortsatt er i startfasen av sin internasjonale karriere, og saken vakte oppsikt fordi han selv tok initiativet til å melde fra om en regelbrudd som kostet ham en historisk pallplass.",
+   "utovere": [
+    "Antoine Azzolin"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/coupe-du-monde/on-vous-explique-pourquoi-le-skieur-antoine-azzolin-a-demande-son-propre-declassement-apres-sa-deuxieme-place-sur-le-slalom-de-val-d-isere_8338610.html#xtor=RSS-3-%5Bsports%2Fsports-d-hiver%2Fski-alpin%5D"
+  },
+  {
+   "id": 431951,
+   "publisert": "2026-12-21 13:45",
+   "publisert_iso": "2026-12-21T12:45:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Aicher kåret til årets kvinne i Tyskland – klar for comebacket i Courchevel",
+   "ingress": "Emma Aicher er kåret til årets kvinne i Tyskland og gjør seg klar til renn i Courchevel, mens Andreja Slokar er tilbake for Sverige.",
+   "spik": "Emma Aicher er kåret til årets kvinne i idretten i Tyskland og stiller til start i slalåmrennet i Courchevel tirsdag kveld, der hun er en av de store favorittene etter at Mikaela Shiffrin har trukket seg. Den bayerske allroundkjøreren har hatt en trøblete sesongstart med få poeng fra Beaver Creek og ingen fra super-G i St. Moritz, og trenger et sterkt resultat for å hevde seg i sammendraget. Andreja Slokar er tilbake for Slovenia etter å ha stått over Killington, mens Sverige stiller uten Hector men med Swenn Larsson og Aronsson Elfman i troppen.",
+   "utovere": [
+    "Andreja Slokar",
+    "Emma Aicher"
+   ],
+   "land": [
+    "GER",
+    "SLO"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/aicher-eletta-donna-dell-anno-in-germania-e-pronta-al-riscatto-a-courchevel-svezia-a-3-punte-torna-slokar"
+  },
   {
    "id": 431506,
    "publisert": "2026-12-21 12:50",
