@@ -1,7 +1,22 @@
 {
- "oppdatert": "2026-12-21T18:00:19.882Z",
- "antall": 1344,
+ "oppdatert": "2026-12-21T18:15:20.188Z",
+ "antall": 1345,
  "saker": [
+  {
+   "id": 435328,
+   "publisert": "2026-12-21 18:53",
+   "publisert_iso": "2026-12-21T17:53:30.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Čeh: Jeg følte meg ikke lenger velkommen i Ptuj",
+   "ingress": "Den slovenske alpinisten Čeh avslørte at han ikke lenger følte seg velkommen i Ptuj, noe han også merket under treningen.",
+   "spik": "Den slovenske alpinisten Filip Čeh avslørte at han ikke lenger følte seg velkommen i hjembyen Ptuj, noe han også merket under treningen. Čeh er en av Slovenias mest lovende alpinister og har konkurrert på World Cup-nivå, men har slitt med å etablere seg blant toppnavnene. Slovenia har en sterk alpintradisjon med utøvere som Ilka Štuhec og Žan Kranjec, noe som gjør kampen om resurser og støtte tøff for de som ikke leverer topp resultater.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/ceh-na-ptuju-nisem-bil-vec-dobrodosel-to-sem-obcutil-tudi-na-treningu/803976"
+  },
   {
    "id": 435144,
    "publisert": "2026-12-21 18:45",
