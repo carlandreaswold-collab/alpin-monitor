@@ -1,6 +1,6 @@
 {
- "oppdatert": "2026-12-21T14:30:16.200Z",
- "antall": 1333,
+ "oppdatert": "2026-12-21T14:45:16.815Z",
+ "antall": 1334,
  "saker": [
   {
    "id": 432842,
@@ -16,6 +16,29 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/tra-cinque-giorni-la-1-prova-sulla-stelvio-poi-dalla-sfilata-degli-sci-club-alle-gare-sara-show-a-bormio"
+  },
+  {
+   "id": 433028,
+   "publisert": "2026-12-21 15:22",
+   "publisert_iso": "2026-12-21T14:22:09.000Z",
+   "kilde": "VG",
+   "kilde_land": "NOR",
+   "tittel": "Braathen kjører fra verden: – Rask og lekende",
+   "ingress": "",
+   "spik": "Lucas Pinheiro Braathen har hatt en formidabel høstsesong og leder verdenscupen sammenlagt med 156 poeng ned til Marco Odermatt. Den Brasil-representerende eksnordmannen har vunnet seks av ni renn, inkludert fire storslalåmseire og to i slalåm, og fører an i begge tekniske disiplinsklassifiseringer. Viaplay-ekspert Kjetil Jansrud karakteriserer formen som «nesten historisk bra» og peker på at Braathen nå er oppe på adelskalenderen blant de aller beste. Odermatt, som vant sammenlagtcupen fire sesonger på rad, har fått færre muligheter til å hente inn underslaget fordi en rekke fartsrenn er blitt avlyst.",
+   "utovere": [
+    "Kjetil Jansrud",
+    "Lucas Braathen",
+    "Marco Odermatt"
+   ],
+   "land": [
+    "BRA",
+    "NOR",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.vg.no/sport/i/JnEMRR/lucas-pinheiro-braathen-representerer-ny-teknisk-retning-i-alpin?utm_medium=rss"
   },
   {
    "id": 432544,
