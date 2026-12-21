@@ -1,21 +1,27 @@
 {
- "oppdatert": "2026-12-21T16:15:06.945Z",
+ "oppdatert": "2026-12-21T16:30:18.477Z",
  "antall": 1337,
  "saker": [
   {
-   "id": 433494,
-   "publisert": "2026-12-21 16:25",
-   "publisert_iso": "2026-12-21T15:25:15.000Z",
-   "kilde": "ORF Sport",
-   "kilde_land": "AUT",
-   "tittel": "Robin Peter ny utfortrener",
-   "ingress": "Robin Peter er utnevnt til ny trener for utforkjørerne.",
-   "spik": "Artikkelteksten handler om fotballtreneren Robin Peter som blir ny trener for Sturm Graz i den østerrikske Bundesliga – ikke om alpint. Det er trolig en feilkobling i kildematerialet. Basert på tittelen «Robin Peter ny utfortrener» kan det dreie seg om en trenerrolle i alpint, men det finnes ikke grunnlag i den tilgjengelige teksten til å skrive et presist bakgrunnsnotat om dette.",
-   "utovere": [],
-   "land": [],
+   "id": 434204,
+   "publisert": "2026-12-21 17:18",
+   "publisert_iso": "2026-12-21T16:18:47.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Slalomspesialist Luke Winters forlater skisirkuset",
+   "ingress": "Slalomspesialist Luke Winters avslutter sin karriere i alpinverden.",
+   "spik": "Den amerikanske slalomspesialisten Luke Winters legger opp som 29-åring etter å ha gjennomført 70 verdenscuprenn i løpet av karrieren. Han representerte USA i både OL og VM, og avslutter karrieren i en sesong der flere amerikanske alpinister har gitt seg, blant dem Tommy Ford og Wiley Maple. Winters var aldri helt i verdenstoppen i slalomklassen, men bidro til amerikansk skiracing gjennom en lang og stabil løperkarriere.",
+   "utovere": [
+    "Luke Winters",
+    "Tommy Ford",
+    "Wiley Maple"
+   ],
+   "land": [
+    "USA"
+   ],
    "kategori": "",
    "flere_kilder": [],
-   "url": "https://sport.orf.at/stories/3166545/"
+   "url": "https://www.skinews.ch/news/2026/spezialist-verlaesst-skizirkus/"
   },
   {
    "id": 433438,
