@@ -1,7 +1,49 @@
 {
- "oppdatert": "2026-12-21T17:00:19.387Z",
- "antall": 1338,
+ "oppdatert": "2026-12-21T17:15:30.104Z",
+ "antall": 1340,
  "saker": [
+  {
+   "id": 434638,
+   "publisert": "2026-12-21 18:10",
+   "publisert_iso": "2026-12-21T17:10:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "De sterkeste herjet i Alta Badia-stormen: Meillard slår Pinheiro Braathen med to tideler",
+   "ingress": "Meillard tok ledelsen med to tidelers margin foran Pinheiro Braathen i det turbulente rennet i Alta Badia, mens de norske løperne fulgte hakk i hæl.",
+   "spik": "I et kraftig snøvær på Gran Risa-løypa i Alta Badia lå Loïc Meillard og Lucas Pinheiro Braathen suverent an til pause etter første omgang av slalåmrennet, skilt av kun to tideler. Pinheiro Braathen, som representerer Brasil etter å ha skiftet nasjonalitet fra Norge, begikk en feil øverst i løypa, men hentet inn mye av det tapte med en imponerende avslutning. Henrik Kristoffersen lå på fjerdeplass, et halvt sekund bak, mens norske utøvere ellers fulgte tett. Andre omgang ble avviklet i lettere snøvær enn det ekstreme føret under første omgang.",
+   "utovere": [
+    "Loïc Meillard",
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/nella-bufera-dell-alta-badia-i-piu-forti-sono-sempre-loro-meillard-con-2-decimi-su-pinheiro-braathen-poi-i-norge"
+  },
+  {
+   "id": 434730,
+   "publisert": "2026-12-21 17:45",
+   "publisert_iso": "2026-12-21T16:45:02.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Meillard utnyttet startnummer 1 strålende – Pinheiro Braathen bare 21 hundredeler bak",
+   "ingress": "Meillard leverte en imponerende kjøring fra startnummer 1, mens Pinheiro Braathen holdt seg tett innpå med kun 21 hundredelers margin.",
+   "spik": "Loïc Meillard åpnet første omgang av slalåmrennet i Alta Badia fra startnummer 1 og leverte en imponerende kjøring til tross for krevende forhold. Lucas Pinheiro Braathen, som leder både verdenscupen sammenlagt og spesialslalåmcupen, fulgte bare 21 hundredeler bak til tross for en feil i den øvre delen av løypa. Meillard er togangs OL-mester fra Milano-Cortina 2026 og har vært en av sesongens mest dominerende profiler, og duellen mellom de to toppkandidatene fortsetter i andre omgang.",
+   "utovere": [
+    "Loïc Meillard",
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/meillard-odlicno-unovcil-stevilko-1-pinheiro-braathen-zaostaja-le-21-stotink/803913"
+  },
   {
    "id": 434338,
    "publisert": "2026-12-21 17:30",
