@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-21T22:00:18.668Z",
- "antall": 1358,
+ "oppdatert": "2026-12-21T22:15:24.117Z",
+ "antall": 1360,
  "saker": [
+  {
+   "id": 438111,
+   "publisert": "2026-12-21 23:05",
+   "publisert_iso": "2026-12-21T22:05:35.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Meillard tok første sesongseier i slalåmen i Alta Badia",
+   "ingress": "Loic Meillard sikret seg sin første seier denne sesongen ved å vinne slalåmen i Alta Badia.",
+   "spik": "Loic Meillard sikret seg sin første sesongseier ved å vinne slalåmen i Alta Badia, med franske Clément Noël på andreplass og Eduard Hallberg fra Finland på tredjeplass. Meillard, som representerer Sveits og kommer fra Neuchâtel, er regjerende verdensmester og olympisk mester i slalåm. Seieren bekrefter at han fortsetter i toppform etter sine store triumfer, og viser at han igjen er en dominerende kraft i verdenscupen i de tekniske disiplinene.",
+   "utovere": [
+    "Clement Noel",
+    "Loïc Meillard"
+   ],
+   "land": [
+    "FRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/video/2026/saisonsieg-meillard-gewinnt/"
+  },
   {
    "id": 437942,
    "publisert": "2026-12-21 22:55",
@@ -407,6 +428,25 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/meillard-odlicno-unovcil-stevilko-1-pinheiro-braathen-zaostaja-le-21-stotink/803913"
+  },
+  {
+   "id": 438192,
+   "publisert": "2026-12-21 17:45",
+   "publisert_iso": "2026-12-21T16:45:02.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Meillard vant nattslalåmen i Alta Badia",
+   "ingress": "Loic Meillard vant overbevisende nattslalåmen i Alta Badia.",
+   "spik": "Loic Meillard vant overbevisende nattslalåmen i Alta Badia. Sveitseren er regjerende verdensmester og olympisk mester i slalåm, og regnes som en av de fremste tekniske kjørerne i verdenscupen. Alta Badia er en av de mest tradisjonsrike stoppene på verdenscupturneen, og nattslalåmen der trekker stort publikum og skaper en unik stemning i de italienske Dolomittene.",
+   "utovere": [
+    "Loïc Meillard"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/meillard-zanesljivo-dobil-nocni-slalom-v-alti-badii/803913"
   },
   {
    "id": 434338,
