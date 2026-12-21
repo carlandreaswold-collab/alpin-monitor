@@ -1,7 +1,27 @@
 {
- "oppdatert": "2026-12-21T22:15:24.117Z",
- "antall": 1360,
+ "oppdatert": "2026-12-21T22:30:17.939Z",
+ "antall": 1361,
  "saker": [
+  {
+   "id": 438248,
+   "publisert": "2026-12-21 23:25",
+   "publisert_iso": "2026-12-21T22:25:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Frankrike glemmer Azzolin-saken med seks utøvere i topp 17 og Noels pallplass",
+   "ingress": "Frankrike leverte en sterk lagprestasjon med seks utøvere blant de 17 beste, og Noel tok pallplass. Hallberg advares foran rennet i Campiglio.",
+   "spik": "Frankrike viste lagstyrke i nattslalåmen i Alta Badia, med seks utøvere blant de 17 beste og Clément Noel på pallen. Dette kom i kjølvannet av Azzolin-saken, som skapte intern uro i det franske alpinlandslaget. Noel, som er OL-mester i slalåm fra Beijing 2022, bekreftet sin sterke form og uttrykte glede på vegne av både seg selv og laget. Rennet ble vunnet av Loic Meillard, mens Kristoffersen nå sikter mot en historisk fjerde seier på 3Tre-rennet i Madonna di Campiglio.",
+   "utovere": [
+    "Antoine Azzolin",
+    "Clement Noel"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/la-francia-dimentica-il-caso-azzolin-con-6-atleti-in-top-17-e-il-podio-di-noel-contento-per-me-e-il-team-hallberg-occhio-a-camp"
+  },
   {
    "id": 438111,
    "publisert": "2026-12-21 23:05",
