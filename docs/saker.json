@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-21T19:00:10.095Z",
- "antall": 1346,
+ "oppdatert": "2026-12-21T19:15:22.585Z",
+ "antall": 1347,
  "saker": [
+  {
+   "id": 435839,
+   "publisert": "2026-12-21 20:10",
+   "publisert_iso": "2026-12-21T19:10:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Kl. 21.00 avgjøres alt i natt som avslutter to dager i Badia: Pinheiro Braathen og Meillard, opp til dere!",
+   "ingress": "Alt avgjøres klokken 21.00 i den avsluttende natten av todagersarrangementet i Badia, der Pinheiro Braathen og Meillard kjemper om seieren.",
+   "spik": "I annenomgangen av slalåmen i Alta Badia klokken 21.00 gjenstår det avgjørende duellen mellom Lucas Pinheiro Braathen og Loïc Meillard, med bare 21 hundredeler mellom dem etter førstegangen – nesten identisk situasjon som i Val d'Isère tidligere i sesongen. Braathen, som kjører for Brasil etter å ha forlatt det norske landslaget i 2022, leder verdenscupen sammenlagt og jakter sin fjerde slalåmseier i karrieren. Meillard er regjerende olympisk mester i slalåm fra Milano-Cortina og en av de mest formsterke teknikkjørerne på touren. Treningssjef Mike Pircher, kjent fra samarbeidet med Marcel Hirscher, legger opp løypa for Braathen i annenomgangen.",
+   "utovere": [
+    "Loïc Meillard",
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/alle-2100-per-decidere-tutto-nella-notte-che-chiude-la-due-giorni-badiota-pinheiro-braathen-meillard-a-voi"
+  },
   {
    "id": 435388,
    "publisert": "2026-12-21 19:25",
