@@ -1,7 +1,504 @@
 {
- "oppdatert": "2026-12-19T22:15:10.988Z",
- "antall": 1302,
+ "oppdatert": "2026-12-21T12:30:08.854Z",
+ "antall": 1329,
  "saker": [
+  {
+   "id": 431506,
+   "publisert": "2026-12-21 12:50",
+   "publisert_iso": "2026-12-21T11:50:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "3Tre-spektakel i Madonna di Campiglio – Franz Klammer blant gjestene",
+   "ingress": "Nattrennet 3Tre i Madonna di Campiglio bød på stor stemning, med alpinlegenden Franz Klammer som æresgjest.",
+   "spik": "Nattrennet 3Tre i Madonna di Campiglio gikk av stabelen med stor atmosfære og alpinlegenden Franz Klammer som en av æresgjestene. 3Tre er et av alpinsportens mest ikoniske slalåmrenn, kjent for den unike kveldsstemningen og det engasjerte italienske publikummet. Franz Klammer, som vant olympisk gull i utfor i Innsbruck 1976, er en av tidenes mest folkekjære alpinister og løfter alltid stemningen når han er til stede.",
+   "utovere": [
+    "Franz Klammer"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/3tre-che-spettacolo-nella-grande-notte-di-campiglio-anche-un-super-ospite-come-franz-klammer"
+  },
+  {
+   "id": 431507,
+   "publisert": "2026-12-21 12:15",
+   "publisert_iso": "2026-12-21T11:15:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Blardone hyller Braathen: – Minner meg om en ung Hirscher",
+   "ingress": "Tidligere alpinstjerne Max Blardone sammenligner Lucas Pinheiro Braathen med Marcel Hirscher i hans storhetstid, men er forsiktig med å spå sammenlagtseier.",
+   "spik": "Tidligere italienske alpinstjerne Max Blardone sammenligner Lucas Pinheiro Braathen med en ung Marcel Hirscher, men er forsiktig med å spå at brasilianeren tar sammenlagtseieren denne sesongen. Blardone var selv en fremragende storslalåmkjører gjennom 2000-tallet og vet hva som skal til for å lykkes over tid. Hirscher dominerte verdenscupen i åtte strake sesonger fra 2011 til 2019, og en slik sammenligning er et enormt kompliment til Braathen.",
+   "utovere": [
+    "Lucas Braathen",
+    "Marcel Hirscher"
+   ],
+   "land": [
+    "BRA",
+    "NED"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/max-blardone-incorona-pinheiro-braathen-in-lui-rivedo-lo-strapotere-del-primo-hirscher-per-la-coppa-e-presto-ma"
+  },
+  {
+   "id": 431508,
+   "publisert": "2026-12-21 11:45",
+   "publisert_iso": "2026-12-21T10:45:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Pirovano, Goggia og Bassino forbereder seg til Fassa-etappen",
+   "ingress": "De italienske alpinstjernene Pirovano, Goggia og Bassino trener på «La VolatA» frem til onsdag, med tanke på rennet i Val di Fassa 9.–10. januar.",
+   "spik": "Italienske Federica Brignone, Sofia Goggia og Marta Bassino forbereder seg til fartsdisiplinene i Val di Fassa 9.–10. januar ved å trene på La Volata-løypa frem til onsdag. Goggia er en av verdens beste utforkjørere og to ganger vinner av utfor-verdenscupen, mens Bassino har utmerket seg i tekniske og fartsdisipliner. Val di Fassa er en viktig arena for italiensk alpinisme, og et heimepublikum gir ekstra motivasjon for de tre stjernene.",
+   "utovere": [
+    "Laura Pirovano",
+    "Marta Bassino",
+    "Sofia Goggia"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/pirovano-goggia-e-bassino-su-la-volata-fino-a-mercoledi-le-big-azzurre-preparano-la-tappa-fassana-del-9-10-gennaio"
+  },
+  {
+   "id": 431596,
+   "publisert": "2026-12-21 11:41",
+   "publisert_iso": "2026-12-21T10:41:53.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Janža forlenger kontrakten med Gornik",
+   "ingress": "Den slovenske alpinisten Janža har forlenget sin kontrakt med klubben Gornik.",
+   "spik": "Den slovenske alpinisten Janža har forlenget kontrakten med klubben Gornik. Gornik er en av Slovenias mest anerkjente alpinklubber og har fostret flere profilerte utøvere. Kontraktsforlengelsen sikrer klubbkontinuitet for kjøreren inn i neste sesong.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/janza-podaljsal-pogodbo-z-gornikom/803931"
+  },
+  {
+   "id": 431597,
+   "publisert": "2026-12-21 10:23",
+   "publisert_iso": "2026-12-21T09:23:16.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Første omgang i nattslalåmen i Alta Badia klokken 17.45",
+   "ingress": "Den første omgangen i nattslalåmen i Alta Badia kjøres klokken 17.45.",
+   "spik": "Nattslalåmen i Alta Badia gjennomføres for første gang i Verdenscupen, med første omgang satt til klokken 17.45. Flutlichtrennet i Alta Badia er en nyvinning i programmet denne sesongen, og konseptet med nattslalåm er kjent fra Madonna di Campiglio og Schladming, der det tiltrekker seg enorme seerskarr. Gran Risa-løypa i flombelysning gir unike TV-bilder og en spesiell stemning for de fremmøtte tilskuerne i Dolomittene.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/ob-17-45-prva-voznja-nocnega-slaloma-v-alta-badii/803913"
+  },
+  {
+   "id": 431510,
+   "publisert": "2026-12-21 09:35",
+   "publisert_iso": "2026-12-21T08:35:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Braathen må øke forspranget før Bormio – Odermatt langt foran i storslalåmcupen",
+   "ingress": "Lucas Pinheiro Braathen trenger flere poeng før Bormio, mens Marco Odermatt allerede har et solid forsprang i storslalåmcupen.",
+   "spik": "Lucas Pinheiro Braathen trenger å øke forspranget sitt i storslalåmcupen før rennet i Bormio, mens Marco Odermatt allerede har bygget seg et solid forsprang. Odermatt har dominert storslalåmdisiplinen de siste sesongene og vunnet sammenlagtcupen fire år på rad. Braathen, som nå representerer Brasil etter å ha skiftet nasjonalitet fra Norge, har vist sterk form i storslalåm og er blant de få som realistisk kan utfordre sveitseren om sesongtittelen.",
+   "utovere": [
+    "Lucas Braathen",
+    "Marco Odermatt"
+   ],
+   "land": [
+    "BRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/pinheiro-braathen-deve-cercare-l-allungo-prima-di-bormio-odermatt-gia-molto-lontano-nella-coppa-di-gigante"
+  },
+  {
+   "id": 431564,
+   "publisert": "2026-12-21 09:33",
+   "publisert_iso": "2026-12-21T08:33:26.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Østerrikske menn jakter første slalåmpall",
+   "ingress": "Det østerrikske herrelandslaget i alpint søker sitt første pallplassering i slalåm denne sesongen.",
+   "spik": "Det østerrikske herrelandslaget i slalåm venter fortsatt på sin første pallplassering i VM-vinteren 2026–27, etter at Michael Matts femteplass i hjemmerennet i Gurgl foreløpig er lagets beste resultat. Cheftrainer Marko Pfeifer peker på 26-åringen Joshua Sturm som det største håpet, og laget sikter seg inn på to nattslalåm i Alta Badia og Madonna di Campiglio før jul. Østerrike har historisk sett vært en stormakt i slalåm, men har slitt med å hevde seg i verdenstoppen de siste sesongene.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166517/"
+  },
+  {
+   "id": 431511,
+   "publisert": "2026-12-21 09:20",
+   "publisert_iso": "2026-12-21T08:20:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Miradoli operert i Lyon – starter ny comeback-kamp",
+   "ingress": "Romane Miradoli er operert i Lyon og er klar for nok en tøff comeback-prosess. – Jeg vil fortsette å drømme stort, sier hun.",
+   "spik": "Franske Romane Miradoli er operert i Lyon og står overfor nok en lang vei tilbake etter skade. Den 29 år gamle alpinisten har hatt en karriere preget av alvorlige skader, men har gang på gang klart å kjempe seg tilbake til toppnivå. Til tross for motgangen er hun klar for å ta opp kampen igjen, og sier selv at hun vil fortsette å drømme stort.",
+   "utovere": [
+    "Romane Miradoli"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/romane-miradoli-e-stata-operata-a-lione-inizia-una-nuova-rincorsa-continuero-a-sognare-in-grande"
+  },
+  {
+   "id": 431513,
+   "publisert": "2026-12-20 22:05",
+   "publisert_iso": "2026-12-20T21:05:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Shiffrin hopper over Courchevel – møtes i Gosau",
+   "ingress": "Mikaela Shiffrin har bestemt seg for å stå over rennet i Courchevel og vil i stedet tilbringe tid med Aleksander Aamodt Kilde før de møtes i Gosau.",
+   "spik": "Mikaela Shiffrin har valgt å stå over slalåmrennet i Courchevel og vil i stedet tilbringe tid med kjæresten Aleksander Aamodt Kilde. Shiffrin er tidenes mestvinnende alpinist med over 90 verdenscupseiere og er normalt en av favorittene i tekniske disipliner. Paret skal møtes til felles konkurranse i Gosau, der Shiffrin planlegger å være tilbake i rennmodus.",
+   "utovere": [
+    "Aleksander Aamodt Kilde",
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "NOR",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/shiffrin-ha-deciso-niente-courchevel-passero-del-tempo-con-aleks-ci-vediamo-a-gosau"
+  },
+  {
+   "id": 431514,
+   "publisert": "2026-12-20 19:55",
+   "publisert_iso": "2026-12-20T18:55:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Sveits og Østerrike klare til Courchevel – Rast jakter ny seier",
+   "ingress": "Sveits og Østerrike har offentliggjort sine tropper til Courchevel. Camille Rast er klar for å forsvare seieren, mens Liensberger og Gallhuber fortsatt er ute.",
+   "spik": "Sveits og Østerrike har tatt ut sine tropper til slalåmrennet i Courchevel, der sveitsiske Camille Rast stiller som en av favorittene etter å ha vunnet senest i samme bakke. For Østerrike er det imidlertid urolig foran rennet, ettersom Katharina Liensberger og Eva-Maria Gallhuber fortsatt er ute med skader. Liensberger er tidligere slalåmverdensmeister og hennes fravær svekker det østerrikske laget merkbart.",
+   "utovere": [
+    "Camille Rast",
+    "Katharina Gallhuber",
+    "Katharina Liensberger"
+   ],
+   "land": [
+    "AUT",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/svizzera-e-austria-ufficializzano-le-scelte-per-courchevel-rast-per-il-bis-ancora-ai-box-liensberger-e-gallhuber"
+  },
+  {
+   "id": 431515,
+   "publisert": "2026-12-20 19:00",
+   "publisert_iso": "2026-12-20T18:00:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "FIS roser Azzolin for selv å ha bedt om diskvalifikasjon",
+   "ingress": "Det internasjonale skiforbundet FIS hyller Antoine Azzolins selvpålagte diskvalifikasjon som et eksemplarisk uttrykk for idrettens verdier.",
+   "spik": "FIS hyller Antoine Azzolin etter at franskmannen selv ba om å bli diskvalifisert etter å ha oppdaget at han hadde begått en regelbrudd under et renn. Azzolins handlingen er blitt trukket fram som et eksemplarisk uttrykk for fair play og idrettens grunnleggende verdier. FIS understreker at slike handlinger er med på å styrke tilliten til sporten og sette standarden for riktig sportslig atferd på alle nivåer.",
+   "utovere": [
+    "Antoine Azzolin"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/la-fis-ringrazia-azzolin-ma-dovrebbe-porsi-altre-domande-un-gesto-esemplare-che-incarna-i-valori-del-nostro-sport"
+  },
+  {
+   "id": 431516,
+   "publisert": "2026-12-20 18:30",
+   "publisert_iso": "2026-12-20T17:30:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Feurstein sesongskadet – avulsjonsskade tvinger østerrikeren ut",
+   "ingress": "Lukas Feursteins sesong er over etter en avulsjonsskade i adduktoren. Den unge østerrikske talentet står overfor nok et comeback.",
+   "spik": "Lukas Feurstein er ferdig for sesongen etter å ha pådratt seg en avulsjonsskade i adduktoren, der muskelen har revet seg løs fra festepunktet. Den unge østerrikske alpinisten rakk å vise lovende form i verdenscupen og ble sett på som et av de store talentene i det østerrikske alpinlandslaget. Skaden er alvorlig og krever operasjon og lang rehabilitering, noe som gjør at Feurstein nå må starte nok en tøff comeback-prosess.",
+   "utovere": [
+    "Patrick Feurstein"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/anche-la-stagione-di-lukas-feurstein-e-finita-avulsione-ossea-dell-adduttore-il-talento-austriaco-chiamato-all-ennesimo-recuper"
+  },
+  {
+   "id": 431517,
+   "publisert": "2026-12-20 18:05",
+   "publisert_iso": "2026-12-20T17:05:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Meillard jakter første seier – Braathen favoritt i Alta Badia-slalåmen",
+   "ingress": "Loïc Meillard starter med startnummer 1 og drømmer om sin første seier, men Lucas Pinheiro Braathen er likevel regnet som favoritt i Alta Badia-slalåmen.",
+   "spik": "Loïc Meillard åpner slalåmrennet i Alta Badia med startnummer 1 og jakter sin første verdenscupseier i slalåm, en disiplin der han lenge har vært blant de jevneste uten å nå helt til topps. Lucas Pinheiro Braathen er likevel regnet som favoritt, og brasilianeren med norske røtter har vunnet slalåmrenn i verdenscupen tidligere. Braathen har vist sterk form gjennom vinteren og vil bruke Alta Badia til å befeste posisjonen sin i slalåmcupen.",
+   "utovere": [
+    "Loïc Meillard",
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/meillard-per-la-prima-vittoria-e-col-n-1-ma-il-favorito-e-sempre-pinheiro-braathen-la-startlist-dello-slalom-in-alta-badia"
+  },
+  {
+   "id": 431523,
+   "publisert": "2026-12-20 17:59",
+   "publisert_iso": "2026-12-20T16:59:54.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Hofteskade bekreftet – sesongslutt for Lukas Feurstein",
+   "ingress": "Lukas Feurstein er ferdig for sesongen etter at en hofteskade er bekreftet.",
+   "spik": "Østerrikske Lukas Feurstein er ferdig for sesongen etter at en hofteskade er bekreftet. Feurstein, som er 24 år gammel, har etablert seg som et av Østerrikes største slalåmtalenter de siste sesongene og har jevnlig vært på pallen i verdenscupen. Skaden er et alvorlig tilbakeslag for en utøver som var i ferd med å slå gjennom for fullt på øverste nivå.",
+   "utovere": [
+    "Patrick Feurstein"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/hueftverletzung-bestaetigt-saisonende/"
+  },
+  {
+   "id": 431524,
+   "publisert": "2026-12-20 17:28",
+   "publisert_iso": "2026-12-20T16:28:57.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Stor gest – Antoine Azzolin ba om sin egen diskvalifikasjon",
+   "ingress": "Antoine Azzolin viste stor sportslig ærlighet da han selv ba om å bli diskvalifisert.",
+   "spik": "Franske Antoine Azzolin viste bemerkelsesverdig sportslig redelighet da han selv ba om å bli diskvalifisert etter et renn. Slike handlinger er sjeldne i internasjonal toppsport og vekker stor oppsikt i alpinmiljøet. Azzolin er en relativt ung og lite profilert utøver på verdenscupen, og episoden setter ham i svært godt lys uavhengig av det sportslige resultatet.",
+   "utovere": [
+    "Antoine Azzolin"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/antoine-beantragte-disqualifikation/"
+  },
+  {
+   "id": 431636,
+   "publisert": "2026-12-20 17:23",
+   "publisert_iso": "2026-12-20T16:23:50.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Braathen vant i Alta Badia – seiret i regnet",
+   "ingress": "Lucas Braathen tok nok en seier i alpint i Alta Badia, denne gangen under regnfulle forhold.",
+   "spik": "Lucas Braathen vant storslalåmen i Alta Badia 20. desember 2026 under regnfulle og krevende forhold på den berømte Gran Risa-løypa. Den 26 år gamle Brasil-representanten, opprinnelig fra Norge, slo Loic Meillard med 17 hundredeler og Stefan Brennsteiner med 29 hundredeler. Seieren styrker hans ledelse i sammenlagtcupen ytterligere, og han leder nå Marco Odermatt – som ble nummer åtte – med 156 poeng.",
+   "utovere": [
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/lucas-pinheiro-braathen-rast-zum-naechsten-sieg,ski-alpin-riesenslalom-alta-badia-100.html"
+  },
+  {
+   "id": 431637,
+   "publisert": "2026-12-20 17:19",
+   "publisert_iso": "2026-12-20T16:19:50.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Storslalåm for menn i Alta Badia – oppsummering",
+   "ingress": "Her er oppsummeringen av storslalåmrennet for menn i Alta Badia.",
+   "spik": "Alta Badia er en klassisk stopp på Verdenscupen i alpint og har gjennom tiårene vært arena for noen av sportens mest minneverdige storslalåmrenn. Gran Risa-løypa er kjent for å være teknisk krevende og en favoritt blant de rene slalåm- og storslalåmkjørerne. Braathen tok seieren i årets renn og befester dermed sin posisjon som den ledende storslalåmkjøreren i verdenscupen denne sesongen.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/riesenslalom-der-maenner-in-alta-badia-die-zusammenfassung,video-riesenslalom-maenner-alta-badia-highlights-100.html"
+  },
+  {
+   "id": 431608,
+   "publisert": "2026-12-20 15:45",
+   "publisert_iso": "2026-12-20T14:45:39.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "40 år senere: Križaj visste med én gang at dobbeltseieren var i boks",
+   "ingress": "Nesten 40 år etter den historiske dobbeltseieren forteller Bojan Križaj at han umiddelbart skjønte at begge hadde lykkes.",
+   "spik": "Bojan Križaj er en av Slovenias største alpinlegender og var i sin tid en av verdens beste slalåmkjørere på 1980-tallet. Nær 40 år etter sin historiske dobbeltseier forteller Križaj at han umiddelbart skjønte at begge triumfene var sikret. Križaj vant to Verdenscuprenn i løpet av en og samme helg, en bragd som den gang sjokkerte alpinverdenen og la grunnlaget for Slovenias sterke alpintradisjon.",
+   "utovere": [
+    "Bojan Križaj"
+   ],
+   "land": [
+    "SLO"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/40-let-pozneje-krizaj-je-takoj-vedel-da-je-uspela-dvojna-zmaga/803866"
+  },
+  {
+   "id": 431525,
+   "publisert": "2026-12-20 15:41",
+   "publisert_iso": "2026-12-20T14:41:42.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Braathen slo til igjen – sin andre seier på «Gran Risa»",
+   "ingress": "Lucas Pinheiro Braathen vant for andre gang på Gran Risa-løypa i Alta Badia.",
+   "spik": "Lucas Pinheiro Braathen vant storslalåmen i Alta Badia for andre gang i karrieren, begge på den klassiske Gran Risa-løypa. Braathen, som konkurrerer for Brasil etter å ha byttet nasjonalitet fra Norge, tok sin første seier i Alta Badia i desember 2022. Gran Risa er en av de mest tradisjonsrike og krevende storslalåmløypene i verdenscupen, og å vinne der to ganger understreker Braathens klasse i grenen.",
+   "utovere": [
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/video/2026/pinheiro-braathen-zweiter/"
+  },
+  {
+   "id": 431526,
+   "publisert": "2026-12-20 14:51",
+   "publisert_iso": "2026-12-20T13:51:09.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Braathen befester posisjonen med nok en seier",
+   "ingress": "Lucas Pinheiro Braathen styrker sin stilling i verdenscupen med en ny seier.",
+   "spik": "Med seieren i Alta Badia befester Lucas Pinheiro Braathen sin posisjon i den sammenlagte verdenscupen og styrker ytterligere sitt grep om storslalåmcupen. Braathen har siden han begynte å konkurrere for Brasil vist en imponerende konstans med seirer og pallplasser i storslalåm. Den 25 år gamle utøveren fremstår som en av de mest formsterke alpinistene i verden akkurat nå.",
+   "utovere": [
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/pinheiro-untermauert-naechsten/"
+  },
+  {
+   "id": 431639,
+   "publisert": "2026-12-20 14:03",
+   "publisert_iso": "2026-12-20T13:03:08.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Carpool Karaoke med Emma Aicher og Kira Weidle-Winkelmann",
+   "ingress": "De tyske alpinistene Emma Aicher og Kira Weidle-Winkelmann deltok i en underholdende Carpool Karaoke-sesjon.",
+   "spik": "Den tidligere tyske alpinstjernen Felix Neureuther kjørte Carpool Karaoke med landslagskjørerne Emma Aicher og Kira Weidle-Winkelmann. Neureuther, som avsluttet karrieren i 2018 og nå jobber som ekspertkommentator for Sportschau, er kjent for sin entusiastiske og underholdende fremtoning. Emma Aicher er et av Tysklands største alpintalenter, mens Weidle-Winkelmann er en av verdens beste i utfart.",
+   "utovere": [
+    "Emma Aicher",
+    "Kira Weidle-Winkelmann"
+   ],
+   "land": [
+    "GER"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/carpool-karaoke-mit-emma-aicher-und-kira-weidle-winkelmann,video-carpool-aicher-weidle-winkelmann-100.html"
+  },
+  {
+   "id": 431640,
+   "publisert": "2026-12-20 11:49",
+   "publisert_iso": "2026-12-20T10:49:17.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Storslalåm i Alta Badia – 1. omgang i re-live",
+   "ingress": "Se første omgang av herrenes storslalåm i Alta Badia i re-live.",
+   "spik": "Første omgang av herrenes storslalåm i Alta Badia ble gjennomført under utfordrende værforhold med regn og tåke på Gran Risa-løypa. Braathen gikk ut av første omgang med kun ett hundredels sekunds ledelse, men utvidet forspranget i finaleomgangen. Alta Badia har vært en fast del av Verdenscup-kalenderen i flere tiår og tiltrekker seg store folkemengder til den pittoreske Dolomitt-regionen i Sør-Tirol.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/riesenslalom-der-maenner-in-alta-badia-1-lauf-im-re-live,video-riesenslalom-maenner-alta-badia-1-durchgang-relive-100.html"
+  },
+  {
+   "id": 431527,
+   "publisert": "2026-12-20 11:22",
+   "publisert_iso": "2026-12-20T10:22:10.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Braathen leder regnvåt konkurranse i Alta Badia",
+   "ingress": "Lucas Pinheiro Braathen tok ledelsen i et regnfullt renn i Alta Badia.",
+   "spik": "Lucas Pinheiro Braathen tok ledelsen etter første omgang av et regnpreget storslalåmrenn i Alta Badia, noe som viste hans evne til å håndtere vanskelige og skiftende forhold. Regn og mildvær er en tilbakevendende utfordring i alpinsporten, og gjør løypene uforutsigbare mellom de to omgangene. Braathen har vist at han er sterk uansett underlag og værforhold gjennom hele denne sesongen.",
+   "utovere": [
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/weltcup/2026/pinheiro-braathen-fuehrt/"
+  },
+  {
+   "id": 431528,
+   "publisert": "2026-12-20 10:15",
+   "publisert_iso": "2026-12-20T09:15:46.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Tysk storslalåmsmester melder forfall til Alta Badia",
+   "ingress": "Den tyske storslalåmsmesteren er nødt til å stå over rennet i Alta Badia.",
+   "spik": "Den tyske storslalåmsmesteren måtte melde avbud til verdenscuprennet i Alta Badia, noe som svekker det tyske lagets representasjon i et av sesongens prestisjefylte slalåmrenn. Tyskland har tradisjonelt hatt sterke utøvere i tekniske grener, men har i nyere tid slitt med å hevde seg konsistent i verdenstoppen i storslalåm. Et forfall av nasjonalmesteren er et klart tap for laget.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/deutscher-riesenslalom-erklaeren/"
+  },
+  {
+   "id": 431614,
+   "publisert": "2026-12-20 09:12",
+   "publisert_iso": "2026-12-20T08:12:06.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Braathen tok sin fjerde storslalåmseier i sesongen – Kranjec på 25. plass",
+   "ingress": "Lucas Braathen vant storslalåmen og befester sin dominans i disiplinen denne sesongen, mens Žan Kranjec endte på 25. plass.",
+   "spik": "Lucas Braathen vant storslalåmen i Alta Badia og tok dermed sin fjerde storslalåmseier allerede denne sesongen, mens Žan Kranjec endte langt nede på 25. plass. Braathen konkurrerer for Brasil etter å ha byttet nasjon fra Norge i 2023, og har siden utviklet seg til den dominerende storslalåmkjøreren i Verdenscupen. Kranjec, som tidligere har vunnet Verdenscupen sammenlagt i storslalåm, leverte en skuffende prestasjon på en løype der han vanligvis hevder seg.",
+   "utovere": [
+    "Lucas Braathen",
+    "Zan Kranjec"
+   ],
+   "land": [
+    "BRA",
+    "SLO"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/braathen-ze-do-cetrte-veleslalomske-zmage-v-sezoni-kranjec-25/803838"
+  },
+  {
+   "id": 431641,
+   "publisert": "2026-12-20 09:10",
+   "publisert_iso": "2026-12-20T08:10:09.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Storslalåm i St. Moritz avlyst etter snøstorm",
+   "ingress": "Storslalåmrennet i St. Moritz ble avlyst etter kraftig snøstorm i området.",
+   "spik": "Storslalåmrennet i St. Moritz ble avlyst 20. desember 2026 etter kraftig snøstorm i det sveitsiske høyfjellet. St. Moritz er et av alpinsportens mest tradisjonsrike steder og har vært vert for både VM og OL, men vær og vind byr jevnlig på utfordringer for arrangørene. Avlysninger av denne typen er krevende logistisk sett, og det er usikkert om rennet kan gjennomføres på et senere tidspunkt i sesongen.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/riesenslalom-in-st-moritz-nach-schneesturm-abgesagt,video-wintersport-absage-riesenslalom-st-moritz-100.html"
+  },
+  {
+   "id": 431529,
+   "publisert": "2026-12-20 07:57",
+   "publisert_iso": "2026-12-20T06:57:13.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Kvinnenes storslalåm i St. Moritz er avlyst",
+   "ingress": "Storslalåmrennet for kvinner i St. Moritz er avlyst.",
+   "spik": "Storslalåmrennet for kvinner i St. Moritz ble avlyst, trolig grunnet dårlige vær- eller føreforhold. St. Moritz er et av de mest prestisjefylte alpinstedene i Sveits og har lange tradisjoner som vertsskap for verdenscuprenn og store mesterskap, blant annet VM i 2017. Avlysninger i St. Moritz er uvanlig gitt stedets høyde og normalt gode vinterforhold, noe som understreker at forholdene må ha vært ekstraordinært krevende.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/riesenslalom-frauen-abgesagt/"
+  },
   {
    "id": 431257,
    "publisert": "2026-12-19 22:57",
