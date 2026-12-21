@@ -1,7 +1,73 @@
 {
- "oppdatert": "2026-12-21T17:30:05.469Z",
- "antall": 1340,
+ "oppdatert": "2026-12-21T17:45:36.866Z",
+ "antall": 1343,
  "saker": [
+  {
+   "id": 434938,
+   "publisert": "2026-12-21 18:40",
+   "publisert_iso": "2026-12-21T17:40:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Rossetti optimistisk før Courchevel: – Vil bygge videre på Killington",
+   "ingress": "En selvsikker Rossetti tok ordet kvelden før rennet i Courchevel og ønsker at resultatet fra Killington skal markere starten på en oppadgående kurve.",
+   "spik": "Den italienske slalåmkjøreren Marta Rossetti gikk ut optimistisk kvelden før slalåmrennet i Courchevel og ønsket at 21.-plassen i Killington skal markere starten på en oppadgående kurve etter en periode med skader. Rossetti stiller med startnummer 27 i Courchevel, mens lagvenninnen Lara Della Mea starter som nummer 10 og er Italias fremste kort etter at Martina Peterlini nylig pådro seg en alvorlig skade som avsluttet sesongen. Italia stiller totalt åtte utøvere i rennet, noe som understreker bredden i det italienske slalåmlaget.",
+   "utovere": [
+    "Marta Rossetti"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/la-vigilia-delle-azzurre-a-courchevel-parla-una-fiduciosa-rossetti-dal-risultato-di-killington-voglio-cominci-la-risalita"
+  },
+  {
+   "id": 434954,
+   "publisert": "2026-12-21 18:30",
+   "publisert_iso": "2026-12-21T17:30:16.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Meillard raskest i snøværet i Alta Badia",
+   "ingress": "Loic Meillard var den raskeste i tett snøvær under rennet i Alta Badia.",
+   "spik": "Loic Meillard var raskest etter første omgang i nattslalåmen i Alta Badia, som ble gjennomført i tidvis kraftig snøvær som skapte svært utfordrende siktforhold for utøverne. Meillard er en av de mest allsidige alpinistene på verdenscupturen og representerer Sveits til tross for å ha vokst opp i Frankrike. 26-åringen har jevnlig kjempet om pallplasser i både slalåm og storslalåm de siste sesongene, og en seier i Alta Badia ville markert et viktig høydepunkt i karrieren hans.",
+   "utovere": [
+    "Atle Lie McGrath",
+    "Loïc Meillard",
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA",
+    "NOR",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/meillard-schneetreiben-schnellste/"
+  },
+  {
+   "id": 434976,
+   "publisert": "2026-12-21 18:17",
+   "publisert_iso": "2026-12-21T17:17:37.000Z",
+   "kilde": "VG",
+   "kilde_land": "NOR",
+   "tittel": "Braathen jakter sin fjerde strake seier – to nordmenn på skuddhold",
+   "ingress": "",
+   "spik": "Lucas Pinheiro Braathen ligger på andreplass etter første omgang av nattslalåmen i Alta Badia, bare 0,21 sekunder bak ledende Loic Meillard, og jakter sin fjerde strake verdensseierseier. Den norskbrasilianeren vant både slalåmen og storslalåmen i Val d'Isère forrige helg, og fulgte opp med storslalåmseier i Alta Badia søndag – en imponerende rekke. Også to nordmenn er i rute for pall: Atle Lie McGrath er på tredjeplass og Henrik Kristoffersen på fjerde, henholdsvis 0,29 og 0,33 sekunder bak Braathen.",
+   "utovere": [
+    "Atle Lie McGrath",
+    "Henrik Kristoffersen",
+    "Loïc Meillard",
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA",
+    "NOR",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.vg.no/sport/i/Lo1dl4/toeffe-forhold-i-alta-badia-to-nordmenn-paa-skuddhold?utm_medium=rss"
+  },
   {
    "id": 434638,
    "publisert": "2026-12-21 18:10",
