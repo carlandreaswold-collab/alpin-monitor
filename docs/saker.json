@@ -1,7 +1,46 @@
 {
- "oppdatert": "2026-12-22T15:15:16.062Z",
- "antall": 1373,
+ "oppdatert": "2026-12-22T15:30:25.615Z",
+ "antall": 1375,
  "saker": [
+  {
+   "id": 442242,
+   "publisert": "2026-12-22 16:25",
+   "publisert_iso": "2026-12-22T15:25:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Italienske stemmer fra rekognosering i Courchevel: – Løypa er lett å kjøre for fullt",
+   "ingress": "Mondinelli håper løypa holder seg godt, mens Rossetti beskriver traseen som lett å angripe på full hastighet etter rekognoseringen i Courchevel.",
+   "spik": "Åtte italienske utøvere gjennomførte rekognosering i Courchevel foran slalåmrennet på \"Stade Emile-Allais\", der Emilia Mondinelli håper løypa holder seg godt og Marta Rossetti beskriver traseen som lett å angripe på full hastighet. Lara Della Mea, som starter med startnummer 10, leder verdenscupen sammenlagt og er satt opp av sin far Alessandro Colturi, som er løypesetter for dagens renn – en uvanlig og personlig kobling. Italia har satset tungt på de tekniske grenene de siste årene og stiller med hele åtte utøvere i første omgang.",
+   "utovere": [
+    "Lara Della Mea",
+    "Marta Rossetti"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/voci-azzurre-dalla-ricognizione-di-courchevel-mondinelli-speriamo-tenga-bene-la-pista-rossetti-tracciato-facile-da-andare-a-tut"
+  },
+  {
+   "id": 442355,
+   "publisert": "2026-12-22 16:19",
+   "publisert_iso": "2026-12-22T15:19:37.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Andreja Slokar med i dagens kvinneslalåm",
+   "ingress": "Slovenias Andreja Slokar stiller til start i dagens kvinneslalåm.",
+   "spik": "Slovenias Andreja Slokar stiller til start i dagens kvinneslalåm. Slokar er en av de fremste slalåmkjørerne i verdenscupen og har vunnet flere verdenscuprenner i disiplinen. Hun representerer Slovenia, som har en sterk tradisjon i tekniske grener med profiler som Tina Maze i tidligere generasjoner. Slokar er kjent for sin aggressive og presise kjørestil og regnes som en toppkandidat i hvert slalåmrenn hun deltar i.",
+   "utovere": [
+    "Andreja Slokar"
+   ],
+   "land": [
+    "SLO"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/danes-zenski-slalom-tudi-z-andrejo-slokar/804081"
+  },
   {
    "id": 441723,
    "publisert": "2026-12-22 15:35",
