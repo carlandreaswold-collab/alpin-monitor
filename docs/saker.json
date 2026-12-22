@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-22T11:00:05.159Z",
- "antall": 1367,
+ "oppdatert": "2026-12-22T11:15:16.655Z",
+ "antall": 1368,
  "saker": [
+  {
+   "id": 439182,
+   "publisert": "2026-12-22 12:00",
+   "publisert_iso": "2026-12-22T11:00:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Sju italienske utøvere uttatt til Campiglio-nattrennet",
+   "ingress": "De syv italienske alpinistene som skal delta i nattrennet i Campiglio er offisielt bekreftet. Pizio beholder plassen, mens Barbera er tilbake i troppen på bekostning av Pizzato.",
+   "spik": "Italia har offisielt bekreftet de sju utøverne som skal representere landet i det tradisjonsrike nattrennet 3Tre i Madonna di Campiglio – en av alpinsportens mest ikoniske slalomkonkurranser, nå i sin 73. utgave. Alessandro Pizio beholder plassen etter et imponerende debut, mens Barbera er tilbake i troppen på bekostning av Pizzato. Alex Vinatzer er italienernes store stjerne i slalåm og den siste azzurro på pallen i Campiglio, tilbake i 2020. Rennet starter onsdag kveld med første omgang fra klokken 17.45, andre omgang fra 21.00.",
+   "utovere": [
+    "Alessandro Pizio",
+    "Alex Vinatzer"
+   ],
+   "land": [
+    "ITA",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/ufficiali-i-7-azzurri-per-la-notte-di-campiglio-conferma-per-pizio-torna-barbera-al-posto-di-pizzato"
+  },
   {
    "id": 438554,
    "publisert": "2026-12-22 11:35",
