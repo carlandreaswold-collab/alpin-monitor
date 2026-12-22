@@ -1,7 +1,117 @@
 {
- "oppdatert": "2026-12-21T22:45:10.131Z",
- "antall": 1361,
+ "oppdatert": "2026-12-22T10:42:09.142Z",
+ "antall": 1367,
  "saker": [
+  {
+   "id": 438554,
+   "publisert": "2026-12-22 11:35",
+   "publisert_iso": "2026-12-22T10:35:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "3Tre-oppkjøring: Hallberg jakter finsk drøm – Norge, Sveits og Sverige bekrefter lag",
+   "ingress": "Det er kvelden før 3Tre-slalåmen i Madonna di Campiglio. Hallberg sikter mot en historisk finsk triumf, mens Norge, Sveits og Sverige har bekreftet sine lag.",
+   "spik": "Det er forventningsfullt i Madonna di Campiglio kvelden før 3Tre-slalåmen, et av de mest tradisjonsrike herrearrangementene i verdenscupen. Finske Atle Lie McGrath-utfordrer Hallberg jakter det som vil være en historisk finsk triumf i det ikoniske nattløpet. Norge, Sveits og Sverige har alle bekreftet sine lag til løpet, og konkurransen ventes å bli tett i toppen av verdenscupen.",
+   "utovere": [
+    "Emma Aicher"
+   ],
+   "land": [
+    "GER"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/e-gia-vigilia-della-3tre-hallberg-per-il-sogno-finlandese-conferme-dei-team-in-casa-norvegia-svizzera-e-svezia"
+  },
+  {
+   "id": 438706,
+   "publisert": "2026-12-22 11:11",
+   "publisert_iso": "2026-12-22T10:11:07.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Gamle mønstre, stor lidenskap: DSV forblir rolig rundt Aicher",
+   "ingress": "Det tyske skiforbundet (DSV) bevarer roen rundt Aicher til tross for kjente utfordringer og stor lidenskap i debatten.",
+   "spik": "Det tyske skiforbundet DSV bevarer roen rundt Emma Aicher til tross for at hun sliter med konstansen etter en drømmestart på sesongen. Aicher vant slalåmen i Levi og tok sitt første pallplass i storslalåm, og ble kåret til Årets idrettsutøver i Tyskland. Siden Levi-seieren har det imidlertid stoppet opp, særlig i speedgrenene der gamle svakheter melder seg på nytt. DSV ser likevel langsiktig på 23-åringens utvikling og mener den tekniske allrounderen fortsatt har store muligheter denne sesongen.",
+   "utovere": [
+    "Emma Aicher"
+   ],
+   "land": [
+    "GER"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/regional/br/br-alte-muster-grosse-leidenschaft-dsv-bleibt-bei-aicher-gelassen-102.html"
+  },
+  {
+   "id": 438611,
+   "publisert": "2026-12-22 10:54",
+   "publisert_iso": "2026-12-22T09:54:39.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Truppe omfavner rollen som Østerrikes jokerkort",
+   "ingress": "Den østerrikske alpinisten Truppe har tatt innover seg rollen som et av ØSV sitt viktigste kort i verdenscupen.",
+   "spik": "Katharina Truppe har tatt innover seg rollen som Østerrikes fremste kort i slalåm denne verdenscupsesongen. 30-åringen tok sin første pallplass i Levi og var svært nær et nytt pallplass i Killington, der hun endte på fjerdeplass. Med totalt sju pallplasser i karrieren og gode minner fra Courchevel – der hun også tok en topp tre-plassering i 2023 – er forventningene høye til nattslalåmen. Østerrike trenger en sterk prestasjon etter et kollektivt bunnpunkt i Gurgl i november, der ingen ÖSV-løpere klarte topp 30.",
+   "utovere": [
+    "Katharina Truppe"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166549/"
+  },
+  {
+   "id": 438557,
+   "publisert": "2026-12-22 10:05",
+   "publisert_iso": "2026-12-22T09:05:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Nattslalåm og direktesending av «Ghiaccio Verde» med Paolo De Chiesa klokken 18.45",
+   "ingress": "I forbindelse med nattslalåmen sendes et spesielt direkteprogram av «Ghiaccio Verde» med Paolo De Chiesa klokken 18.45.",
+   "spik": "I tilknytning til nattslalåmen i Madonna di Campiglio sendes direkteprogrammet «Ghiaccio Verde» – «Grønt is» – med den tidligere alpinisten og kommentatoren Paolo De Chiesa klokken 18.45. De Chiesa er en av Italias mest profilerte alpinstemmer og har selv konkurrert på høyeste nivå. Programmet er en fast del av den italienske dekningen av 3Tre-arrangementet og gir seerne ekstra kontekst og analyse før selve løpet.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/pagelle/news/ghiaccio-verde-con-p-de-chiesa-22-dicembre-2026"
+  },
+  {
+   "id": 438558,
+   "publisert": "2026-12-22 09:10",
+   "publisert_iso": "2026-12-22T08:10:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Noel 52 poeng bak Pinheiro Braathen før Campiglio-natten – Vinatzer starter igjen blant de 15 beste",
+   "ingress": "Clement Noel ligger 52 poeng bak Pinheiro Braathen i slalåmcupen før nattslalåmen i Madonna di Campiglio, der Alex Vinatzer igjen starter blant de 15 beste.",
+   "spik": "Clement Noel ligger 52 poeng bak Lucas Pinheiro Braathen i slalåmcupen sammenlagt før nattslalåmen i Madonna di Campiglio. Franskmannen, som vant 3Tre-løpet i 2022, trenger en sterk prestasjon for å ta innpå den Brasil-fødte sveitseren. Italienske Alex Vinatzer starter igjen blant de 15 beste, noe som betyr at han kjører sist i første omgang og gir ham en fordel med freskere spor.",
+   "utovere": [
+    "Alex Vinatzer",
+    "Clement Noel",
+    "Lucas Braathen"
+   ],
+   "land": [
+    "BRA",
+    "FRA",
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/noel-a-52-pt-da-pinheiro-braathen-prima-della-notte-di-campiglio-vinatzer-partira-ancora-nei-15-mercoledi"
+  },
+  {
+   "id": 438559,
+   "publisert": "2026-12-22 08:38",
+   "publisert_iso": "2026-12-22T07:38:53.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Fra skøyteteknikk til sving: en øvelse på flaten for å virkelig kjenne eggen",
+   "ingress": "En treningsøvelse på flatt underlag hjelper alpinister å kjenne eggen skikkelig, som grunnlag for bedre kurveteknikk.",
+   "spik": "En treningsøvelse på flatt underlag, inspirert av skøyteteknikk, brukes for å hjelpe alpinister å kjenne eggen av skien skikkelig. Prinsippet er å isolere kantsettet uten bratthetens hjelp, slik at utøveren tvinges til å bruke kroppen aktivt for å skape kraft mot underlaget. Denne typen grunnøvelser er vanlig i moderne alpintrening og brukes for å bygge teknisk forståelse som siden overføres til kurveteknikken i løypa.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/tecnica/lezioni/news/dalla-pattinaggio-alla-curva-un-esercizio-sul-piano-per-sentire-davvero-lo-spigolo"
+  },
   {
    "id": 438248,
    "publisert": "2026-12-21 23:25",
