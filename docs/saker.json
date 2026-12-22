@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-22T18:30:08.247Z",
- "antall": 1379,
+ "oppdatert": "2026-12-22T18:45:26.905Z",
+ "antall": 1381,
  "saker": [
+  {
+   "id": 444669,
+   "publisert": "2026-12-22 19:35",
+   "publisert_iso": "2026-12-22T18:35:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Italia imponerer i Courchevel: Fem finaleplasser og Trockers sterke avslutning",
+   "ingress": "Italia leverte en flott innsats i Courchevel med fem kvalifiserte utøvere. Trocker utmerket seg spesielt i finalen med en imponerende avslutning.",
+   "spik": "Italia leverte en solid kollektiv innsats i første omgang av slalåmen i Courchevel, med fem utøvere videre til finalen: Della Mea, Rossetti, Mondinelli, Pazzaglia og Anna Trocker. Trocker, som fyller 18 år om kort tid, markerte seg spesielt med en sterk avslutning og åpnet dermed målkontoen for sesongen. Lara Colturi leder sammenlagt etter første omgang, foran Camille Rast med 0,30 sekunder, mens bare Collomb, Sola og Valleriani ikke nådde finalen blant de italienske løperne.",
+   "utovere": [
+    "Lara Colturi",
+    "Nadine Trocker"
+   ],
+   "land": [
+    "ALB",
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/e-una-bella-italia-dopo-la-1-di-courchevel-5-qualificazioni-e-trocker-che-show-nel-finale-non-volevo-proprio-uscire"
+  },
   {
    "id": 444321,
    "publisert": "2026-12-22 19:05",
@@ -128,6 +149,28 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.rtvslo.si/sport/danes-zenski-slalom-tudi-z-andrejo-slokar/804081"
+  },
+  {
+   "id": 444786,
+   "publisert": "2026-12-22 16:19",
+   "publisert_iso": "2026-12-22T15:19:37.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Lara Colturi leder – Slokar på 22. plass, Dvornik og Tomšič ute av finalen",
+   "ingress": "Lara Colturi leder etter første omgang. Slokar ligger på 22. plass, mens Dvornik og Tomšič ikke er videre til finalen.",
+   "spik": "Lara Colturi leder etter første omgang av slalåmen i Courchevel, mens slovenske Andreja Slokar ligger på 22. plass. Ana Dvornik og Neja Tomšič tok seg ikke videre til finalen. Colturi, som representerer Albania trass i sin italienske bakgrunn, er en av de mest lovende unge alpinistene i verdenscupen og datter av den tidligere italienske alpinisten Daniela Ceccarelli. Slokar har vært en jevn bidragsyter i slalåmcupen, men ligger langt bak etter første omgang.",
+   "utovere": [
+    "Andreja Slokar",
+    "Lara Colturi",
+    "Neja Dvornik"
+   ],
+   "land": [
+    "ALB",
+    "SLO"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/vodi-lara-colturi-slokar-22-dvornik-in-tomsic-brez-finala/804081"
   },
   {
    "id": 441723,
