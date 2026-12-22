@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-22T14:30:14.145Z",
- "antall": 1372,
+ "oppdatert": "2026-12-22T14:45:16.451Z",
+ "antall": 1373,
  "saker": [
+  {
+   "id": 441723,
+   "publisert": "2026-12-22 15:35",
+   "publisert_iso": "2026-12-22T14:35:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Gode forhold i Courchevel – Della Mea leder Italia i slalomåpningen",
+   "ingress": "Forholdene er gode i Courchevel, og første omgang av slalåmen på «Stade Emile-Allais» starter klokken 17.45. Lara Della Mea er Italias fremste håp.",
+   "spik": "Slalåmåpningen i Courchevel går på «Stade Emile-Allais» uten Mikaela Shiffrin, som dominerte dette løpet også i fjor. Italia stiller med åtte løpere, der Lara Della Mea er fremst med startnummer 10. Favorittene er Camille Rast og Lara Colturi, som slo Shiffrin i Killington – Colturi kjører for øvrig på samme bakke som hennes far Alessandro en gang satte spor i. Emma Aicher er et viktig navn å følge på denne ikke særlig krevende bakken.",
+   "utovere": [
+    "Lara Della Mea",
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "ITA",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/condizioni-ok-a-courchevel-alle-1745-la-1-manche-dello-slalom-sulla-stade-emile-allais-della-mea-guida-l-italia"
+  },
   {
    "id": 440230,
    "publisert": "2026-12-22 13:44",
