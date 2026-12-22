@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-22T17:00:08.713Z",
- "antall": 1375,
+ "oppdatert": "2026-12-22T17:15:20.685Z",
+ "antall": 1376,
  "saker": [
+  {
+   "id": 443453,
+   "publisert": "2026-12-22 18:10",
+   "publisert_iso": "2026-12-22T17:10:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Colturi foran Rast halvveis i Courchevel-natten",
+   "ingress": "Lara Colturi leder foran Camille Rast etter første omgang i nattrennet i Courchevel, og duellen mellom de to stjernene fortsetter.",
+   "spik": "Lara Colturi leder etter første omgang i nattslalåmen i Courchevel, 31 hundredeler foran Camille Rast. Colturi, som konkurrerer for Albania trass i italiensk bakgrunn, tok sin første verdenscupseier i Gurgl tidligere denne sesongen og leder nå både slalåmcupen og den totale verdenscupen. Rast fra Sveits er regjerende verdensmester i slalåm. Begge slo Mikaela Shiffrin i Killington, og med amerikanerens fravær er de to hovedfavorittene til seieren i Courchevel.",
+   "utovere": [
+    "Camille Rast",
+    "Lara Colturi"
+   ],
+   "land": [
+    "ALB",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/ancora-due-stelle-a-confronto-lara-davanti-a-camille-e-colturi-vs-rast-a-meta-sfida-della-notte-di-courchevel"
+  },
   {
    "id": 442242,
    "publisert": "2026-12-22 16:25",
