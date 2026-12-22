@@ -1,7 +1,53 @@
 {
- "oppdatert": "2026-12-22T17:30:05.385Z",
- "antall": 1376,
+ "oppdatert": "2026-12-22T17:45:23.304Z",
+ "antall": 1378,
  "saker": [
+  {
+   "id": 443855,
+   "publisert": "2026-12-22 18:38",
+   "publisert_iso": "2026-12-22T17:38:48.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Truppe på pallen i Courchevel-slalåm",
+   "ingress": "Truppe er på god vei mot en pallplass i slalåmrennet i Courchevel.",
+   "spik": "Katharina Truppe ligger på tredjeplass etter første omgang i nattslalåmen i Courchevel, 0,42 sekunder bak ledende Lara Colturi fra Albania. Den 30 år gamle kärntnerske slalåmkjøreren jakter sin andre pallplassering denne sesongen, etter tredjeplassen i Levi tidligere i høst. Truppe var ikke helt fornøyd med sin egen kjøring og erkjente en feil midt i løypa, men kjempet seg tilbake og tok inn tid på Camille Rast i den nedre delen.",
+   "utovere": [
+    "Camille Rast",
+    "Katharina Truppe",
+    "Lara Colturi"
+   ],
+   "land": [
+    "ALB",
+    "AUT",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166586/"
+  },
+  {
+   "id": 443815,
+   "publisert": "2026-12-22 18:31",
+   "publisert_iso": "2026-12-22T17:31:15.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Colturi i ledelsen – på vei mot sin andre verdenscupseier?",
+   "ingress": "Lara Colturi leder an og er halvveis mot en potensiell andre verdenscupseier.",
+   "spik": "Lara Colturi leder etter første omgang i verdenscupslalåmen i Courchevel, 0,31 sekunder foran Camille Rast og 0,42 foran Katharina Truppe. Den 19 år gamle Colturi representerer Albania, men er oppvokst i Italia med en sterk alpinbakgrunn gjennom sin mor, tidligere verdensener Daniela Ceccarelli. Hennes første verdenscupseier kom allerede som tenåring, og en ny seier i Courchevel vil befeste posisjonen hennes som et av alpinens største talent.",
+   "utovere": [
+    "Camille Rast",
+    "Katharina Truppe",
+    "Lara Colturi"
+   ],
+   "land": [
+    "ALB",
+    "AUT",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/colturi-zweiten-weltcup/"
+  },
   {
    "id": 443453,
    "publisert": "2026-12-22 18:10",
