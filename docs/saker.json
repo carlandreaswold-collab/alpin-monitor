@@ -1,7 +1,28 @@
 {
- "oppdatert": "2026-12-22T19:00:07.504Z",
- "antall": 1381,
+ "oppdatert": "2026-12-22T19:15:18.907Z",
+ "antall": 1382,
  "saker": [
+  {
+   "id": 445017,
+   "publisert": "2026-12-22 20:00",
+   "publisert_iso": "2026-12-22T19:00:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Slalomfinale i Courchevel klokken 20.45: Rast møter Colturi i duell",
+   "ingress": "Andre omgang av slalomrennet i Courchevel starter klokken 20.45, med flere italienske utøvere og et spennende oppgjør mellom Rast og Colturi.",
+   "spik": "Andre omgang av nattslalåmen i Courchevel starter klokken 20.45, der Lara Colturi leder med 31 hundredeler foran Camille Rast. Colturi, som konkurrerer for Albania etter å ha vokst opp i Val di Susa-området i Italia, vant slalåmen i Killington tidligere i sesongen og er en av de store favorittene i verdenscupen denne vinteren. Rast er sveitsernes ledende slalåmkjører og en jevnlig pallen-utøver. Flere italienske utøvere, deriblant Della Mea på 14. plass etter første omgang, kan også blande seg inn i kampen om pallplass.",
+   "utovere": [
+    "Camille Rast",
+    "Lara Colturi"
+   ],
+   "land": [
+    "ALB",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/alle-2045-sfida-finale-a-courchevel-2-manche-di-uno-slalom-con-parecchio-azzurro-prima-di-vedere-il-duello-rast-colturi"
+  },
   {
    "id": 444669,
    "publisert": "2026-12-22 19:35",
