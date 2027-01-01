@@ -1,7 +1,22 @@
 {
- "oppdatert": "2027-01-01T16:30:07.504Z",
- "antall": 1417,
+ "oppdatert": "2027-01-01T16:45:26.498Z",
+ "antall": 1418,
  "saker": [
+  {
+   "id": 446143,
+   "publisert": "2027-01-01 17:30",
+   "publisert_iso": "2027-01-01T16:30:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Ti startnummer i storslalåm, kun seks i slalåm: Italia klar med troppen til Flachau",
+   "ingress": "Italia har tatt ut ti utøvere til storslalåm og seks til slalåm i Flachau, med Zenere som et usikkert kort i storslalåmen.",
+   "spik": "Italia stiller med ti utøvere i storslalåmen og seks i slalåmen under Verdenscuprennet i Flachau 4.–5. januar, der begge disiplinene kjøres i kveldslys. Asja Zenere er usikker på grunn av ryggproblemer, mens Giorgia Collomb og Sola er opptatt med Europacuprenn i Val Cenis samme helg. Flachau-stevnet er det fjerde storslalåmrennet og det sjette slalåmrennet denne sesongen for kvinner. Sofia Goggia er blant de ti uttatte i storslalåm, en disiplin hun har brukt mer tid på etter sine mange skader i utforgrener.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/dieci-pettorali-in-gigante-col-dubbio-zenere-solo-sei-in-slalom-ufficiali-le-scelte-azzurre-per-flachau"
+  },
   {
    "id": 445191,
    "publisert": "2027-01-01 15:55",
