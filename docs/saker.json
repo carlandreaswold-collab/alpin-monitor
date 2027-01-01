@@ -1,7 +1,64 @@
 {
- "oppdatert": "2027-01-01T15:22:29.688Z",
- "antall": 1395,
+ "oppdatert": "2027-01-01T15:32:13.119Z",
+ "antall": 1417,
  "saker": [
+  {
+   "id": 445191,
+   "publisert": "2027-01-01 15:55",
+   "publisert_iso": "2027-01-01T14:55:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Grønt lys for Wengen? Snøkontroll utsatt for det legendariske Lauberhorn-rennet",
+   "ingress": "Snøkontrollen for den tradisjonsrike Lauberhorn-helgen i Wengen er utsatt, og det er ennå ikke klart om alle fire planlagte renn kan gjennomføres.",
+   "spik": "Snøkontrollen for Lauberhorn-helgen i Wengen er utsatt, og det er fortsatt usikkert om alle fire planlagte renn kan gjennomføres. Lauberhorn er et av alpinsportens mest legendariske arrangement og rommer verdens lengste utforløype, med en distanse på nær 4,5 kilometer. Rennet har vært arrangert siden 1930 og er et av høydepunktene i verdenscupkalenderen, noe som gjør snøsituasjonen til et alvorlig usikkerhetsmoment for arrangører og utøvere.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/luce-verde-per-wengen-sara-un-poker-di-gare-per-il-mitico-lauberhorn-rennen-si-comincia-il-14-gennaio"
+  },
+  {
+   "id": 445192,
+   "publisert": "2027-01-01 15:00",
+   "publisert_iso": "2027-01-01T14:00:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Odermatt snur – stiller likevel til start i Kranjska Gora",
+   "ingress": "Marco Odermatt har ombestemt seg og bekreftet at han stiller til start i Kranjska Gora, til stor overraskelse.",
+   "spik": "Marco Odermatt har ombestemt seg og bekreftet at han likevel stiller til start i Kranjska Gora, etter at det i første omgang så ut til at han ville melde forfall. Odermatt er regjerende verdenscupvinner i sammendraget og er den dominerende utøveren i moderne alpint, med seire i både tekniske og fartsdisipliner. Kranjska Gora i Slovenia er kjent for sin krevende storslalåmløype Podkoren, der Odermatt tradisjonelt har gjort det godt.",
+   "utovere": [
+    "Marco Odermatt"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [
+    "SkinEWS",
+    "ORF Sport",
+    "RTV SLO"
+   ],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/odermatt-clamoroso-dietrofront-il-campione-nidvaldese-ha-deciso-di-esserci-a-kranjska-gora"
+  },
+  {
+   "id": 445195,
+   "publisert": "2027-01-01 12:15",
+   "publisert_iso": "2027-01-01T11:15:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Sola leder Italia i Europacupens første slalåm i 2027",
+   "ingress": "«Tite» Sola leder det italienske laget i de første slalåmrennene i Europacupen for 2027, mens Giada D'Antonio gjør sin debut.",
+   "spik": "«Tite» Sola leder det italienske laget i Europacupens første slalåmrenn i 2027-sesongen, samtidig som Giada D'Antonio gjør sin debut på dette nivået. Europacupen fungerer som et viktig rekrutteringsnivå mellom FIS-renn og verdenscupen, og det er her mange av fremtidens toppløpere sliper formen. Sola har tidligere erfaring fra internasjonale renn og får her en lederrolle i en ung italiensk tropp.",
+   "utovere": [
+    "Giada D'Antonio"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/tite-sola-guida-l-italia-nei-primi-slalom-di-coppa-europa-del-2027-debutto-nel-circuito-per-giada-d-antonio"
+  },
   {
    "id": 445309,
    "publisert": "2026-12-31 19:00",
@@ -22,6 +79,25 @@
    "url": "https://www.rtvslo.si/sport/hirscher-bo-v-kranjski-gori-izkoristil-posebno-povabilo-v-veleslalomu-in-lovil-drugo-voznjo/804845"
   },
   {
+   "id": 445202,
+   "publisert": "2026-12-31 16:55",
+   "publisert_iso": "2026-12-31T15:55:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Sveits klart for Flachau – jakter den ekte Holdener",
+   "ingress": "Sveits har offisielt uttatt troppen til Flachau, der de håper å finne frem til Holdeners beste form og gjenta dobbeltseieren fra 2025 der Rast åpnet.",
+   "spik": "Sveits har tatt ut troppen sin til slalåmrennet i Flachau, der de håper å finne tilbake til Wendy Holdeners beste form. Holdener er en av Sveits' mest meritterte slalåmkjørere og har flere verdenscupseirer og VM-medaljer på CV-en. I 2025 tok Sveits en imponerende dobbeltseier i Flachau, da Michelle Rast åpnet sesongen sterkt, og nå jakter laget en gjentakelse av den bragden.",
+   "utovere": [
+    "Wendy Holdener"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/alla-ricerca-della-vera-holdener-e-con-rast-che-apri-la-doppietta-del-2025-ufficiale-la-svizzera-per-flachau"
+  },
+  {
    "id": 445278,
    "publisert": "2026-12-31 16:29",
    "publisert_iso": "2026-12-31T15:29:20.000Z",
@@ -39,6 +115,129 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.svt.se/sport/backhoppning/frida-westman-nara-pallen-i-garmisch-partenkirchen"
+  },
+  {
+   "id": 445208,
+   "publisert": "2026-12-31 15:52",
+   "publisert_iso": "2026-12-31T14:52:51.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Danioth, Good og Wild er tilbake i verdenscupen",
+   "ingress": "De sveitsiske alpinistene Aline Danioth, Nicole Good og Simone Wild vender alle tilbake til verdenscupen.",
+   "spik": "De tre sveitsiske alpinistene Aline Danioth, Nicole Good og Simone Wild vender alle tilbake til verdenscupen når sveitsisk ski stiller med ti utøvere i storslalåm og åtte i slalåm under nattrennet i Flachau 4. og 5. januar. Danioth har tidligere vist stort potensial som teknikkspesialist, men har slitt med skader som har hindret henne i å etablere seg stabilt i verdenscupen. Nattrennet i Flachau, som kjøres på Hermann Maier Weltcupstrecke, er en av sesongens mest stemningsfulle arenaer og samler alltid stort publikum langs løypa.",
+   "utovere": [
+    "Aline Danioth",
+    "Nicole Good",
+    "Simone Wild"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/danioth-nicole-weltcup-zurueck/"
+  },
+  {
+   "id": 445209,
+   "publisert": "2026-12-31 11:02",
+   "publisert_iso": "2026-12-31T10:02:31.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Manuel Fellers pause kan ta slutt i Kranjska Gora",
+   "ingress": "Det spekuleres i om den tyske alpinisten Manuel Feller avslutter sin konkurransepause i Kranjska Gora.",
+   "spik": "Det er usikkert om den tyske alpinisten Manuel Feller faktisk stiller til start når verdenscupen åpner det nye året med storslalåm og slalåm i Kranjska Gora 2. og 3. januar. Feller er oppført i det østerrikske forbundets tropp – han representerer Østerrike til tross for tysk opprinnelse – men har vært ute av konkurransesirkuset av helsemessige årsaker siden OL. Slalåmspesialisten fra Tirol er en av de mest slagkraftige i disiplinen når han er frisk, og en retur vil være et viktig signal om at han er tilbake på toppnivå.",
+   "utovere": [
+    "Manuel Feller"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/fellers-koennte-kranjska/"
+  },
+  {
+   "id": 445210,
+   "publisert": "2026-12-30 12:17",
+   "publisert_iso": "2026-12-30T11:17:09.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "«Retro Band» hedrer legender og varmer opp til Kranjska Gora",
+   "ingress": "«Retro Band» hyller alpinlegender og skaper stemning i forkant av verdenscuprennet i Kranjska Gora.",
+   "spik": "I forkant av verdenscuprennet i Kranjska Gora hyller arrangørene alpinhistorien gjennom konseptet «Retro Band», som setter fokus på legender fra den tradisjonsrike bakken Podkoren. Kranjska Gora har vært fast på verdenscupkalenderen for menn i slalåm og storslalåm i flere tiår og er kjent for sin pasjonerte publikumskultur og tette løype. Slike kulturelle innslag rundt rennene er en del av det som gjør Kranjska Gora til en av de mest elskede stoppene på touren.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/video/2026/legenden-stimmt-kranjska/"
+  },
+  {
+   "id": 445211,
+   "publisert": "2026-12-30 12:00",
+   "publisert_iso": "2026-12-30T11:00:04.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Odermatt og Hächler trente sammen",
+   "ingress": "Marco Odermatt og Lenz Hächler gjennomførte felles trening i forkant av kommende verdenscuprenn.",
+   "spik": "Marco Odermatt og lagkamerat Lenz Hächler gjennomførte felles trening i forberedelsene til kommende verdenscuprenn. Odermatt er den dominerende alpinisten i sin generasjon og har vunnet sammenlagtcupen flere år på rad, mens Hächler er en lovende sveitsisk utøver som jobber seg oppover i systemet. Felles treningsøkter mellom erfarne stjerner og yngre utøvere er en bevisst satsing fra Swiss-Ski for å heve nivået i hele troppen.",
+   "utovere": [
+    "Marco Odermatt"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/video/2026/odermatt-haechler-gemeinsamen/"
+  },
+  {
+   "id": 445212,
+   "publisert": "2026-12-29 15:58",
+   "publisert_iso": "2026-12-29T14:58:59.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Marco Odermatt tar en pause",
+   "ingress": "Sveitsiske Marco Odermatt har valgt å ta en pause fra konkurransesirkuset.",
+   "spik": "Marco Odermatt hopper over storslalåmrennet i Kranjska Gora 2. januar for å ta en velfortjent pause etter sterke prestasjoner i Bormio, der han vant utforkjøringen og tok tredjeplass i super-G. Sveitseren hadde på forhånd varslet at han ville selektere bort enkelte renn for å prioritere fartsdisiplinene fremover. Odermatt har vunnet den totale verdenscupen flere sesonger på rad og er kjent for å styre sin egen belastning nøye for å toppe formen til de viktigste rennene.",
+   "utovere": [
+    "Marco Odermatt"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/marco-odermatt-pause/"
+  },
+  {
+   "id": 445213,
+   "publisert": "2026-12-29 15:47",
+   "publisert_iso": "2026-12-29T14:47:54.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Amerikansk dobbeltseier i Østerrike",
+   "ingress": "To amerikanske utøvere tok en imponerende dobbeltseier under alpinrennet i Østerrike.",
+   "spik": "To amerikanske alpinister sikret en imponerende dobbeltseier under renn i Østerrike. USA har en sterk tradisjon i alpint, særlig gjennom utøvere som Mikaela Shiffrin på kvinnesiden og tidligere stjerner som Bode Miller og Ted Ligety på herresiden. En dobbeltseier vitner om at det amerikanske alpinmiljøet har solid bredde i troppen sin.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/video/2026/doppelsieg-girls-oesterreich/"
+  },
+  {
+   "id": 445214,
+   "publisert": "2026-12-29 14:57",
+   "publisert_iso": "2026-12-29T13:57:39.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Tre sveitsere på Bormio-pallen – men en østerrikер vant",
+   "ingress": "Tre sveitsiske alpinister kvalifiserte seg til pallen i Bormio, men det var en østerriksk utøver som tok seieren.",
+   "spik": "Tre sveitsiske alpinister kapret pallplassene i Bormio, men måtte se en østerriksk utøver stikke av med seieren. Sveits er tradisjonelt sterke i fartsdisiplinene og har i Marco Odermatt en åpenbar seierskandidat i de fleste renn han deltar i. At Østerrike brøt sveitsisk dominans på Stelvio-bakken i Bormio understreker den tette konkurransen mellom de to alpinnasjonene.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/video/2026/schweizer-oesterreich-gewinnt/"
   },
   {
    "id": 445344,
@@ -85,6 +284,25 @@
    "url": "https://www.sportschau.de/wintersport/ski-alpin/dsv-duo-mit-salto-nullo-bei-shiffrins-111-sieg,video-ski-alpin-slalom-frauen-gosau-100.html"
   },
   {
+   "id": 445215,
+   "publisert": "2026-12-29 14:04",
+   "publisert_iso": "2026-12-29T13:04:44.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Shiffrin feirer sin 101. verdenscupseier",
+   "ingress": "Mikaela Shiffrin tok sin 111. seier i verdenscupen og befester sin posisjon som tidenes mest seirende alpinistene.",
+   "spik": "Mikaela Shiffrin tok nok en historisk seier i verdenscupen og befester dermed sin posisjon som tidenes mest seirende alpinist, mann eller kvinne. Amerikaneren passerte allerede Ingemar Stenmarks rekord på 86 seirer tilbake i 2023, og har siden fortsatt å trekke fra. Shiffrin har dominert teknikkdisiplinene slalåm og storslalåm i over et tiår, og hver ny seier er et nytt kapittel i idrettshistorien.",
+   "utovere": [
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/mikaela-shiffrin-feiert-weltcup/"
+  },
+  {
    "id": 445346,
    "publisert": "2026-12-29 13:41",
    "publisert_iso": "2026-12-29T12:41:07.000Z",
@@ -123,6 +341,25 @@
    "url": "https://www.sportschau.de/wintersport/ski-alpin/haaser-weisst-im-super-g-alle-in-die-schranken,video-ski-alpin-super-g-maenner-bormio-100.html"
   },
   {
+   "id": 445216,
+   "publisert": "2026-12-29 12:34",
+   "publisert_iso": "2026-12-29T11:34:59.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Haaser slo de sveitsiske fartsekspertene – tok sin andre verdenscupseier",
+   "ingress": "Østerrikske Raphael Haaser sikret sin andre verdenscupseier og holdt den sveitsiske fartsarmadaen bak seg.",
+   "spik": "Raphael Haaser tok sin andre verdenscupseier i Bormio og holdt en samlet sveitsisk fartsarmada bak seg på resultatlisten. Østerrrikeren er primært en allround-utøver som kombinerer fartsdisipliner med teknikkrenn, og har utviklet seg til å bli en trussel på høyt nivå. Seieren i Bormio på den krevende Stelvio-bakken er et bevis på at Haaser nå har funnet stabiliteten som skal til for å hevde seg blant verdens beste.",
+   "utovere": [
+    "Raphael Haaser"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/raphael-schweizer-weltcup/"
+  },
+  {
    "id": 445351,
    "publisert": "2026-12-29 12:27",
    "publisert_iso": "2026-12-29T11:27:49.000Z",
@@ -136,6 +373,59 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.sportschau.de/wintersport/ski-alpin/super-g-der-frauen-in-val-di-fassa,livestream-ski-alpin-super-g-val-di-fassa-100.html"
+  },
+  {
+   "id": 445217,
+   "publisert": "2026-12-29 10:48",
+   "publisert_iso": "2026-12-29T09:48:28.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Utnyttet startnummeret perfekt – Swenn Larsson leder",
+   "ingress": "Anna Swenn Larsson utnyttet startnummeret sitt optimalt og gikk til topps på resultatlisten etter første omgang.",
+   "spik": "Svenske Anna Swenn Larsson utnyttet startnummeret sitt optimalt og lå an til å lede etter første omgang i slalåmrennet i Flachau. Swenn Larsson er en rutinert slalåmspesialist som har hevdet seg i toppen av verdenscupen i mange år uten å ha vunnet like mange renn som talentet hennes skulle tilsi. En eventuell seier i Flachau vil være en av de største i karrieren hennes og vise at hun fortsatt er en reell vinner i verdenscupen.",
+   "utovere": [
+    "Anna Swenn-Larsson"
+   ],
+   "land": [
+    "SWE"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/weltcup/2026/startnummer-perfekt-fuehrung/"
+  },
+  {
+   "id": 445218,
+   "publisert": "2026-12-28 15:56",
+   "publisert_iso": "2026-12-28T14:56:44.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Vanessa Kasper på pallen i verdenscupen for første gang",
+   "ingress": "Sveitsiske Vanessa Kasper tok sin første pallen-plassering i verdenscupen i en historisk prestasjon for utøveren.",
+   "spik": "Sveitsiske Vanessa Kasper tok sin første pallplass i verdenscupen, en historisk milepæl i karrieren hennes. Kasper er primært kjent som en teknisk utøver innen slalåm og storslalåm, og har over tid jobbet seg inn i det øvre sjiktet av verdenscupen. En pallplass markerer gjennombrudd på toppnivå og understreker at hun nå er å regne som en reell kandidat i toppstriden.",
+   "utovere": [
+    "Vanessa Kasper"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/video/2026/premiere-weltcup-vanessa/"
+  },
+  {
+   "id": 445219,
+   "publisert": "2026-12-28 15:07",
+   "publisert_iso": "2026-12-28T14:07:06.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Wengen og Saalbach overtar ekstra renn",
+   "ingress": "Wengen og Saalbach har overtatt ansvar for ytterligere verdenscuprenn etter omorganisering av rennprogrammet.",
+   "spik": "Wengen og Saalbach overtar ansvaret for ytterligere verdenscuprenn etter en omorganisering av rennprogrammet denne sesongen. Wengen er kjent for Lauberhorn-helgen, som rommer noen av de mest tradisjonsrike og krevende rennene i alpinkalenderen, mens Saalbach arrangerte VM i 2025. At disse to etablerte arrangørstedene stepper inn med ekstra renn vitner om solid organisasjonskapasitet og tillit fra Det internasjonale skiforbundet FIS.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/saalbach-uebernehmen-zusaetzliche/"
   },
   {
    "id": 445348,
@@ -183,6 +473,46 @@
    "url": "https://www.sportschau.de/wintersport/ski-alpin/ljutic-gewinnt-an-aichers-rabenschwarzem-tag,video-ski-alpin-riesenslalom-gosau-frauen-100.html"
   },
   {
+   "id": 445220,
+   "publisert": "2026-12-28 14:55",
+   "publisert_iso": "2026-12-28T13:55:44.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Odermatt tok sin tiende utforseier – denne gang i Bormio",
+   "ingress": "Marco Odermatt vant utforrennet i Bormio og noterte sin tiende utforseier i verdenscupen totalt.",
+   "spik": "Marco Odermatt vant utforrennet i Bormio og noterte dermed sin tiende utforseier i verdenscupen – en imponerende statistikk for en utøver som opprinnelig etablerte seg som storslalåmkjører. Sveitseren har de siste sesongene dominert fartsdisiplinene på en måte få hadde forutsett, og har vunnet verdenscupens sammenlagtcup flere år på rad. Bormios klassiske Stelvio-løype er en av de mest krevende utforløypene på touren, noe som gjør seieren ekstra meningsfull.",
+   "utovere": [
+    "Marco Odermatt"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/video/2026/gelingt-odermatt-abfahrtssieg/"
+  },
+  {
+   "id": 445221,
+   "publisert": "2026-12-28 14:07",
+   "publisert_iso": "2026-12-28T13:07:24.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "«Solmennesket» Kasper overrasket i regnet – Ljutic seiret",
+   "ingress": "Vanessa Kasper imponerte i regnværet og endte blant de beste, mens Zrinka Ljutic tok seieren i rennet.",
+   "spik": "Zrinka Ljutic tok seieren i rennet, mens Vanessa Kasper imponerte med en sterk prestasjon til tross for vanskelige værforhold med regn. Kasper omtales tilsynelatende som et «solmenneske», noe som gjør innsatsen i regnværet ekstra bemerkelsesverdig. Ljutic er en ung kroatisk utøver som har markert seg i slalåm- og storslalåmkretsen, og seieren bekrefter hennes posisjon blant verdenseliten.",
+   "utovere": [
+    "Vanessa Kasper",
+    "Zrinka Ljutic"
+   ],
+   "land": [
+    "CRO",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/vanessa-kasper-ueberrascht/"
+  },
+  {
    "id": 445361,
    "publisert": "2026-12-28 14:06",
    "publisert_iso": "2026-12-28T13:06:20.000Z",
@@ -217,6 +547,46 @@
    "url": "https://www.sportschau.de/wintersport/ski-alpin/abfahrt-der-maenner-in-bormio-die-zusammenfassung,video-ski-alpin-abfahrt-bormio-maenner-100.html"
   },
   {
+   "id": 445222,
+   "publisert": "2026-12-28 12:44",
+   "publisert_iso": "2026-12-28T11:44:08.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Odermatt tok OL-revansje med seier i Bormio-utforen",
+   "ingress": "Marco Odermatt vant utforrennet i Bormio og fikk sin revansje etter skuffelsen fra lekene i Beijing.",
+   "spik": "Marco Odermatt vant utforrennet i Bormio og hentet inn revansje etter en skuffende opplevelse i OL i Beijing 2022, der han krasjet i utforen og ikke fullførte. Odermatt var en av de store medaljekandidatene i Beijing, og den mislykkede OL-utforen har stått som en uoppgjort sak i karrieren hans. Med seieren i Bormio på den krevende Stelvio-løypa legger han nok et lag til sin allerede imponerende merittliste i fartsdisiplinene.",
+   "utovere": [
+    "Marco Odermatt"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/revanche-geglueckt-odermatt/"
+  },
+  {
+   "id": 445223,
+   "publisert": "2026-12-28 10:52",
+   "publisert_iso": "2026-12-28T09:52:36.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Ljutic leder etter første omgang – Kasper blant topp sju",
+   "ingress": "Zrinka Ljutic leder etter første omgang, mens Vanessa Kasper holder seg inne blant de syv beste.",
+   "spik": "Zrinka Ljutic leder etter første omgang, mens Vanessa Kasper holder seg godt plassert inne blant de syv beste. Ljutic er en av de mest lovende unge utøverne på damenes verdenscuptour og har vist evne til å håndtere press i store renn. Kaspers posisjon i topp syv underbygger at hun er i svært god form og i stand til å kjempe om pallplass i finaleomgangen.",
+   "utovere": [
+    "Vanessa Kasper",
+    "Zrinka Ljutic"
+   ],
+   "land": [
+    "CRO",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/weltcup/2026/zrinka-fuehrung-vanessa/"
+  },
+  {
    "id": 445362,
    "publisert": "2026-12-27 18:13",
    "publisert_iso": "2026-12-27T17:13:34.000Z",
@@ -230,6 +600,40 @@
    "kategori": "",
    "flere_kilder": [],
    "url": "https://www.sportschau.de/wintersport/ski-alpin/nach-abfahrtstraining-vogt-und-jocher-vor-bestem-saisonergebnis,ski-alpin-training-abfahrt-bormio-100.html"
+  },
+  {
+   "id": 445224,
+   "publisert": "2026-12-27 11:57",
+   "publisert_iso": "2026-12-27T10:57:12.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Nok en schweizer raskest i trening, men …",
+   "ingress": "En sveitsisk utøver satte raskeste tid i treningen i Bormio, men det knytter seg likevel spørsmål til resultatet.",
+   "spik": "En sveitsisk utøver satte raskeste tid i treningen i Bormio, men resultatet er omgitt av spørsmål som gjør det vanskelig å tolke treningskjøringen fullt ut. Treningsrenn i Bormio på Stelvio-løypen er alltid høyt ansett som indikator, ettersom løypen er lang, teknisk krevende og svært rask. Sveits har for øvrig hatt en rekke sterke utøvere i fartsdisiplinene de siste sesongene, med Odermatt og von Allmen i spissen.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/schweizer-schnellster-training/"
+  },
+  {
+   "id": 445225,
+   "publisert": "2026-12-26 13:06",
+   "publisert_iso": "2026-12-26T12:06:14.000Z",
+   "kilde": "SkinEWS",
+   "kilde_land": "SUI",
+   "tittel": "Von Allmen raskest på forkortet treningsløp i Bormio",
+   "ingress": "Franjo von Allmen markerte seg med raskeste tid på den forkortede treningskjøringen i Bormio.",
+   "spik": "Franjo von Allmen satte raskeste tid på den forkortede treningskjøringen i Bormio og markerte seg som en kandidat foran utforrennet. Von Allmen er en ung sveitsisk fartskjører som har imponert de siste sesongene og befester seg som en av de fremste på touren i utfor og super-G. En forkortet treningsløype gir likevel begrenset sammenligningsgrunnlag, men tidene fra Bormio tas alltid på alvor gitt løypens krevende karakter.",
+   "utovere": [
+    "Franjo von Allmen"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.skinews.ch/news/2026/schnellster-verkuerzter-schnupper/"
   },
   {
    "id": 445325,
