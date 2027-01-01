@@ -1,7 +1,255 @@
 {
- "oppdatert": "2026-12-22T19:15:18.907Z",
- "antall": 1382,
+ "oppdatert": "2027-01-01T15:22:29.688Z",
+ "antall": 1395,
  "saker": [
+  {
+   "id": 445309,
+   "publisert": "2026-12-31 19:00",
+   "publisert_iso": "2026-12-31T18:00:43.000Z",
+   "kilde": "RTV SLO",
+   "kilde_land": "SLO",
+   "tittel": "Hirscher vil bruke spesiell invitasjon i storslalåm i Kranjska Gora",
+   "ingress": "Marcel Hirscher stiller i storslalåm i Kranjska Gora takket være et spesielt wildcard og jakter plass i annen omgang.",
+   "spik": "Marcel Hirscher benytter et spesielt wildcard for å starte i storslalåmen i Kranjska Gora, og østerrikeren — som nå kjører under nederlandsk flagg — jakter en plass i annen omgang. Hirscher er den mest dekorerte alpinisten i historien med åtte sammenlagte verdenscupseire på rad og 67 verdenscupseire totalt, men comebacket etter mange år utenfor har vært krevende. Kranjska Gora er en løype han kjenner svært godt fra sine storhetstider, og det er en av de klassiske teknikkøypene på verdenscupkalenderen.",
+   "utovere": [
+    "Marcel Hirscher"
+   ],
+   "land": [
+    "NED"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.rtvslo.si/sport/hirscher-bo-v-kranjski-gori-izkoristil-posebno-povabilo-v-veleslalomu-in-lovil-drugo-voznjo/804845"
+  },
+  {
+   "id": 445278,
+   "publisert": "2026-12-31 16:29",
+   "publisert_iso": "2026-12-31T15:29:20.000Z",
+   "kilde": "SVT Sport",
+   "kilde_land": "SWE",
+   "tittel": "Frida Westman nær pallen i Garmisch-Partenkirchen",
+   "ingress": "Frida Westman leverte en sterk prestasjon og var nær en pallplass i Garmisch-Partenkirchen.",
+   "spik": "Svenske Frida Westman leverte en av sine sterkeste verdenscupprestasjoner i Garmisch-Partenkirchen og var nær å ta sin første pallplass. Westman har de siste sesongene markert seg som en av de mest lovende unge fartskvinnene i Skandinavia og har gradvis jobbet seg oppover i verdenscupen. En pallplass i Garmisch ville ha vært en betydelig milepæl i karrieren hennes.",
+   "utovere": [
+    "Frida Westman"
+   ],
+   "land": [
+    "SWE"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.svt.se/sport/backhoppning/frida-westman-nara-pallen-i-garmisch-partenkirchen"
+  },
+  {
+   "id": 445344,
+   "publisert": "2026-12-29 14:28",
+   "publisert_iso": "2026-12-29T13:28:45.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Emma Aicher ryker ut i slalåmen i Gosau – DSV-stjernen i tårer",
+   "ingress": "Tyske Emma Aicher ble nok en gang slått ut, denne gangen i slalåmen i Gosau, og forlot løypa i tårer.",
+   "spik": "Tyske Emma Aicher brøt slalåmen i Gosau 29. desember 2026 – bare ett døgn etter at hun også røk ut i riesenslalämen på samme sted – og forlot løypa i tårer. Aicher ble regnet som en av DSVs store håp etter en lovende saisonstart med blant annet tredjeplass i storslalåm, men negativserien fortsetter å tynge 22-åringen. Rennet ble vunnet av Mikaela Shiffrin, mens Lena Dürr heller ikke klarte å hente verdifull poeng for det tyske laget.",
+   "utovere": [
+    "Emma Aicher",
+    "Lena Dürr",
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "GER",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/weltcup-gosau-slalom-emma-aicher-lena-duerr,ski-alpin-weltcup-gosau-slalom-100.html"
+  },
+  {
+   "id": 445345,
+   "publisert": "2026-12-29 14:27",
+   "publisert_iso": "2026-12-29T13:27:15.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Tysk duo uten poeng etter Shiffrin-seier nummer 111",
+   "ingress": "Mikaela Shiffrin tok sin 111. verdenscupseier, mens det tyske DSV-duoen gikk tomhendte fra renn.",
+   "spik": "Mikaela Shiffrin tok sin 111. verdenscupseier i slalåmen i Gosau 29. desember 2026 og befester dermed ytterligere sin posisjon som den mest vinnende alpinisten gjennom tidene. Amerikaneren slo tilbake fra halvtidsledende Anna Swenn Larsson i andre omgang og vant foran landsmennene Paula Moltzan og kroatiske Zrinka Ljutic. De tyske profiene Emma Aicher og Lena Dürr gikk begge tomhendte fra rennet.",
+   "utovere": [
+    "Emma Aicher",
+    "Lena Dürr",
+    "Mikaela Shiffrin"
+   ],
+   "land": [
+    "GER",
+    "USA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/dsv-duo-mit-salto-nullo-bei-shiffrins-111-sieg,video-ski-alpin-slalom-frauen-gosau-100.html"
+  },
+  {
+   "id": 445346,
+   "publisert": "2026-12-29 13:41",
+   "publisert_iso": "2026-12-29T12:41:07.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Raphael Haaser hindret sveitsisk trippel i super-G i Bormio",
+   "ingress": "Østerrikeren Raphael Haaser sørget for at Sveits ikke tok en tredobbel seier i super-G-rennet i Bormio.",
+   "spik": "Østerrikske Raphael Haaser vant super-G-rennet i Bormio 29. desember 2026 og hindret dermed Sveits i å ta en historisk trippelseier. Haaser, som tok sin aller første verdenscupseier i Beaver Creek bare tre uker tidligere, sto igjen øverst på pallen på den legendariske Stelvio-løypa. Bak ham fulgte tre sveitsere – Stefan Rogentin tok andreplassen, mens Marco Odermatt og Lenz Hächler delte tredjeplassen.",
+   "utovere": [
+    "Raphael Haaser"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/weltcup-bormio-super-g-raphael-haaser-simon-jocher,ski-alpin-super-g-weltcup-bormio-100.html"
+  },
+  {
+   "id": 445347,
+   "publisert": "2026-12-29 13:40",
+   "publisert_iso": "2026-12-29T12:40:51.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Haaser slo alle i super-G i Bormio",
+   "ingress": "Raphael Haaser dominerte super-G-rennet i Bormio og etterlot seg ingen tvil om hvem som var best.",
+   "spik": "Raphael Haaser dominerte super-G-rennet i Bormio 29. desember 2026 og vant sesongens andre super-G for sin del. Den østerrikske tiroleren var spesielt sterk i de teknisk krevende partiene av Stelvio-løypa og lot konkurrentene bite i støvet. Til tross for Haasers dominans klarte tre sveitsere å sikre seg plass på pallen bak østerrikeren.",
+   "utovere": [
+    "Raphael Haaser"
+   ],
+   "land": [
+    "AUT"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/haaser-weisst-im-super-g-alle-in-die-schranken,video-ski-alpin-super-g-maenner-bormio-100.html"
+  },
+  {
+   "id": 445351,
+   "publisert": "2026-12-29 12:27",
+   "publisert_iso": "2026-12-29T11:27:49.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Direktestream: Super-G for kvinner i Val di Fassa",
+   "ingress": "Se super-G-rennet for kvinner i Val di Fassa direkte i livestream.",
+   "spik": "Val di Fassa er en klassisk fart-destinasjon på kvinnenes verdenscupkalender, og bakken i de italienske Dolomittene har gjennom årene gitt noen av de raskeste super-G-rennene i cupen. Rennet inngår i den tette julekalenderen i alpint der speed-utøverne konkurrerer på flere arenaer i løpet av romjulen. Super-G samler vanligvis et sterkt startfelt med fart- og kombinasjonsspesialister.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/super-g-der-frauen-in-val-di-fassa,livestream-ski-alpin-super-g-val-di-fassa-100.html"
+  },
+  {
+   "id": 445348,
+   "publisert": "2026-12-28 15:03",
+   "publisert_iso": "2026-12-28T14:03:31.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Zrinka Ljutic skriver skishistorie – Emma Aicher brøt",
+   "ingress": "Kroatiske Zrinka Ljutic satte seg i historiebøkene i alpint, mens tyske Emma Aicher måtte bryte rennet.",
+   "spik": "Zrinka Ljutic vant riesenslalämen under verdenscuppremieren i Gosau 28. desember 2026 og satte seg dermed i kroatiske skihistoriebøker. Den 22-årige kroaten hadde fra tidligere tre verdenscupseire i slalåm, og premierseieren i storslalåm gjør henne til en enda mer allsidig teknikkspesialist – i fotsporene til landsmor Janica Kostelic. Tyske Emma Aicher brøt i andre omgang og gikk tomhendt fra rennet.",
+   "utovere": [
+    "Alice Robinson",
+    "Emma Aicher",
+    "Lena Dürr",
+    "Zrinka Ljutic"
+   ],
+   "land": [
+    "CRO",
+    "GER",
+    "NZL"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/ski-alpin-weltcup-gosau-riesenslalom-zrinka-ljutic-sieg-emma-aicher-lena-duerr-jana-fritz,ski-alpin-riesenslalom-frauen-dachstein-gosau-100.html"
+  },
+  {
+   "id": 445349,
+   "publisert": "2026-12-28 15:03",
+   "publisert_iso": "2026-12-28T14:03:07.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Ljutic vant på Aichers svarte dag",
+   "ingress": "Zrinka Ljutic sikret seg seieren på en dag der Emma Aicher opplevde et bittert og skuffende renn.",
+   "spik": "Zrinka Ljutic vant riesenslalämen i Gosau 28. desember 2026, mens det ble en svart dag for tyske Emma Aicher som ikke kom i mål i andre omgang. Ljutic holdt unna for nyzealandske Alice Robinson, som raste fra tiendeplass til andreplass i siste omgang, og sveitsiske Vanessa Kasper. For Aicher er det en del av en voksende negativserie tidlig i sesongen.",
+   "utovere": [
+    "Emma Aicher",
+    "Zrinka Ljutic"
+   ],
+   "land": [
+    "CRO",
+    "GER"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/ljutic-gewinnt-an-aichers-rabenschwarzem-tag,video-ski-alpin-riesenslalom-gosau-frauen-100.html"
+  },
+  {
+   "id": 445361,
+   "publisert": "2026-12-28 14:06",
+   "publisert_iso": "2026-12-28T13:06:20.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Marco Odermatt skriver historie i Bormio – Simon Jocher imponerer",
+   "ingress": "Marco Odermatt satte en ny historisk merkestein i Bormio, mens tyske Simon Jocher markerte seg sterkt i utfarten.",
+   "spik": "Marco Odermatt vant utfarten i Bormio 28. desember 2026 og satte en ny historisk merkestein i karrieren med sin første seier på den legendariske Stelvio-løypa. Den femdoble sveitsiske sammenlagtvinneren, 29 år gammel, sikret seg sesongens tredje seier med tiden 1.53,24 og slo kanadiske Cameron Alexander og Alexis Monney. Tyske Simon Jocher imponerte med en sterk kjøring, selv om han ikke nådde topp 20 i super-G-rennet dagen etter.",
+   "utovere": [
+    "Marco Odermatt"
+   ],
+   "land": [
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/marco-odermatt-sieg-bormio-abfahrt-simon-jocher-ueberzeugt,ski-alpin-abfahrt-bormio-weltcup-100.html"
+  },
+  {
+   "id": 445352,
+   "publisert": "2026-12-28 14:05",
+   "publisert_iso": "2026-12-28T13:05:00.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Herrenesutfarten i Bormio – oppsummering",
+   "ingress": "Her er høydepunktene og sammendraget fra herrenesutfarten i Bormio.",
+   "spik": "Utfarten i Bormio på den legendariske Stelvio-løypa er en av de mest prestisjefylte rennene på herrenesiden og har vært fast på verdenscupkalenderen i tiår. Bakken er kjent for sin tekniske kombinasjon av fart, krevende kurver og de berømte Hermelin-svingene som setter krav til balanse og presisjon. Rennet ble avviklet 28. desember 2026 under gode forhold.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/abfahrt-der-maenner-in-bormio-die-zusammenfassung,video-ski-alpin-abfahrt-bormio-maenner-100.html"
+  },
+  {
+   "id": 445362,
+   "publisert": "2026-12-27 18:13",
+   "publisert_iso": "2026-12-27T17:13:34.000Z",
+   "kilde": "Sportschau",
+   "kilde_land": "GER",
+   "tittel": "Vogt og Jocher kan notere seg årets beste resultat etter utfartrening",
+   "ingress": "Etter utfartreningen i Bormio er Vogt og Jocher godt posisjonert for sitt beste sesongresultat så langt.",
+   "spik": "I utfartreningen på den legendariske Stelvio-løypa i Bormio satte Luis Vogt dvanstebeste tid, mens Simon Jocher kom inn på 18. plass — begge resultater som ville gi dem sitt beste plassering i verdenscupen denne sesongen. Vogt ble riktignok disqualifisert i treningskjøringen etter å ha misset en port, noe som demper optimismen noe. Den 24 år gamle Vogt og 30 år gamle Jocher er begge tyske fartsspesialister som kjemper om å etablere seg i verdenscuptoppen, mens Marco Odermatt kun noterte 16. tid — 1,84 sekunder bak treningstopper Alexis Monney.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.sportschau.de/wintersport/ski-alpin/nach-abfahrtstraining-vogt-und-jocher-vor-bestem-saisonergebnis,ski-alpin-training-abfahrt-bormio-100.html"
+  },
+  {
+   "id": 445325,
+   "publisert": "2026-12-23 22:25",
+   "publisert_iso": "2026-12-23T21:25:30.000Z",
+   "kilde": "franceinfo",
+   "kilde_land": "FRA",
+   "tittel": "Franske Paco Rassat vant slalåmen i Madonna di Campiglio",
+   "ingress": "Paco Rassat tok seieren i slalåmen i Madonna di Campiglio. Landsmannen Clément Noël endte like utenfor pallen.",
+   "spik": "Franske Paco Rassat vant slalåmen i Madonna di Campiglio 23. desember 2026 og tok dermed sin første verdenscupseier. Den 28 år gamle savoyarden fra Frankrike var overlegen i første omgang og holdt unna for landsmannen Clément Noël, som endte på fjerdeplass. Madonna di Campiglio er en av de mest tradisjonsrike slalåmbakker på herresiden, og har gjennom årene fostret store vinnere som Ingemar Stenmark og Alberto Tomba.",
+   "utovere": [
+    "Clement Noel"
+   ],
+   "land": [
+    "FRA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/le-francais-paco-rassat-remporte-le-slalom-de-madonna-di-campiglio-clement-noel-au-pied-du-podium_8341931.html#xtor=RSS-3-%5Bsports%2Fsports-d-hiver%2Fski-alpin%5D"
+  },
   {
    "id": 445017,
    "publisert": "2026-12-22 20:00",
