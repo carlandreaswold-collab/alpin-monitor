@@ -1,7 +1,60 @@
 {
- "oppdatert": "2027-01-01T16:45:26.498Z",
- "antall": 1418,
+ "oppdatert": "2027-01-01T17:00:33.222Z",
+ "antall": 1421,
  "saker": [
+  {
+   "id": 446315,
+   "publisert": "2027-01-01 17:55",
+   "publisert_iso": "2027-01-01T16:55:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Seppi tilbake, De Aliprandini bekreftet – Franzoni hviler før Wengen",
+   "ingress": "Det italienske storslalåmlaget er klart til K. Gora, med Seppis retur og hvile til Franzoni med tanke på Wengen.",
+   "spik": "Det italienske storslalåmlaget stiller med åtte løpere i Kranjska Gora, der Davide Leonardo Seppi gjør comeback etter debuten sin i verdenscupen i Val d'Isère. Giovanni De Aliprandini er bekreftet i troppen, mens Giovanni Franzoni holdes utenfor og sparer seg til Wengen-helgen. Kranjska Gora er en klassiker på verdenscupkalenderen, og løpet på Podkoren-3-løypen er det sjette storslalåmrennet av ti totalt denne sesongen.",
+   "utovere": [
+    "Alex Vinatzer",
+    "Davide Seppi",
+    "Giovanni Franzoni",
+    "Luca De Aliprandini",
+    "Stefano Pizzato"
+   ],
+   "land": [
+    "ITA"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/torna-seppi-conferma-per-de-aliprandini-e-riposo-in-chiave-wengen-per-franzoni-l-italgigante-per-k-gora"
+  },
+  {
+   "id": 446407,
+   "publisert": "2027-01-01 17:54",
+   "publisert_iso": "2027-01-01T16:54:00.000Z",
+   "kilde": "Expressen",
+   "kilde_land": "SWE",
+   "tittel": "Arthur Sales død etter treningsulykke",
+   "ingress": "Den unge alpinisten Arthur Sales har mistet livet etter en ulykke under trening.",
+   "spik": "Dette er ikke en alpinsak – artikkelen handler om den brasilianske fotballspilleren Arthur Sales, som døde etter en hodeskade pådratt under fotballtrening. Sales, 24 år, spilte for det sørafrikanske laget Mamelodi Sundowns og hadde tidligere representert klubber i Belgia, Portugal og Chile. Han rakk å spille tre kamper for Sundowns i klubb-VM 2025, blant annet mot Borussia Dortmund.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.expressen.se/sport/fotboll/arthur-sales-har-dott-efter-olycka-pa-traning/"
+  },
+  {
+   "id": 446408,
+   "publisert": "2027-01-01 17:52",
+   "publisert_iso": "2027-01-01T16:52:31.000Z",
+   "kilde": "Expressen",
+   "kilde_land": "SWE",
+   "tittel": "Alt gikk Kim Hellbergs vei på nyttårsdag: «Herregud»",
+   "ingress": "Kim Hellberg hadde en strålende nyttårsdag der alt klaff for den svenske alpinisten.",
+   "spik": "Dette er heller ikke en alpinsak – artikkelen handler om den svenske fotballmanageren Kim Hellberg, hvis lag Middlesbrough slo Preston North End 7–1 på nyttårsdagen i den engelske Championship. Det var første gang Middlesbrough scoret syv mål eller mer i en kamp siden 8–1 over Manchester City i 2008. Hellberg har ledet Middlesbrough i jaget om opprykk til Premier League.",
+   "utovere": [],
+   "land": [],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.expressen.se/sport/fotboll/allt-gick-kim-hellbergs-vag-pa-nyarsdagen-kara-nan/"
+  },
   {
    "id": 446143,
    "publisert": "2027-01-01 17:30",
