@@ -1,7 +1,29 @@
 {
- "oppdatert": "2027-01-01T19:15:05.998Z",
- "antall": 1422,
+ "oppdatert": "2027-01-01T19:30:21.941Z",
+ "antall": 1423,
  "saker": [
+  {
+   "id": 448041,
+   "publisert": "2027-01-01 20:25",
+   "publisert_iso": "2027-01-01T19:25:00.000Z",
+   "kilde": "Neveitalia",
+   "kilde_land": "ITA",
+   "tittel": "Braathen får startnummer 1, Odermatt nummer 6 i Kranjska Gora",
+   "ingress": "Pinheiro Braathen starter med startnummer 1, Meillard med 4 og Odermatt med 6 i den første slalåmkonkurransen i Kranjska Gora.",
+   "spik": "Lucas Pinheiro Braathen åpner storslalåmrennet i Kranjska Gora med startnummer 1, noe som gjenspeiler hans sterke posisjon som leder i både spesialstanden og den totale verdenscupstillingen. Braathen, som representerer Brasil etter å ha skiftet nasjonalitet fra Norge, har vunnet fire av fem storslalåmrenn denne sesongen og er i strålende form. Sveitseren Marco Odermatt, hans nærmeste rival om den store krystallkulen, starter med nummer 6. Rennet avvikles på Podkoren-3-løypen, som har fått fersk snø og krever mye forarbeid, med første omgang planlagt til klokken 10.00.",
+   "utovere": [
+    "Loïc Meillard",
+    "Lucas Braathen",
+    "Marco Odermatt"
+   ],
+   "land": [
+    "BRA",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/pinheiro-braathen-pettorale-n-1-meillard-con-il-4-odermatt-6-la-startlist-della-prima-sfida-a-kranjska-gora"
+  },
   {
    "id": 447003,
    "publisert": "2027-01-01 18:50",
