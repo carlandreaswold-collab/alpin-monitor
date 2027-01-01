@@ -1,7 +1,30 @@
 {
- "oppdatert": "2027-01-01T20:30:15.380Z",
- "antall": 1423,
+ "oppdatert": "2027-01-01T20:45:19.495Z",
+ "antall": 1424,
  "saker": [
+  {
+   "id": 448961,
+   "publisert": "2027-01-01 21:42",
+   "publisert_iso": "2027-01-01T20:42:42.000Z",
+   "kilde": "ORF Sport",
+   "kilde_land": "AUT",
+   "tittel": "Spenning i verdenscupen i Kranjska Gora",
+   "ingress": "Det lover spenning når verdenscupen i alpint går av stabelen i Kranjska Gora.",
+   "spik": "Verdenscupen i alpint åpner det nye skiåret med teknikkrenn for menn i Kranjska Gora, der Lucas Pinheiro Braathen møter opp med 112 poengs ledelse over titelforsvarer Marco Odermatt i sammendraget. Odermatt hadde opprinnelig meldt avbud for å hvile, men ombestemte seg nyttårsdag og vil likevel stille i storslalåmen lørdag. Braathen, som kjører for Brasil, har vært sesongdominanten så langt, mens østerrikske Raphael Haaser er den jevneste utfordreren fra ÖSV-leiren med to Super G-seirer denne vinteren. Marcel Hirscher, som er comeback etter mange år utenfor toppen, er også med i feltet.",
+   "utovere": [
+    "Lucas Braathen",
+    "Marcel Hirscher",
+    "Marco Odermatt"
+   ],
+   "land": [
+    "BRA",
+    "NED",
+    "SUI"
+   ],
+   "kategori": "",
+   "flere_kilder": [],
+   "url": "https://sport.orf.at/stories/3166853/"
+  },
   {
    "id": 448041,
    "publisert": "2027-01-01 20:25",
